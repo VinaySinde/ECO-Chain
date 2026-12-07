@@ -1,0 +1,51 @@
+sku,component_type,estimated_part_and_labor_cost_usd,labor_hours,repair_complexity_raw
+LP-1001,Motherboard,71.98,3.0,Low
+LP-1001,Display,105.49,2.2,Medium
+LP-1001,Battery,136.28,3.3,Low
+LP-1001,Keyboard,224.05,0.6,Low
+LP-1001,Cleaning & Testing,188.76,3.3,Low
+LP-1002,Motherboard,34.22,2.9,Medium
+LP-1002,Display,205.12,1.5,High
+LP-1002,Battery,197.7,1.1,Medium
+LP-1002,Keyboard,157.63,1.8,High
+LP-1002,Cleaning & Testing,202.58,1.5,Low
+LP-1003,Motherboard,225.44,2.2,Medium
+LP-1003,Display,111.97,1.7,Medium
+LP-1003,Battery,199.59,2.5,Medium
+LP-1003,Keyboard,111.48,1.3,High
+LP-1003,Cleaning & Testing,37.28,2.8,High
+LP-1004,Motherboard,131.05,1.9,Medium
+LP-1004,Display,113.71,2.6,Low
+LP-1004,Battery,233.8,0.9,Medium
+LP-1004,Keyboard,145.32,0.7,Low
+LP-1004,Cleaning & Testing,154.82,1.8,High
+TB-2001,Motherboard,196.1,1.9,High
+TB-2001,Display,122.9,0.7,Low
+TB-2001,Battery,217.33,2.7,Medium
+TB-2001,Keyboard,212.14,2.9,High
+TB-2001,Cleaning & Testing,113.87,0.9,Medium
+TB-2002,Motherboard,225.37,3.3,Medium
+TB-2002,Display,188.47,1.1,High
+TB-2002,Battery,213.31,0.9,Low
+TB-2002,Keyboard,147.68,1.6,Low
+TB-2002,Cleaning & Testing,168.38,3.4,Low
+PH-3001,Motherboard,190.63,2.0,High
+PH-3001,Display,219.5,2.2,Medium
+PH-3001,Battery,128.25,2.5,High
+PH-3001,Keyboard,32.15,3.1,Low
+PH-3001,Cleaning & Testing,152.81,1.0,High
+PH-3002,Motherboard,237.77,2.4,Low
+PH-3002,Display,159.22,0.7,High
+PH-3002,Battery,216.2,2.1,High
+PH-3002,Keyboard,86.68,2.6,Medium
+PH-3002,Cleaning & Testing,192.52,3.4,High
+LP-1005,Motherboard,159.38,1.5,High
+LP-1005,Display,199.22,1.3,Medium
+LP-1005,Battery,69.37,2.7,Low
+LP-1005,Keyboard,199.28,0.9,Medium
+LP-1005,Cleaning & Testing,92.52,1.3,High
+TB-2003,Motherboard,186.57,1.9,High
+TB-2003,Display,124.12,0.9,Medium
+TB-2003,Battery,238.29,2.8,High
+TB-2003,Keyboard,67.53,2.4,Medium
+TB-2003,Cleaning & Testing,24.7,1.0,Low

@@ -1,0 +1,11 @@
+sku,product_name,manufacturer,product_category,launch_date,launch_price_usd,warranty_months
+LP-1001,AsterBook Pro 14,Aster Electronics,Laptop,2022-01-15,1299,24
+LP-1002,AsterBook Air 13,Aster Electronics,Laptop,2022-06-10,999,24
+LP-1003,NovaBook Work 15,Nova Devices,Laptop,2021-09-01,1099,36
+LP-1004,NovaBook Flex 14,Nova Devices,Laptop,2023-02-20,1199,24
+TB-2001,OrbitTab 11,Orbit Tech,Tablet,2022-03-12,649,12
+TB-2002,OrbitTab Pro 12,Orbit Tech,Tablet,2023-04-18,899,12
+PH-3001,PulsePhone X,Pulse Mobile,Smartphone,2021-11-05,899,24
+PH-3002,PulsePhone S,Pulse Mobile,Smartphone,2022-08-22,699,24
+LP-1005,AsterBook Pro 16,Aster Electronics,Laptop,2023-07-01,1599,36
+TB-2003,OrbitTab Mini,Orbit Tech,Tablet,2021-05-14,449,12

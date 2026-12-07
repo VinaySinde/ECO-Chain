@@ -1,0 +1,1201 @@
+listing_id,marketplace,listing_title_raw,seller_sku_raw,condition_raw,listing_price,currency,listing_date,seller_country,functionality_raw,shipping_terms_raw
+ML-000001,Back Market,OrbitTab Pro 12 used,TB-2002,Fair,110.78,USD,2026-10-12,CA,Defective,shipping included
+ML-000002,eBay,AsterBook 16 - refurbished,,Excellent,484.85,USD,2026-09-26,DE,Working,
+ML-000003,Swappa,"Aster Book Pro14 - used, good",LP-1001,Good,124.73,USD,2025-10-19,US,Defective,shipping included
+ML-000004,Swappa,PulsePhone S - good condition,PH-3002,Fair,59.03,USD,2025-11-27,UK,Working,local pickup
+ML-000005,Swappa,"Aster Book Pro14 - used, good",LP-1001,Good,120.01,USD,2025-06-03,CA,Working,shipping included
+ML-000006,Swappa,OrbitTab Mini - fair condition,TB-2003,Excellent,46.43,USD,2026-08-19,IN,Working,buyer pays shipping
+ML-000007,Swappa,AsterBook 14 inch - parts/repair,LP-1001,Fair,82.33,USD,2025-04-16,IN,Untested,shipping included
+ML-000008,eBay,Orbit Tab 11 WiFi used,TB-2001,Excellent,69.59,USD,2025-07-19,CA,Untested,
+ML-000009,Back Market,"Aster Book Pro14 - used, good",LP-1001,Very Good,118.21,USD,2026-03-31,CA,Untested,shipping included
+ML-000010,Back Market,NovaBook Work 15 i7 notebook,LP-1003,Excellent,115.66,USD,2025-02-03,US,Defective,buyer pays shipping
+ML-000011,Back Market,Orbit Tab Pro12 - excellent,TB-2002,Good,175.58,USD,2025-01-23,UK,Seller refurbished,shipping included
+ML-000012,Local Marketplace,OrbitTab 11 tablet 128GB,TB-2001,Very Good,65.92,USD,2025-11-16,CA,Seller refurbished,local pickup
+ML-000013,Swappa,Nova Book 15 FHD used (2022),LP-1003,used - good,97.39,USD,2025-08-30,US,Seller refurbished,
+ML-000014,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,Excellent,226.46,USD,2026-06-18,IN,Untested,
+ML-000015,Local Marketplace,orbittabmini-faircondition,TB-2003,Refurbished,42.33,USD,2026-01-18,UK,Working,shipping included
+ML-000016,eBay,"Aster Book Pro14 - used, good",LP-1001,Fair,95.94,USD,2025-08-15,CA,Working,shipping included
+ML-000017,eBay,NovaBook Work 15 i7 notebook,LP-1003,Refurbished,118.87,USD,2025-07-05,US,Working,
+ML-000018,Swappa,Pulse Phone S unlocked used,PH-3002,Refurbished,85.52,USD,2025-06-30,CA,Working,buyer pays shipping
+ML-000019,eBay,OrbitTab 11 screen scratches,TB-2001,Very Good,80.29,USD,2026-01-06,US,Working,shipping included
+ML-000020,Swappa,Orbit Tab 11 WiFi used,TB-2001,For parts or not working,25.0,USD,2026-04-21,IN,Defective,buyer pays shipping
+ML-000021,eBay,Orbit Tab 11 WiFi used,TB-2001,Good,57.71,USD,2025-11-23,CA,Untested,shipping included
+ML-000022,Swappa,AsterBook 14 inch - parts/repair,LP-1001,For parts or not working,38.89,USD,2025-01-28,US,Defective,local pickup
+ML-000023,eBay,NovaBook Flex 14 OLED laptop,LP-1004,Refurbished,241.47,USD,2026-10-17,IN,Defective,
+ML-000024,Local Marketplace,Orbit Tab 11 WiFi used,TB-2001,Like New,82.75,USD,2025-12-29,US,Untested,shipping included
+ML-000025,Local Marketplace,AsterBook 14 inch - parts/repair,LP-1001,Very Good,117.83,USD,2025-01-28,UK,Seller refurbished,shipping included
+ML-000026,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,Refurbished,222.94,USD,2025-09-22,UK,Untested,shipping included
+ML-000027,Back Market,PulsePhone X 128GB unlocked,PH-3001,Very Good,111.71,USD,2026-06-13,CA,Seller refurbished,local pickup
+ML-000028,Back Market,OrbitTab Mini 8 inch,TB-2003,Like New,63.59,USD,2026-06-19,CA,Working,
+ML-000029,Local Marketplace,PulsePhone S - good condition,PH-3002,Like New,85.07,USD,2026-10-12,CA,Working,shipping included
+ML-000030,Swappa,Nova Book 15 FHD used (2022),,For parts or not working,34.19,USD,2026-07-13,CA,Seller refurbished,buyer pays shipping
+ML-000031,Local Marketplace,orbittabminiused,TB-2003,Good,40.4,USD,2025-07-05,DE,Working,buyer pays shipping
+ML-000032,eBay,AsterBook 16 - refurbished,LP-1005,used - good,331.98,USD,2025-08-18,DE,Untested,local pickup
+ML-000033,Back Market,AsterBook Pro 14 i7 512GB laptop,LP-1001,Fair,93.63,USD,2026-01-31,CA,Defective,
+ML-000034,Local Marketplace,AsterBook 14 inch - parts/repair,,Fair,84.19,USD,2026-08-09,DE,Working,
+ML-000035,Back Market,Nova Book Flex14 2-in-1,LP-1004,Excellent,211.47,USD,2026-10-12,DE,Untested,shipping included
+ML-000036,Back Market,Nova Book Flex14 2-in-1,LP-1004,Like New,272.51,USD,2025-02-17,UK,Untested,shipping included
+ML-000037,eBay,NovaBook 14 Flex - open box,LP-1004,Very Good,212.92,USD,2025-05-10,DE,Untested,buyer pays shipping
+ML-000038,Back Market,OrbitTab 11 tablet 128GB (2022),TB-2001,used - good,67.13,USD,2025-11-15,DE,Seller refurbished,shipping included
+ML-000039,Back Market,AsterBook Pro 16 i9 laptop,LP-1005,For parts or not working,101.83,USD,2026-10-25,UK,Defective,buyer pays shipping
+ML-000040,Swappa,NovaBook Flex 14 OLED laptop,,used - good,210.89,USD,2025-06-27,US,Working,local pickup
+ML-000041,Local Marketplace,Aster Book Air 13 - very good,LP-1002,Good,108.65,USD,2025-03-07,IN,Untested,shipping included
+ML-000042,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,used - good,307.42,USD,2026-01-11,US,Defective,buyer pays shipping
+ML-000043,Back Market,Pulse Phone X smartphone used,PH-3001,For parts or not working,28.2,USD,2025-07-03,UK,Defective,local pickup
+ML-000044,Back Market,OrbitTab Mini - fair condition,TB-2003,Very Good,55.37,USD,2026-02-15,DE,Seller refurbished,
+ML-000045,Local Marketplace,NovaBook Flex 14 OLED laptop,,Refurbished,273.3,USD,2026-05-04,DE,Untested,local pickup
+ML-000046,Local Marketplace,AsterBook Pro 14 i7 512GB laptop,LP-1001,Like New,176.84,USD,2025-12-21,CA,Seller refurbished,local pickup
+ML-000047,eBay,OrbitTab 11 screen scratches,TB-2001,Fair,40.23,USD,2026-08-31,DE,Working,
+ML-000048,Swappa,Pulse Phone S unlocked used,PH-3002,Like New,93.84,USD,2025-05-12,IN,Defective,shipping included
+ML-000049,eBay,OrbitTab 11 screen scratches,TB-2001,Like New,75.66,USD,2025-05-20,CA,Defective,local pickup
+ML-000050,Swappa,NovaBook Work 15 i7 notebook,,For parts or not working,35.68,USD,2025-01-28,US,Seller refurbished,local pickup
+ML-000051,Local Marketplace,OrbitTab Mini - fair condition,TB-2003,Excellent,50.93,USD,2025-11-26,DE,Seller refurbished,local pickup
+ML-000052,Local Marketplace,Orbit Tab Pro12 - excellent,TB-2002,For parts or not working,63.68,USD,2026-09-20,US,Working,shipping included
+ML-000053,Local Marketplace,Pulse Phone S unlocked used,PH-3002,Very Good,91.42,USD,2025-05-03,DE,Seller refurbished,shipping included
+ML-000054,Back Market,OrbitTab Mini 8 inch,TB-2003,For parts or not working,25.0,USD,2025-02-26,CA,Working,shipping included
+ML-000055,Back Market,Aster Book Air 13 - very good,,used - good,87.07,USD,2026-02-10,CA,Defective,buyer pays shipping
+ML-000056,Swappa,AsterBook 14 inch - parts/repair,,used - good,121.36,USD,2025-09-16,US,Defective,shipping included
+ML-000057,Local Marketplace,OrbitTab Pro 12 used,TB-2002,Like New,191.58,USD,2026-05-21,CA,Working,shipping included
+ML-000058,Local Marketplace,NovaBook Flex 14 OLED laptop (2022),LP-1004,For parts or not working,65.72,USD,2025-06-14,DE,Seller refurbished,buyer pays shipping
+ML-000059,Local Marketplace,"Aster Book Pro14 - used, good",LP-1001,Good,136.06,USD,2025-04-15,US,Working,
+ML-000060,eBay,Aster Book Air 13 - very good,LP-1002,used - good,88.44,USD,2025-07-04,UK,Untested,buyer pays shipping
+ML-000061,eBay,OrbitTab 11 tablet 128GB,TB-2001,used - good,56.31,USD,2025-06-25,US,Working,local pickup
+ML-000062,Back Market,OrbitTab Pro 12 OLED tablet,,Refurbished,176.2,USD,2026-08-16,US,Working,shipping included
+ML-000063,eBay,NovaBook Work 15 - refurbished,LP-1003,Very Good,126.42,USD,2025-02-01,US,Untested,
+ML-000064,Back Market,Aster Book Pro16 MiniLED (2022),,Excellent,378.42,USD,2026-11-24,US,Untested,local pickup
+ML-000065,Back Market,Pulse Phone X smartphone used,PH-3001,For parts or not working,30.78,USD,2026-06-11,CA,Defective,local pickup
+ML-000066,Local Marketplace,PulsePhone S 128GB,PH-3002,Fair,62.67,USD,2026-10-14,CA,Working,local pickup
+ML-000067,Local Marketplace,orbittabminiused,,Refurbished,40.94,USD,2026-01-04,CA,Working,shipping included
+ML-000068,eBay,PulsePhone S - good condition (2022),PH-3002,Refurbished,72.13,USD,2026-05-23,IN,Untested,
+ML-000069,Local Marketplace,AsterBook 14 inch - parts/repair,LP-1001,Refurbished,131.33,USD,2026-02-14,IN,Working,local pickup
+ML-000070,Back Market,Aster Book Air 13 - very good,LP-1002,For parts or not working,35.34,USD,2026-06-13,US,Defective,local pickup
+ML-000071,Local Marketplace,Nova Book Flex14 2-in-1,LP-1004,Like New,261.96,USD,2025-02-04,DE,Untested,local pickup
+ML-000072,Local Marketplace,PulsePhone X - cracked screen,PH-3001,Very Good,99.2,USD,2026-07-07,DE,Seller refurbished,shipping included
+ML-000073,Back Market,AsterBook Air 13 i5 laptop,LP-1002,Refurbished,114.85,USD,2026-09-03,US,Working,shipping included
+ML-000074,Back Market,AsterBook 14 inch - parts/repair,LP-1001,Good,125.59,USD,2026-02-19,UK,Seller refurbished,
+ML-000075,Local Marketplace,AsterBook 14 inch - parts/repair,LP-1001,Very Good,114.97,USD,2025-09-15,US,Working,buyer pays shipping
+ML-000076,eBay,OrbitTab Mini - fair condition,TB-2003,Refurbished,41.61,USD,2025-06-14,UK,Seller refurbished,buyer pays shipping
+ML-000077,Local Marketplace,AsterBook 16 - refurbished,LP-1005,Fair,281.16,USD,2025-03-19,CA,Working,shipping included
+ML-000078,Swappa,OrbitTab Mini - fair condition,TB-2003,For parts or not working,25.0,USD,2025-12-31,UK,Defective,buyer pays shipping
+ML-000079,Swappa,AsterBook Air 13 i5 laptop,,used - good,101.9,USD,2026-10-27,UK,Defective,
+ML-000080,Swappa,PulsePhone X - cracked screen,,used - good,80.88,USD,2026-03-25,DE,Untested,shipping included
+ML-000081,Local Marketplace,PulsePhone S 128GB,PH-3002,Very Good,75.27,USD,2025-04-12,DE,Untested,shipping included
+ML-000082,Back Market,Nova Book Flex14 2-in-1,LP-1004,used - good,225.52,USD,2026-03-14,US,Working,
+ML-000083,Swappa,OrbitTab Mini - fair condition,,Fair,35.08,USD,2026-03-10,IN,Working,
+ML-000084,Local Marketplace,Orbit Tab Mini used,TB-2003,Excellent,42.2,USD,2025-09-21,DE,Working,buyer pays shipping
+ML-000085,eBay,Orbit Tab Pro12 - excellent,,Excellent,196.17,USD,2026-01-04,CA,Defective,buyer pays shipping
+ML-000086,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Excellent,53.83,USD,2025-12-15,CA,Defective,local pickup
+ML-000087,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Very Good,39.41,USD,2025-11-21,IN,Working,local pickup
+ML-000088,Swappa,Nova Book 15 FHD used,LP-1003,Very Good,96.89,USD,2025-10-04,US,Working,
+ML-000089,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,For parts or not working,72.2,USD,2026-06-09,DE,Untested,local pickup
+ML-000090,Back Market,AsterBook 16 - refurbished (2022),LP-1005,Good,381.61,USD,2025-01-19,US,Untested,shipping included
+ML-000091,eBay,Pulse Phone X smartphone used,PH-3001,Excellent,100.68,USD,2025-04-27,DE,Defective,
+ML-000092,Back Market,pulsephonesunlockedused,PH-3002,For parts or not working,25.0,USD,2026-10-01,DE,Defective,
+ML-000093,Back Market,Orbit Tab 11 WiFi used,,Fair,52.69,USD,2025-11-16,US,Untested,local pickup
+ML-000094,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,Like New,522.02,USD,2025-09-03,CA,Untested,
+ML-000095,Swappa,AsterBook Pro 14 i7 512GB laptop,LP-1001,Very Good,155.0,USD,2025-05-19,CA,Untested,
+ML-000096,eBay,OrbitTab Mini - fair condition,TB-2003,Fair,34.26,USD,2026-10-14,DE,Untested,buyer pays shipping
+ML-000097,Local Marketplace,AsterBook Pro 14 i7 512GB laptop,LP-1001,Refurbished,140.12,USD,2025-02-27,CA,Defective,local pickup
+ML-000098,Back Market,Aster Book Air 13 - very good,LP-1002,Fair,82.97,USD,2025-05-27,US,Seller refurbished,
+ML-000099,Back Market,Orbit Tab Mini used,TB-2003,Very Good,53.93,USD,2025-07-23,IN,Working,local pickup
+ML-000100,Back Market,"AsterBook Air 13, battery issue",LP-1002,Excellent,126.76,USD,2025-10-21,IN,Seller refurbished,
+ML-000101,Back Market,Nova Book 15 FHD used,LP-1003,Fair,73.69,USD,2025-03-16,CA,Seller refurbished,buyer pays shipping
+ML-000102,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,Fair,153.12,USD,2026-07-18,US,Untested,buyer pays shipping
+ML-000103,Back Market,Nova Book Flex14 2-in-1,LP-1004,Very Good,225.08,USD,2025-10-06,DE,Working,buyer pays shipping
+ML-000104,Swappa,PulsePhone S - good condition,,Like New,110.4,USD,2025-08-27,CA,Working,local pickup
+ML-000105,eBay,PulsePhone X 128GB unlocked,PH-3001,Very Good,100.79,USD,2025-06-16,UK,Working,
+ML-000106,eBay,Nova Book Flex14 2-in-1,LP-1004,Excellent,278.6,USD,2026-11-21,US,Defective,shipping included
+ML-000107,eBay,Orbit Tab Mini used,TB-2003,used - good,41.43,USD,2026-04-27,UK,Defective,local pickup
+ML-000108,Swappa,"Aster Book Pro14 - used, good",LP-1001,Very Good,120.9,USD,2025-06-10,IN,Working,shipping included
+ML-000109,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,Like New,244.59,USD,2026-08-25,DE,Untested,shipping included
+ML-000110,Swappa,Orbit Tab 11 WiFi used,,Refurbished,66.44,USD,2026-07-19,DE,Untested,local pickup
+ML-000111,Local Marketplace,AsterBook 16 - refurbished,LP-1005,Excellent,473.24,USD,2025-10-03,US,Working,local pickup
+ML-000112,eBay,"Aster Book Pro14 - used, good",LP-1001,Fair,85.57,USD,2025-11-18,DE,Working,local pickup
+ML-000113,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Fair,36.59,USD,2025-05-03,UK,Working,shipping included
+ML-000114,eBay,PulsePhone S 128GB,PH-3002,Refurbished,76.94,USD,2025-01-24,IN,Working,shipping included
+ML-000115,Swappa,OrbitTab Pro 12 used,TB-2002,Refurbished,208.48,USD,2026-08-31,IN,Untested,local pickup
+ML-000116,Swappa,pulsephones-goodcondition,PH-3002,Like New,115.57,USD,2025-02-20,DE,Working,
+ML-000117,eBay,AsterBook 16 - refurbished,LP-1005,Very Good,437.61,USD,2026-07-13,US,Defective,buyer pays shipping
+ML-000118,Back Market,Pulse Phone X smartphone used,,Like New,98.4,USD,2025-07-01,US,Working,local pickup
+ML-000119,Swappa,Nova Book 15 FHD used,LP-1003,used - good,106.97,USD,2026-04-29,DE,Untested,buyer pays shipping
+ML-000120,eBay,OrbitTab Pro 12 used (2022),TB-2002,Excellent,231.02,USD,2026-11-22,DE,Seller refurbished,buyer pays shipping
+ML-000121,Swappa,OrbitTab Pro 12 used,TB-2002,Very Good,189.74,USD,2026-11-29,US,Defective,shipping included
+ML-000122,Local Marketplace,NovaBook Work 15 i7 notebook,,Fair,72.46,USD,2026-05-26,US,Working,
+ML-000123,Local Marketplace,novabookwork15-refurbished,LP-1003,Good,94.81,USD,2026-01-26,DE,Working,
+ML-000124,Local Marketplace,PulsePhone S 128GB,PH-3002,Fair,68.47,USD,2025-02-07,CA,Working,buyer pays shipping
+ML-000125,Local Marketplace,NovaBook Work 15 i7 notebook,LP-1003,Fair,73.58,USD,2026-05-30,DE,Working,
+ML-000126,Swappa,PulsePhone S - good condition,,Refurbished,78.33,USD,2026-03-31,UK,Working,
+ML-000127,Back Market,Nova Book Flex14 2-in-1,LP-1004,used - good,175.84,USD,2025-06-21,DE,Defective,shipping included
+ML-000128,Back Market,AsterBook 14 inch - parts/repair,LP-1001,Fair,94.26,USD,2025-09-23,CA,Defective,
+ML-000129,eBay,NovaBook Work 15 - refurbished,LP-1003,Refurbished,129.28,USD,2025-10-29,DE,Defective,local pickup
+ML-000130,Swappa,novabookwork15i7notebook,LP-1003,used - good,97.0,USD,2025-03-28,DE,Working,shipping included
+ML-000131,Local Marketplace,Pulse Phone S unlocked used,PH-3002,Like New,90.63,USD,2025-01-15,US,Working,buyer pays shipping
+ML-000132,eBay,Aster Book Air 13 - very good,LP-1002,Fair,65.28,USD,2025-01-01,US,Untested,buyer pays shipping
+ML-000133,Back Market,Orbit Tab 11 WiFi used,,Good,70.4,USD,2025-01-17,US,Working,shipping included
+ML-000134,Swappa,AsterBook 16 - refurbished,LP-1005,For parts or not working,128.22,USD,2026-03-03,US,Untested,shipping included
+ML-000135,Back Market,Aster Book Pro16 MiniLED,LP-1005,Like New,529.38,USD,2025-09-26,US,Untested,buyer pays shipping
+ML-000136,Back Market,Pulse Phone X smartphone used,PH-3001,Fair,77.07,USD,2025-02-10,DE,Seller refurbished,shipping included
+ML-000137,Local Marketplace,Orbit Tab Pro12 - excellent,TB-2002,Like New,198.82,USD,2025-11-15,UK,Seller refurbished,shipping included
+ML-000138,eBay,NovaBook Work 15 - refurbished,,Fair,71.79,USD,2025-01-06,IN,Working,local pickup
+ML-000139,Swappa,NovaBook Work 15 - refurbished,LP-1003,Good,110.17,USD,2025-09-13,DE,Seller refurbished,local pickup
+ML-000140,Swappa,PulsePhone S - good condition,PH-3002,used - good,67.47,USD,2025-11-26,US,Defective,shipping included
+ML-000141,Swappa,"AsterBook Air 13, battery issue",LP-1002,Excellent,100.3,USD,2026-07-24,UK,Working,buyer pays shipping
+ML-000142,eBay,OrbitTab Pro 12 used,,For parts or not working,47.31,USD,2026-09-04,IN,Untested,
+ML-000143,Back Market,Pulse Phone S unlocked used,PH-3002,For parts or not working,25.0,USD,2025-04-20,UK,Working,
+ML-000144,Back Market,PulsePhone X - cracked screen (2022),PH-3001,Like New,115.03,USD,2025-06-29,UK,Working,local pickup
+ML-000145,Back Market,OrbitTab Mini 8 inch,TB-2003,Excellent,44.33,USD,2026-03-31,CA,Untested,
+ML-000146,eBay,Aster Book Air 13 - very good,LP-1002,Excellent,129.26,USD,2026-05-16,IN,Defective,shipping included
+ML-000147,Local Marketplace,pulsephonesunlockedused,PH-3002,Good,75.3,USD,2025-02-12,US,Defective,
+ML-000148,eBay,OrbitTab Mini - fair condition,TB-2003,Refurbished,49.59,USD,2026-01-19,DE,Working,shipping included
+ML-000149,Back Market,AsterBook 16 - refurbished (2022),,For parts or not working,99.08,USD,2026-02-20,IN,Untested,
+ML-000150,Back Market,pulsephonexsmartphoneused,PH-3001,used - good,75.88,USD,2026-06-09,CA,Untested,local pickup
+ML-000151,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,used - good,140.15,USD,2026-10-25,UK,Untested,buyer pays shipping
+ML-000152,Back Market,NovaBook 14 Flex - open box,LP-1004,Like New,253.16,USD,2026-02-03,US,Seller refurbished,
+ML-000153,Back Market,"Aster Book Pro14 - used, good",LP-1001,Good,102.52,USD,2026-07-07,UK,Working,
+ML-000154,Swappa,"AsterBook Air 13, battery issue",LP-1002,Refurbished,95.63,USD,2025-01-04,IN,Working,
+ML-000155,eBay,PulsePhone X - cracked screen,PH-3001,Good,98.55,USD,2026-06-08,DE,Defective,
+ML-000156,eBay,PulsePhone S 128GB,PH-3002,Good,77.96,USD,2025-03-10,IN,Seller refurbished,buyer pays shipping
+ML-000157,eBay,Orbit Tab 11 WiFi used,TB-2001,used - good,54.29,USD,2025-05-31,DE,Working,shipping included
+ML-000158,Swappa,"AsterBook Air 13, battery issue",LP-1002,Like New,121.78,USD,2025-11-08,US,Working,buyer pays shipping
+ML-000159,eBay,NovaBook Flex 14 OLED laptop,LP-1004,Like New,293.15,USD,2026-07-25,CA,Defective,buyer pays shipping
+ML-000160,eBay,"Aster Book Pro14 - used, good",LP-1001,used - good,106.61,USD,2025-07-06,US,Untested,
+ML-000161,Swappa,AsterBook 16 - refurbished,LP-1005,Refurbished,386.22,USD,2025-05-24,DE,Untested,
+ML-000162,Local Marketplace,"AsterBook Air 13, battery issue",,Good,92.35,USD,2026-11-06,US,Untested,buyer pays shipping
+ML-000163,eBay,PulsePhone X 128GB unlocked,PH-3001,Refurbished,86.45,USD,2026-10-29,CA,Untested,local pickup
+ML-000164,eBay,AsterBook 14 inch - parts/repair,LP-1001,For parts or not working,34.57,USD,2026-03-28,CA,Defective,buyer pays shipping
+ML-000165,eBay,NovaBook 14 Flex - open box,LP-1004,Like New,284.25,USD,2025-11-12,US,Seller refurbished,buyer pays shipping
+ML-000166,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Refurbished,45.55,USD,2025-08-21,DE,Defective,shipping included
+ML-000167,eBay,Nova Book 15 FHD used (2022),,For parts or not working,32.1,USD,2026-10-22,CA,Defective,shipping included
+ML-000168,eBay,NovaBook Work 15 - refurbished,LP-1003,Fair,68.72,USD,2026-08-13,IN,Working,buyer pays shipping
+ML-000169,Back Market,OrbitTab Pro 12 OLED tablet,TB-2002,Like New,253.74,USD,2025-02-14,IN,Working,local pickup
+ML-000170,Back Market,"AsterBook Air 13, battery issue",,Very Good,109.24,USD,2025-01-01,UK,Untested,shipping included
+ML-000171,Local Marketplace,orbittab11tablet128gb,TB-2001,used - good,55.19,USD,2026-10-03,CA,Seller refurbished,shipping included
+ML-000172,eBay,AsterBook 14 inch - parts/repair,,Like New,139.88,USD,2026-04-28,US,Seller refurbished,local pickup
+ML-000173,Back Market,NovaBook Work 15 - refurbished,,Excellent,147.14,USD,2026-05-12,IN,Working,
+ML-000174,Local Marketplace,Pulse Phone S unlocked used (2022),,Fair,53.68,USD,2026-10-17,DE,Working,shipping included
+ML-000175,Swappa,OrbitTab Mini 8 inch,TB-2003,Excellent,44.61,USD,2026-08-27,UK,Defective,shipping included
+ML-000176,Back Market,Nova Book 15 FHD used,,Excellent,120.24,USD,2026-03-29,DE,Defective,shipping included
+ML-000177,Swappa,OrbitTab Pro 12 used,TB-2002,Very Good,218.8,USD,2026-10-07,IN,Seller refurbished,buyer pays shipping
+ML-000178,eBay,asterbookpro14i7512gblaptop,LP-1001,Refurbished,132.8,USD,2025-03-08,IN,Seller refurbished,local pickup
+ML-000179,Local Marketplace,PulsePhone X 128GB unlocked,PH-3001,Very Good,78.29,USD,2025-09-06,UK,Seller refurbished,buyer pays shipping
+ML-000180,Local Marketplace,OrbitTab Pro 12 used,TB-2002,Very Good,165.53,USD,2026-05-02,CA,Untested,shipping included
+ML-000181,eBay,Nova Book 15 FHD used,,Excellent,107.79,USD,2025-11-04,DE,Defective,shipping included
+ML-000182,Swappa,AsterBook Pro 14 i7 512GB laptop,LP-1001,Excellent,140.37,USD,2025-07-19,UK,Seller refurbished,local pickup
+ML-000183,Back Market,PulsePhone S - good condition,PH-3002,Excellent,91.95,USD,2025-03-22,UK,Defective,
+ML-000184,Local Marketplace,Nova Book Flex14 2-in-1,,Fair,146.99,USD,2026-01-22,DE,Untested,
+ML-000185,eBay,AsterBook Pro 14 i7 512GB laptop,LP-1001,Very Good,114.61,USD,2026-01-31,US,Untested,shipping included
+ML-000186,Local Marketplace,"Aster Book Pro14 - used, good",LP-1001,Like New,145.34,USD,2025-06-09,IN,Untested,shipping included
+ML-000187,Swappa,OrbitTab Mini - fair condition,TB-2003,Excellent,55.05,USD,2026-03-25,IN,Working,buyer pays shipping
+ML-000188,Back Market,Orbit Tab 11 WiFi used,TB-2001,Refurbished,74.25,USD,2025-03-15,US,Working,shipping included
+ML-000189,eBay,AsterBook Air 13 i5 laptop,LP-1002,Like New,122.3,USD,2026-03-16,US,Untested,buyer pays shipping
+ML-000190,eBay,PulsePhone X - cracked screen,PH-3001,Fair,66.57,USD,2025-12-10,CA,Seller refurbished,buyer pays shipping
+ML-000191,Local Marketplace,Aster Book Pro16 MiniLED (2022),LP-1005,Good,310.5,USD,2025-08-12,CA,Untested,shipping included
+ML-000192,Local Marketplace,OrbitTab Mini 8 inch (2022),TB-2003,Very Good,54.81,USD,2025-02-20,CA,Seller refurbished,local pickup
+ML-000193,Local Marketplace,OrbitTab 11 tablet 128GB (2022),,used - good,50.36,USD,2025-03-13,UK,Seller refurbished,buyer pays shipping
+ML-000194,Local Marketplace,PulsePhone S - good condition,PH-3002,Fair,66.17,USD,2026-02-27,DE,Seller refurbished,local pickup
+ML-000195,eBay,OrbitTab Pro 12 OLED tablet,TB-2002,Good,139.87,USD,2025-07-12,UK,Working,buyer pays shipping
+ML-000196,eBay,Nova Book Flex14 2-in-1,LP-1004,used - good,197.85,USD,2025-07-24,UK,Untested,shipping included
+ML-000197,eBay,AsterBook Air 13 i5 laptop,LP-1002,Good,103.45,USD,2026-04-15,DE,Untested,buyer pays shipping
+ML-000198,Back Market,asterbookpro16i9laptop,LP-1005,Like New,457.49,USD,2025-08-18,UK,Seller refurbished,buyer pays shipping
+ML-000199,Back Market,OrbitTab Pro 12 used,TB-2002,used - good,155.22,USD,2025-08-11,DE,Working,buyer pays shipping
+ML-000200,Back Market,PulsePhone X 128GB unlocked,PH-3001,Very Good,82.46,USD,2026-03-29,DE,Defective,shipping included
+ML-000201,Swappa,AsterBook 16 - refurbished,LP-1005,Very Good,373.59,USD,2025-12-21,US,Defective,buyer pays shipping
+ML-000202,Swappa,NovaBook Work 15 - refurbished,LP-1003,Excellent,144.34,USD,2026-08-29,DE,Defective,local pickup
+ML-000203,Local Marketplace,Orbit Tab Mini used,TB-2003,Fair,30.62,USD,2025-11-04,US,Working,
+ML-000204,Swappa,PulsePhone X 128GB unlocked,PH-3001,used - good,69.44,USD,2026-10-10,US,Untested,local pickup
+ML-000205,eBay,AsterBook Pro 16 i9 laptop,LP-1005,Good,390.31,USD,2026-01-01,CA,Untested,local pickup
+ML-000206,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,For parts or not working,68.29,USD,2025-03-12,US,Defective,shipping included
+ML-000207,Swappa,OrbitTab 11 tablet 128GB,TB-2001,Good,67.02,USD,2026-03-10,US,Untested,
+ML-000208,Back Market,Orbit Tab 11 WiFi used,,Like New,71.59,USD,2025-10-09,DE,Seller refurbished,
+ML-000209,Local Marketplace,PulsePhone X - cracked screen,PH-3001,For parts or not working,27.53,USD,2026-01-29,CA,Defective,shipping included
+ML-000210,Swappa,Aster Book Air 13 - very good,LP-1002,Good,76.91,USD,2025-08-14,DE,Seller refurbished,shipping included
+ML-000211,eBay,AsterBook Pro 14 i7 512GB laptop,LP-1001,Like New,154.05,USD,2026-09-07,IN,Untested,buyer pays shipping
+ML-000212,eBay,OrbitTab Mini - fair condition,TB-2003,used - good,33.59,USD,2026-01-26,US,Defective,
+ML-000213,Back Market,NovaBook Work 15 - refurbished,LP-1003,Like New,153.02,USD,2025-01-15,DE,Untested,shipping included
+ML-000214,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,Like New,283.01,USD,2026-07-09,UK,Seller refurbished,
+ML-000215,Back Market,Aster Book Pro16 MiniLED,LP-1005,used - good,320.87,USD,2026-01-22,DE,Seller refurbished,
+ML-000216,Back Market,OrbitTab 11 screen scratches,TB-2001,Very Good,67.11,USD,2026-01-30,IN,Seller refurbished,local pickup
+ML-000217,Local Marketplace,OrbitTab Pro 12 used,TB-2002,Excellent,223.59,USD,2026-04-18,UK,Untested,local pickup
+ML-000218,Swappa,OrbitTab Mini 8 inch,TB-2003,Fair,28.95,USD,2026-03-03,CA,Defective,
+ML-000219,Back Market,Nova Book Flex14 2-in-1,LP-1004,Refurbished,238.46,USD,2025-10-17,US,Seller refurbished,local pickup
+ML-000220,Back Market,"Aster Book Pro14 - used, good",LP-1001,Good,129.53,USD,2026-07-21,UK,Defective,local pickup
+ML-000221,Local Marketplace,"AsterBook Air 13, battery issue",,Good,102.1,USD,2026-10-05,IN,Working,local pickup
+ML-000222,Swappa,AsterBook 16 - refurbished,LP-1005,Fair,232.56,USD,2026-08-30,UK,Seller refurbished,buyer pays shipping
+ML-000223,Back Market,PulsePhone X 128GB unlocked,,Good,83.67,USD,2026-08-09,US,Working,buyer pays shipping
+ML-000224,Swappa,AsterBook Pro 14 i7 512GB laptop,,Very Good,123.76,USD,2026-07-10,DE,Working,buyer pays shipping
+ML-000225,eBay,NovaBook 14 Flex - open box,LP-1004,Fair,144.36,USD,2026-09-12,UK,Untested,buyer pays shipping
+ML-000226,Back Market,OrbitTab Mini - fair condition (2022),TB-2003,Good,42.83,USD,2026-08-27,UK,Untested,buyer pays shipping
+ML-000227,Back Market,AsterBook 14 inch - parts/repair,LP-1001,Fair,100.91,USD,2026-10-10,DE,Defective,local pickup
+ML-000228,Local Marketplace,AsterBook 14 inch - parts/repair,LP-1001,Very Good,152.59,USD,2026-11-12,CA,Defective,
+ML-000229,Local Marketplace,NovaBook Work 15 i7 notebook,LP-1003,Refurbished,110.45,USD,2025-04-09,DE,Defective,buyer pays shipping
+ML-000230,eBay,"AsterBook Air 13, battery issue",LP-1002,For parts or not working,25.37,USD,2026-06-05,IN,Defective,buyer pays shipping
+ML-000231,eBay,OrbitTab Pro 12 used,TB-2002,Refurbished,186.91,USD,2026-07-14,DE,Untested,buyer pays shipping
+ML-000232,Back Market,OrbitTab 11 screen scratches,TB-2001,Excellent,62.98,USD,2026-07-18,US,Defective,
+ML-000233,Back Market,PulsePhone S - good condition,PH-3002,Excellent,83.21,USD,2025-11-03,US,Seller refurbished,shipping included
+ML-000234,Back Market,orbittab11screenscratches,TB-2001,Excellent,65.97,USD,2025-06-22,UK,Untested,buyer pays shipping
+ML-000235,Back Market,Orbit Tab Pro12 - excellent,,Refurbished,208.21,USD,2026-02-26,UK,Seller refurbished,buyer pays shipping
+ML-000236,eBay,NovaBook Work 15 - refurbished,LP-1003,Excellent,123.07,USD,2025-07-13,CA,Untested,local pickup
+ML-000237,eBay,PulsePhone S - good condition,PH-3002,Refurbished,75.85,USD,2026-03-26,US,Defective,local pickup
+ML-000238,eBay,Pulse Phone S unlocked used,PH-3002,Very Good,93.17,USD,2025-02-13,UK,Defective,local pickup
+ML-000239,Swappa,PulsePhone X 128GB unlocked (2022),PH-3001,For parts or not working,25.0,USD,2025-05-04,IN,Working,buyer pays shipping
+ML-000240,Local Marketplace,NovaBook Work 15 i7 notebook,LP-1003,used - good,89.77,USD,2025-07-27,UK,Seller refurbished,buyer pays shipping
+ML-000241,Swappa,AsterBook Pro 16 i9 laptop,LP-1005,Refurbished,446.43,USD,2025-10-19,US,Seller refurbished,
+ML-000242,Back Market,OrbitTab 11 screen scratches,,Good,58.99,USD,2025-06-18,UK,Seller refurbished,buyer pays shipping
+ML-000243,eBay,Aster Book Air 13 - very good,LP-1002,used - good,84.43,USD,2026-03-03,UK,Seller refurbished,
+ML-000244,eBay,NovaBook Flex 14 OLED laptop,,Very Good,190.82,USD,2025-07-14,IN,Seller refurbished,buyer pays shipping
+ML-000245,Back Market,Pulse Phone S unlocked used,PH-3002,used - good,68.16,USD,2025-03-08,CA,Untested,buyer pays shipping
+ML-000246,eBay,PulsePhone X 128GB unlocked,PH-3001,Fair,67.91,USD,2025-03-06,IN,Untested,buyer pays shipping
+ML-000247,Back Market,orbittabpro12oledtablet,TB-2002,For parts or not working,49.07,USD,2026-09-10,DE,Defective,shipping included
+ML-000248,Local Marketplace,AsterBook Pro 14 i7 512GB laptop,LP-1001,Excellent,144.84,USD,2026-04-14,IN,Working,
+ML-000249,Back Market,OrbitTab Mini - fair condition,TB-2003,Refurbished,54.29,USD,2026-08-19,IN,Seller refurbished,
+ML-000250,eBay,Orbit Tab Pro12 - excellent,TB-2002,Fair,150.99,USD,2025-12-26,DE,Seller refurbished,
+ML-000251,Swappa,AsterBook 16 - refurbished,LP-1005,Fair,295.6,USD,2026-05-12,CA,Untested,local pickup
+ML-000252,Back Market,Pulse Phone X smartphone used,PH-3001,For parts or not working,25.0,USD,2026-11-13,IN,Seller refurbished,buyer pays shipping
+ML-000253,eBay,PulsePhone X 128GB unlocked,PH-3001,Like New,113.71,USD,2026-08-22,US,Working,buyer pays shipping
+ML-000254,Swappa,AsterBook 16 - refurbished,LP-1005,Fair,230.14,USD,2025-05-20,DE,Working,
+ML-000255,eBay,Pulse Phone X smartphone used,,Good,77.43,USD,2025-07-02,CA,Working,
+ML-000256,Local Marketplace,orbittab11tablet128gb,TB-2001,used - good,65.37,USD,2025-02-10,DE,Working,local pickup
+ML-000257,Swappa,Nova Book 15 FHD used,LP-1003,Very Good,123.6,USD,2026-11-03,CA,Untested,buyer pays shipping
+ML-000258,Back Market,OrbitTab 11 screen scratches (2022),TB-2001,Like New,69.56,USD,2026-11-04,CA,Untested,shipping included
+ML-000259,Local Marketplace,Nova Book Flex14 2-in-1,LP-1004,Excellent,212.59,USD,2026-11-03,UK,Working,shipping included
+ML-000260,Swappa,pulsephonex128gbunlocked,PH-3001,Like New,119.52,USD,2026-01-29,IN,Defective,buyer pays shipping
+ML-000261,Back Market,asterbookpro14i7512gblaptop,,Like New,144.71,USD,2025-08-07,US,Untested,local pickup
+ML-000262,Local Marketplace,Pulse Phone S unlocked used,PH-3002,Very Good,85.52,USD,2026-07-12,US,Working,shipping included
+ML-000263,eBay,Pulse Phone S unlocked used,PH-3002,Refurbished,78.62,USD,2025-10-27,IN,Defective,
+ML-000264,Back Market,Orbit Tab 11 WiFi used,TB-2001,Fair,52.16,USD,2025-01-22,DE,Working,buyer pays shipping
+ML-000265,Local Marketplace,AsterBook 16 - refurbished,LP-1005,Fair,282.36,USD,2025-11-29,DE,Untested,buyer pays shipping
+ML-000266,Back Market,"Aster Book Pro14 - used, good",LP-1001,Refurbished,155.19,USD,2025-01-28,UK,Seller refurbished,local pickup
+ML-000267,Back Market,Orbit Tab Pro12 - excellent,TB-2002,Like New,227.7,USD,2026-11-02,IN,Defective,shipping included
+ML-000268,Local Marketplace,AsterBook Pro 14 i7 512GB laptop,LP-1001,Fair,92.01,USD,2025-07-14,UK,Untested,shipping included
+ML-000269,eBay,NovaBook 14 Flex - open box,,For parts or not working,54.86,USD,2026-05-09,DE,Seller refurbished,local pickup
+ML-000270,eBay,"Aster Book Pro14 - used, good",LP-1001,Fair,98.87,USD,2025-08-15,UK,Defective,buyer pays shipping
+ML-000271,Swappa,Aster Book Air 13 - very good,LP-1002,Excellent,98.3,USD,2025-03-19,CA,Working,shipping included
+ML-000272,Back Market,"asterbookair13,batteryissue",LP-1002,Very Good,121.24,USD,2026-05-17,IN,Untested,
+ML-000273,Back Market,NovaBook Work 15 i7 notebook,,Like New,159.86,USD,2026-08-17,UK,Seller refurbished,local pickup
+ML-000274,Swappa,Orbit Tab 11 WiFi used,TB-2001,used - good,61.75,USD,2026-10-09,UK,Seller refurbished,shipping included
+ML-000275,eBay,OrbitTab Pro 12 OLED tablet,TB-2002,For parts or not working,58.04,USD,2026-07-21,DE,Defective,local pickup
+ML-000276,eBay,AsterBook 14 inch - parts/repair,LP-1001,Fair,107.78,USD,2026-01-18,DE,Seller refurbished,
+ML-000277,Local Marketplace,Nova Book 15 FHD used,LP-1003,Excellent,126.13,USD,2025-08-02,DE,Seller refurbished,buyer pays shipping
+ML-000278,eBay,OrbitTab 11 tablet 128GB,TB-2001,Excellent,85.25,USD,2025-08-30,UK,Working,local pickup
+ML-000279,Local Marketplace,PulsePhone S - good condition,PH-3002,Like New,100.74,USD,2026-09-29,DE,Defective,shipping included
+ML-000280,Back Market,Pulse Phone X smartphone used,,Good,88.66,USD,2025-08-28,DE,Untested,shipping included
+ML-000281,eBay,OrbitTab Mini 8 inch,TB-2003,Very Good,41.91,USD,2026-03-02,CA,Defective,shipping included
+ML-000282,Swappa,AsterBook 16 - refurbished,LP-1005,Like New,533.96,USD,2025-10-25,CA,Working,shipping included
+ML-000283,eBay,"Aster Book Pro14 - used, good",LP-1001,Excellent,127.08,USD,2026-10-24,UK,Defective,shipping included
+ML-000284,Back Market,"AsterBook Air 13, battery issue",,Refurbished,91.98,USD,2025-08-30,DE,Working,buyer pays shipping
+ML-000285,Swappa,AsterBook Pro 14 i7 512GB laptop,,Fair,97.41,USD,2025-04-12,US,Defective,shipping included
+ML-000286,Back Market,OrbitTab Mini 8 inch,TB-2003,For parts or not working,25.0,USD,2025-12-11,US,Working,local pickup
+ML-000287,eBay,NovaBook Work 15 i7 notebook,LP-1003,Excellent,112.66,USD,2025-02-20,DE,Untested,
+ML-000288,eBay,AsterBook 16 - refurbished,,For parts or not working,102.17,USD,2025-02-26,UK,Defective,shipping included
+ML-000289,Back Market,Aster Book Pro16 MiniLED,LP-1005,Excellent,446.85,USD,2025-05-07,UK,Untested,shipping included
+ML-000290,Back Market,Nova Book Flex14 2-in-1,LP-1004,Like New,237.37,USD,2025-12-13,US,Untested,buyer pays shipping
+ML-000291,Back Market,OrbitTab Mini 8 inch,TB-2003,Fair,34.19,USD,2025-01-31,DE,Seller refurbished,buyer pays shipping
+ML-000292,Back Market,OrbitTab Mini 8 inch,TB-2003,Refurbished,43.14,USD,2025-06-04,UK,Defective,
+ML-000293,Swappa,NovaBook Work 15 - refurbished,LP-1003,For parts or not working,32.73,USD,2026-04-09,CA,Working,buyer pays shipping
+ML-000294,Swappa,Pulse Phone S unlocked used,PH-3002,used - good,69.32,USD,2025-03-28,UK,Defective,buyer pays shipping
+ML-000295,Swappa,AsterBook 14 inch - parts/repair,LP-1001,Fair,83.96,USD,2026-06-11,CA,Defective,buyer pays shipping
+ML-000296,Back Market,PulsePhone X 128GB unlocked,PH-3001,Very Good,102.37,USD,2025-09-14,CA,Working,local pickup
+ML-000297,Back Market,Orbit Tab 11 WiFi used,TB-2001,Very Good,63.43,USD,2026-08-17,CA,Untested,
+ML-000298,eBay,OrbitTab 11 screen scratches,TB-2001,used - good,61.02,USD,2025-04-23,US,Defective,buyer pays shipping
+ML-000299,Back Market,PulsePhone S - good condition,PH-3002,Refurbished,82.09,USD,2025-05-07,IN,Seller refurbished,shipping included
+ML-000300,eBay,AsterBook Pro 14 i7 512GB laptop,LP-1001,Good,124.82,USD,2026-03-30,US,Working,buyer pays shipping
+ML-000301,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,Like New,275.23,USD,2025-08-05,CA,Working,local pickup
+ML-000302,Swappa,AsterBook Air 13 i5 laptop,LP-1002,Good,102.42,USD,2025-03-12,CA,Working,shipping included
+ML-000303,Swappa,NovaBook Work 15 i7 notebook,LP-1003,Excellent,133.71,USD,2026-03-11,CA,Defective,local pickup
+ML-000304,Local Marketplace,Orbit Tab 11 WiFi used,TB-2001,Very Good,58.55,USD,2026-09-27,IN,Defective,
+ML-000305,Swappa,Orbit Tab 11 WiFi used,TB-2001,Fair,52.99,USD,2026-08-02,DE,Untested,buyer pays shipping
+ML-000306,Swappa,Aster Book Pro16 MiniLED,LP-1005,Refurbished,390.45,USD,2025-08-11,CA,Defective,
+ML-000307,Local Marketplace,Orbit Tab 11 WiFi used,TB-2001,Fair,48.61,USD,2025-04-17,DE,Defective,
+ML-000308,eBay,PulsePhone X - cracked screen,,Like New,113.7,USD,2025-10-26,DE,Working,local pickup
+ML-000309,eBay,AsterBook 14 inch - parts/repair,,Excellent,142.25,USD,2026-07-11,DE,Working,buyer pays shipping
+ML-000310,Local Marketplace,Orbit Tab Pro12 - excellent,TB-2002,Like New,242.57,USD,2025-01-22,DE,Seller refurbished,shipping included
+ML-000311,eBay,Orbit Tab 11 WiFi used,TB-2001,Good,62.51,USD,2025-11-28,US,Working,shipping included
+ML-000312,Swappa,Pulse Phone X smartphone used,PH-3001,For parts or not working,25.0,USD,2026-01-02,CA,Working,local pickup
+ML-000313,Local Marketplace,asterbookpro14i7512gblaptop,LP-1001,Good,119.82,USD,2026-01-11,CA,Untested,
+ML-000314,Swappa,NovaBook Work 15 i7 notebook,LP-1003,Excellent,130.33,USD,2026-01-24,CA,Defective,
+ML-000315,Local Marketplace,"AsterBook Air 13, battery issue (2022)",,Very Good,121.4,USD,2025-12-05,CA,Seller refurbished,shipping included
+ML-000316,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,Excellent,123.06,USD,2025-02-26,DE,Seller refurbished,buyer pays shipping
+ML-000317,Swappa,Orbit Tab Mini used (2022),TB-2003,For parts or not working,25.0,USD,2025-05-03,UK,Seller refurbished,shipping included
+ML-000318,Swappa,"Aster Book Pro14 - used, good",LP-1001,Refurbished,124.64,USD,2026-06-10,US,Defective,shipping included
+ML-000319,Swappa,PulsePhone S - good condition,PH-3002,Like New,85.75,USD,2025-11-11,DE,Working,local pickup
+ML-000320,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,Very Good,201.33,USD,2026-04-24,US,Untested,shipping included
+ML-000321,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,For parts or not working,96.4,USD,2026-02-26,DE,Defective,
+ML-000322,Swappa,PulsePhone X 128GB unlocked,PH-3001,Good,71.03,USD,2026-06-25,US,Seller refurbished,
+ML-000323,eBay,Orbit Tab 11 WiFi used,TB-2001,For parts or not working,25.0,USD,2026-07-02,DE,Defective,local pickup
+ML-000324,Swappa,OrbitTab 11 tablet 128GB,TB-2001,Very Good,61.03,USD,2025-01-15,CA,Untested,shipping included
+ML-000325,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,Like New,106.42,USD,2026-08-15,US,Defective,
+ML-000326,Swappa,OrbitTab Mini 8 inch,TB-2003,For parts or not working,25.0,USD,2026-09-13,CA,Defective,local pickup
+ML-000327,Swappa,Nova Book Flex14 2-in-1,LP-1004,Fair,175.02,USD,2026-07-09,CA,Working,
+ML-000328,Local Marketplace,PulsePhone S - good condition,PH-3002,Refurbished,82.46,USD,2025-01-30,CA,Defective,local pickup
+ML-000329,eBay,OrbitTab Mini 8 inch,,Excellent,44.36,USD,2026-03-07,CA,Seller refurbished,
+ML-000330,Back Market,OrbitTab Mini 8 inch,,Refurbished,41.24,USD,2026-02-27,US,Seller refurbished,local pickup
+ML-000331,Local Marketplace,OrbitTab Pro 12 used,TB-2002,Excellent,212.0,USD,2025-11-07,DE,Seller refurbished,buyer pays shipping
+ML-000332,eBay,NovaBook Work 15 - refurbished,LP-1003,Very Good,95.67,USD,2025-09-02,US,Working,buyer pays shipping
+ML-000333,eBay,PulsePhone S - good condition,PH-3002,Like New,110.3,USD,2025-12-30,UK,Untested,shipping included
+ML-000334,Local Marketplace,Orbit Tab 11 WiFi used,TB-2001,used - good,66.72,USD,2026-07-05,UK,Seller refurbished,local pickup
+ML-000335,eBay,"asterbookpro14-used,good",LP-1001,Refurbished,118.01,USD,2026-01-21,IN,Working,
+ML-000336,eBay,OrbitTab Mini 8 inch,,Very Good,46.97,USD,2025-02-17,CA,Untested,shipping included
+ML-000337,eBay,OrbitTab Mini 8 inch,TB-2003,Fair,28.93,USD,2026-07-22,US,Working,shipping included
+ML-000338,Swappa,OrbitTab Pro 12 used,TB-2002,Refurbished,221.0,USD,2026-06-20,DE,Defective,shipping included
+ML-000339,eBay,OrbitTab Mini 8 inch,TB-2003,Fair,38.13,USD,2025-02-06,IN,Defective,buyer pays shipping
+ML-000340,Local Marketplace,Pulse Phone X smartphone used,PH-3001,For parts or not working,27.38,USD,2025-06-19,IN,Seller refurbished,local pickup
+ML-000341,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,used - good,143.41,USD,2026-02-16,DE,Seller refurbished,shipping included
+ML-000342,Back Market,Orbit Tab 11 WiFi used,TB-2001,Refurbished,61.76,USD,2026-02-17,IN,Defective,
+ML-000343,eBay,NovaBook Work 15 i7 notebook,LP-1003,used - good,90.31,USD,2025-08-12,DE,Defective,
+ML-000344,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,used - good,169.17,USD,2026-05-19,UK,Untested,local pickup
+ML-000345,Back Market,Nova Book 15 FHD used,,Fair,72.36,USD,2025-11-03,IN,Seller refurbished,
+ML-000346,Local Marketplace,PulsePhone X - cracked screen,PH-3001,Fair,61.42,USD,2025-01-14,DE,Defective,
+ML-000347,Swappa,Orbit Tab 11 WiFi used,TB-2001,used - good,56.45,USD,2025-04-25,US,Working,shipping included
+ML-000348,Back Market,PulsePhone X 128GB unlocked,PH-3001,Refurbished,80.1,USD,2026-01-09,US,Untested,buyer pays shipping
+ML-000349,Back Market,PulsePhone X 128GB unlocked,PH-3001,Excellent,105.89,USD,2025-06-09,UK,Defective,shipping included
+ML-000350,eBay,asterbookair13i5laptop,LP-1002,used - good,101.98,USD,2026-09-23,UK,Working,local pickup
+ML-000351,Back Market,AsterBook 16 - refurbished,LP-1005,Very Good,356.64,USD,2025-07-27,US,Working,
+ML-000352,Back Market,pulsephonex-crackedscreen,,For parts or not working,26.87,USD,2025-09-24,DE,Working,
+ML-000353,eBay,OrbitTab Pro 12 used,,Refurbished,196.54,USD,2026-04-07,UK,Defective,local pickup
+ML-000354,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,For parts or not working,62.62,USD,2025-10-22,UK,Defective,shipping included
+ML-000355,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,Very Good,452.06,USD,2026-04-06,UK,Seller refurbished,buyer pays shipping
+ML-000356,Local Marketplace,"asterbookpro14-used,good",LP-1001,Like New,165.81,USD,2026-04-03,UK,Untested,
+ML-000357,Back Market,Orbit Tab 11 WiFi used,TB-2001,used - good,53.68,USD,2026-07-07,CA,Untested,
+ML-000358,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,used - good,91.93,USD,2026-01-09,CA,Defective,shipping included
+ML-000359,eBay,AsterBook Pro 14 i7 512GB laptop,LP-1001,Refurbished,139.98,USD,2025-12-01,CA,Untested,shipping included
+ML-000360,Back Market,Pulse Phone X smartphone used,PH-3001,used - good,71.09,USD,2025-11-18,UK,Seller refurbished,shipping included
+ML-000361,Local Marketplace,NovaBook 14 Flex - open box,,used - good,197.49,USD,2026-02-16,CA,Defective,shipping included
+ML-000362,Local Marketplace,NovaBook Work 15 i7 notebook,,used - good,109.73,USD,2025-07-28,UK,Defective,buyer pays shipping
+ML-000363,eBay,OrbitTab Mini - fair condition,TB-2003,Good,42.9,USD,2026-05-28,IN,Seller refurbished,shipping included
+ML-000364,Local Marketplace,Orbit Tab Mini used,TB-2003,For parts or not working,25.0,USD,2025-08-10,DE,Working,shipping included
+ML-000365,Local Marketplace,"Aster Book Pro14 - used, good",,For parts or not working,37.09,USD,2025-04-09,US,Untested,
+ML-000366,eBay,Pulse Phone X smartphone used,PH-3001,Fair,78.44,USD,2025-07-12,UK,Untested,buyer pays shipping
+ML-000367,Back Market,NovaBook Work 15 i7 notebook,LP-1003,Excellent,133.21,USD,2025-01-02,UK,Seller refurbished,
+ML-000368,eBay,OrbitTab Pro 12 used (2022),TB-2002,For parts or not working,49.04,USD,2026-11-24,UK,Working,shipping included
+ML-000369,Local Marketplace,Orbit Tab Pro12 - excellent,TB-2002,Excellent,209.37,USD,2025-01-26,DE,Working,
+ML-000370,Back Market,AsterBook Pro 16 i9 laptop,,Good,302.5,USD,2026-08-17,CA,Seller refurbished,buyer pays shipping
+ML-000371,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,For parts or not working,60.86,USD,2026-07-07,CA,Defective,
+ML-000372,Local Marketplace,"Aster Book Pro14 - used, good",LP-1001,Like New,186.27,USD,2026-03-26,UK,Seller refurbished,local pickup
+ML-000373,eBay,AsterBook Pro 14 i7 512GB laptop,LP-1001,Excellent,144.6,USD,2026-11-15,US,Working,buyer pays shipping
+ML-000374,Back Market,Orbit Tab 11 WiFi used,TB-2001,For parts or not working,25.0,USD,2026-11-21,IN,Seller refurbished,
+ML-000375,eBay,AsterBook Pro 16 i9 laptop (2022),LP-1005,Excellent,385.29,USD,2026-08-28,IN,Seller refurbished,buyer pays shipping
+ML-000376,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,Good,165.4,USD,2026-01-19,DE,Defective,
+ML-000377,Back Market,Pulse Phone S unlocked used,PH-3002,Fair,61.42,USD,2025-03-18,CA,Untested,shipping included
+ML-000378,Swappa,AsterBook Air 13 i5 laptop,LP-1002,Excellent,106.75,USD,2025-11-09,UK,Seller refurbished,shipping included
+ML-000379,Swappa,Aster Book Pro16 MiniLED,,Excellent,372.94,USD,2025-05-03,UK,Working,buyer pays shipping
+ML-000380,eBay,OrbitTab 11 tablet 128GB,TB-2001,Fair,55.56,USD,2026-11-27,UK,Seller refurbished,buyer pays shipping
+ML-000381,Swappa,NovaBook Work 15 - refurbished,LP-1003,Good,88.96,USD,2025-03-30,DE,Untested,
+ML-000382,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,Good,99.77,USD,2025-04-19,CA,Working,shipping included
+ML-000383,Back Market,Orbit Tab 11 WiFi used,TB-2001,For parts or not working,25.0,USD,2026-07-21,CA,Defective,shipping included
+ML-000384,eBay,orbittab11tablet128gb,,Like New,71.24,USD,2026-04-07,US,Defective,shipping included
+ML-000385,Back Market,PulsePhone S - good condition,PH-3002,Refurbished,93.38,USD,2025-02-02,IN,Untested,buyer pays shipping
+ML-000386,eBay,AsterBook Pro 14 i7 512GB laptop,LP-1001,Good,131.59,USD,2026-08-22,DE,Untested,local pickup
+ML-000387,eBay,PulsePhone S - good condition,PH-3002,Good,71.34,USD,2026-04-13,DE,Seller refurbished,
+ML-000388,Back Market,OrbitTab 11 screen scratches,TB-2001,used - good,56.5,USD,2025-08-28,US,Seller refurbished,shipping included
+ML-000389,Back Market,Orbit Tab Pro12 - excellent,TB-2002,Like New,251.01,USD,2025-08-31,UK,Untested,
+ML-000390,eBay,Orbit Tab 11 WiFi used,,used - good,61.11,USD,2025-08-29,DE,Untested,buyer pays shipping
+ML-000391,Local Marketplace,Aster Book Air 13 - very good,LP-1002,Refurbished,91.2,USD,2026-03-05,UK,Untested,buyer pays shipping
+ML-000392,eBay,"Aster Book Pro14 - used, good",LP-1001,Excellent,170.27,USD,2025-08-10,UK,Seller refurbished,
+ML-000393,Back Market,NovaBook 14 Flex - open box,LP-1004,Excellent,212.88,USD,2025-02-04,IN,Working,shipping included
+ML-000394,Swappa,OrbitTab 11 screen scratches,TB-2001,Fair,40.23,USD,2025-02-20,DE,Untested,
+ML-000395,eBay,OrbitTab Mini 8 inch,TB-2003,Excellent,48.68,USD,2026-01-06,DE,Working,local pickup
+ML-000396,Back Market,Orbit Tab 11 WiFi used,TB-2001,Good,70.2,USD,2025-02-15,DE,Untested,
+ML-000397,eBay,Aster Book Pro16 MiniLED,LP-1005,For parts or not working,115.34,USD,2025-07-10,DE,Defective,local pickup
+ML-000398,Local Marketplace,"Aster Book Pro14 - used, good",,For parts or not working,38.22,USD,2025-01-04,US,Untested,buyer pays shipping
+ML-000399,Swappa,OrbitTab 11 tablet 128GB,TB-2001,used - good,55.11,USD,2026-04-04,CA,Working,local pickup
+ML-000400,Back Market,NovaBook 14 Flex - open box,LP-1004,Excellent,267.53,USD,2025-08-11,US,Untested,buyer pays shipping
+ML-000401,eBay,AsterBook Pro 16 i9 laptop,LP-1005,Refurbished,366.73,USD,2026-10-30,US,Untested,buyer pays shipping
+ML-000402,Back Market,PulsePhone X - cracked screen,PH-3001,Fair,59.87,USD,2025-11-02,US,Untested,
+ML-000403,Back Market,OrbitTab Mini - fair condition,TB-2003,For parts or not working,25.0,USD,2026-02-20,DE,Working,local pickup
+ML-000404,eBay,Aster Book Pro16 MiniLED,LP-1005,For parts or not working,90.09,USD,2025-10-27,UK,Seller refurbished,local pickup
+ML-000405,Back Market,Orbit Tab Mini used,TB-2003,Good,44.52,USD,2025-07-11,IN,Untested,buyer pays shipping
+ML-000406,eBay,AsterBook Pro 16 i9 laptop,LP-1005,used - good,380.51,USD,2026-07-04,DE,Working,local pickup
+ML-000407,Back Market,PulsePhone X - cracked screen,,For parts or not working,25.0,USD,2026-08-01,US,Seller refurbished,shipping included
+ML-000408,Back Market,AsterBook 14 inch - parts/repair,LP-1001,For parts or not working,37.97,USD,2025-07-12,UK,Defective,shipping included
+ML-000409,Back Market,Aster Book Air 13 - very good,LP-1002,For parts or not working,26.75,USD,2026-06-27,IN,Untested,shipping included
+ML-000410,Swappa,AsterBook Pro 16 i9 laptop,LP-1005,Fair,283.26,USD,2025-11-20,US,Seller refurbished,local pickup
+ML-000411,Local Marketplace,"AsterBook Air 13, battery issue",LP-1002,Refurbished,114.19,USD,2026-06-26,US,Untested,shipping included
+ML-000412,Swappa,Nova Book 15 FHD used,LP-1003,Very Good,105.38,USD,2025-10-30,IN,Defective,local pickup
+ML-000413,Local Marketplace,Nova Book 15 FHD used,,Fair,78.45,USD,2026-04-21,UK,Seller refurbished,local pickup
+ML-000414,Local Marketplace,Pulse Phone S unlocked used,PH-3002,For parts or not working,26.67,USD,2026-08-25,US,Seller refurbished,buyer pays shipping
+ML-000415,Swappa,PulsePhone X - cracked screen,PH-3001,Refurbished,95.07,USD,2025-07-16,UK,Working,buyer pays shipping
+ML-000416,Swappa,AsterBook Pro 14 i7 512GB laptop,LP-1001,Fair,106.82,USD,2026-09-14,DE,Seller refurbished,shipping included
+ML-000417,Swappa,AsterBook 16 - refurbished,LP-1005,Refurbished,446.43,USD,2026-02-04,US,Untested,shipping included
+ML-000418,Local Marketplace,PulsePhone S 128GB,PH-3002,Like New,115.44,USD,2025-09-28,UK,Untested,local pickup
+ML-000419,Swappa,"AsterBook Air 13, battery issue",LP-1002,Like New,120.87,USD,2025-10-13,US,Defective,
+ML-000420,Back Market,Pulse Phone X smartphone used,PH-3001,used - good,81.54,USD,2025-06-01,IN,Defective,
+ML-000421,Swappa,Aster Book Pro16 MiniLED,LP-1005,Very Good,402.16,USD,2025-06-25,US,Seller refurbished,local pickup
+ML-000422,eBay,Orbit Tab Mini used,TB-2003,Good,35.27,USD,2026-08-23,DE,Seller refurbished,local pickup
+ML-000423,Swappa,OrbitTab Pro 12 used,TB-2002,Good,178.08,USD,2026-07-02,IN,Untested,local pickup
+ML-000424,Back Market,PulsePhone X 128GB unlocked,PH-3001,For parts or not working,25.0,USD,2025-06-09,CA,Working,buyer pays shipping
+ML-000425,Swappa,PulsePhone X - cracked screen,PH-3001,For parts or not working,26.84,USD,2025-04-22,UK,Untested,shipping included
+ML-000426,Swappa,"Aster Book Pro14 - used, good",,Fair,100.86,USD,2025-01-22,IN,Working,buyer pays shipping
+ML-000427,Swappa,PulsePhone X - cracked screen,PH-3001,Good,83.09,USD,2025-10-15,UK,Untested,
+ML-000428,eBay,"AsterBook Air 13, battery issue",LP-1002,For parts or not working,26.31,USD,2025-08-06,UK,Defective,local pickup
+ML-000429,Back Market,OrbitTab Pro 12 OLED tablet,TB-2002,Very Good,156.48,USD,2025-03-14,CA,Untested,buyer pays shipping
+ML-000430,Local Marketplace,Pulse Phone X smartphone used,PH-3001,Refurbished,96.08,USD,2025-04-28,UK,Untested,shipping included
+ML-000431,Swappa,Orbit Tab Pro12 - excellent,TB-2002,For parts or not working,45.18,USD,2025-04-27,DE,Defective,local pickup
+ML-000432,eBay,AsterBook 16 - refurbished,LP-1005,Excellent,419.34,USD,2025-06-14,UK,Seller refurbished,shipping included
+ML-000433,Local Marketplace,AsterBook Pro 14 i7 512GB laptop,LP-1001,used - good,122.77,USD,2025-12-07,DE,Untested,
+ML-000434,Local Marketplace,OrbitTab Pro 12 used,TB-2002,Very Good,197.74,USD,2026-03-20,DE,Defective,local pickup
+ML-000435,Back Market,OrbitTab Pro 12 OLED tablet (2022),TB-2002,Like New,229.04,USD,2025-02-02,IN,Untested,
+ML-000436,eBay,PulsePhone S 128GB,PH-3002,Refurbished,77.42,USD,2026-06-18,US,Defective,buyer pays shipping
+ML-000437,Local Marketplace,OrbitTab 11 tablet 128GB,TB-2001,Fair,54.03,USD,2025-06-10,US,Seller refurbished,shipping included
+ML-000438,Swappa,Aster Book Pro16 MiniLED,LP-1005,used - good,369.51,USD,2025-03-26,UK,Defective,local pickup
+ML-000439,Back Market,orbittabminiused,TB-2003,For parts or not working,25.0,USD,2025-04-23,US,Untested,local pickup
+ML-000440,Back Market,Orbit Tab Mini used,TB-2003,Good,42.07,USD,2025-07-13,UK,Working,buyer pays shipping
+ML-000441,Back Market,Orbit Tab Mini used,TB-2003,Fair,33.26,USD,2025-06-06,US,Seller refurbished,local pickup
+ML-000442,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,Good,285.45,USD,2025-10-19,CA,Defective,
+ML-000443,eBay,Orbit Tab Mini used,TB-2003,used - good,39.65,USD,2025-07-23,IN,Untested,buyer pays shipping
+ML-000444,Swappa,"AsterBook Air 13, battery issue",LP-1002,Like New,132.37,USD,2026-04-27,CA,Working,local pickup
+ML-000445,Local Marketplace,AsterBook Pro 16 i9 laptop (2022),LP-1005,For parts or not working,107.16,USD,2026-08-01,US,Defective,local pickup
+ML-000446,Back Market,PulsePhone X - cracked screen,,Good,91.82,USD,2026-03-04,CA,Working,
+ML-000447,Swappa,Aster Book Air 13 - very good,LP-1002,Refurbished,108.13,USD,2025-02-07,IN,Working,buyer pays shipping
+ML-000448,eBay,Nova Book 15 FHD used,LP-1003,Fair,79.98,USD,2025-01-30,UK,Defective,
+ML-000449,Back Market,AsterBook Air 13 i5 laptop,LP-1002,For parts or not working,29.73,USD,2025-06-03,CA,Defective,shipping included
+ML-000450,eBay,NovaBook Work 15 i7 notebook,LP-1003,Very Good,121.13,USD,2026-08-13,DE,Defective,
+ML-000451,Swappa,NovaBook Work 15 i7 notebook,LP-1003,Like New,137.64,USD,2026-09-19,CA,Working,local pickup
+ML-000452,Back Market,AsterBook Air 13 i5 laptop,LP-1002,For parts or not working,25.25,USD,2025-06-01,US,Defective,local pickup
+ML-000453,Swappa,Nova Book Flex14 2-in-1,LP-1004,Refurbished,269.35,USD,2026-11-24,US,Defective,local pickup
+ML-000454,Local Marketplace,NovaBook 14 Flex - open box,LP-1004,Very Good,196.62,USD,2026-06-06,UK,Seller refurbished,local pickup
+ML-000455,Swappa,pulsephones-goodcondition,PH-3002,Refurbished,75.92,USD,2025-02-03,US,Seller refurbished,local pickup
+ML-000456,Back Market,Orbit Tab 11 WiFi used,TB-2001,Fair,51.31,USD,2025-01-03,US,Untested,shipping included
+ML-000457,eBay,Pulse Phone S unlocked used,,Very Good,86.75,USD,2026-02-05,IN,Working,local pickup
+ML-000458,Swappa,"AsterBook Air 13, battery issue",LP-1002,For parts or not working,28.29,USD,2025-11-06,IN,Seller refurbished,buyer pays shipping
+ML-000459,Swappa,PulsePhone X 128GB unlocked,,Very Good,83.66,USD,2025-11-17,US,Untested,
+ML-000460,Local Marketplace,asterbookair13i5laptop,LP-1002,used - good,106.28,USD,2025-06-21,CA,Defective,buyer pays shipping
+ML-000461,Back Market,novabook15fhdused,,Like New,118.65,USD,2025-03-27,DE,Untested,shipping included
+ML-000462,Back Market,Orbit Tab 11 WiFi used,TB-2001,Refurbished,57.59,USD,2025-04-07,US,Seller refurbished,
+ML-000463,Swappa,AsterBook 14 inch - parts/repair,LP-1001,Very Good,147.67,USD,2025-10-11,IN,Untested,shipping included
+ML-000464,eBay,Pulse Phone S unlocked used,PH-3002,Very Good,77.27,USD,2025-04-07,UK,Seller refurbished,buyer pays shipping
+ML-000465,Swappa,Aster Book Pro16 MiniLED,LP-1005,Good,291.75,USD,2025-05-21,CA,Defective,shipping included
+ML-000466,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,Good,228.81,USD,2026-06-10,IN,Seller refurbished,buyer pays shipping
+ML-000467,Local Marketplace,OrbitTab Pro 12 OLED tablet,TB-2002,Very Good,166.62,USD,2026-02-13,CA,Untested,shipping included
+ML-000468,Back Market,PulsePhone S 128GB,PH-3002,Excellent,89.82,USD,2026-10-03,CA,Defective,
+ML-000469,Local Marketplace,AsterBook 16 - refurbished,,Refurbished,403.71,USD,2026-06-13,IN,Defective,local pickup
+ML-000470,Local Marketplace,PulsePhone S - good condition,,Refurbished,81.65,USD,2026-11-21,US,Working,
+ML-000471,Swappa,Pulse Phone X smartphone used,PH-3001,Fair,62.84,USD,2026-03-02,DE,Untested,local pickup
+ML-000472,Back Market,OrbitTab Mini - fair condition,,Very Good,43.0,USD,2026-11-24,UK,Defective,local pickup
+ML-000473,Back Market,"Aster Book Pro14 - used, good",LP-1001,Fair,79.68,USD,2025-08-23,IN,Defective,buyer pays shipping
+ML-000474,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Good,38.26,USD,2025-10-25,UK,Defective,buyer pays shipping
+ML-000475,Back Market,Aster Book Air 13 - very good (2022),LP-1002,Like New,118.09,USD,2025-10-12,US,Seller refurbished,
+ML-000476,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,Fair,166.1,USD,2025-04-13,CA,Working,buyer pays shipping
+ML-000477,Back Market,OrbitTab Pro 12 used,TB-2002,Very Good,167.03,USD,2025-06-22,UK,Untested,local pickup
+ML-000478,Swappa,Pulse Phone S unlocked used,PH-3002,Excellent,84.93,USD,2025-07-13,US,Defective,local pickup
+ML-000479,Local Marketplace,AsterBook Pro 16 i9 laptop (2022),LP-1005,used - good,351.52,USD,2026-06-08,UK,Untested,
+ML-000480,Swappa,Orbit Tab Pro12 - excellent,TB-2002,used - good,189.65,USD,2026-09-25,DE,Defective,buyer pays shipping
+ML-000481,Local Marketplace,NovaBook Work 15 - refurbished,LP-1003,Like New,120.64,USD,2025-02-24,CA,Untested,
+ML-000482,Swappa,Nova Book 15 FHD used,LP-1003,Like New,129.29,USD,2026-08-02,US,Seller refurbished,shipping included
+ML-000483,Swappa,Orbit Tab Pro12 - excellent,TB-2002,Fair,122.25,USD,2026-04-22,IN,Defective,
+ML-000484,Back Market,NovaBook Work 15 i7 notebook,LP-1003,Refurbished,105.4,USD,2026-07-02,UK,Defective,shipping included
+ML-000485,Back Market,AsterBook Air 13 i5 laptop,LP-1002,Very Good,107.84,USD,2026-10-13,UK,Working,buyer pays shipping
+ML-000486,Back Market,Aster Book Air 13 - very good,,Very Good,98.87,USD,2025-08-07,IN,Defective,local pickup
+ML-000487,Back Market,NovaBook Work 15 i7 notebook,LP-1003,For parts or not working,33.6,USD,2025-04-13,IN,Working,shipping included
+ML-000488,Swappa,PulsePhone S 128GB,PH-3002,Refurbished,93.83,USD,2025-07-07,UK,Defective,local pickup
+ML-000489,Local Marketplace,Nova Book 15 FHD used (2022),LP-1003,Good,97.44,USD,2025-04-14,UK,Seller refurbished,
+ML-000490,Back Market,AsterBook Pro 14 i7 512GB laptop,LP-1001,Excellent,172.11,USD,2026-03-28,CA,Working,local pickup
+ML-000491,Back Market,"Aster Book Pro14 - used, good",,used - good,115.35,USD,2026-04-05,IN,Defective,
+ML-000492,Back Market,OrbitTab 11 tablet 128GB,TB-2001,used - good,51.29,USD,2025-04-19,CA,Working,local pickup
+ML-000493,Swappa,NovaBook Work 15 - refurbished,LP-1003,Excellent,118.61,USD,2026-08-01,DE,Working,shipping included
+ML-000494,Swappa,"Aster Book Pro14 - used, good",,Refurbished,162.09,USD,2025-05-03,DE,Working,local pickup
+ML-000495,Local Marketplace,OrbitTab 11 tablet 128GB (2022),,For parts or not working,25.0,USD,2025-03-19,IN,Untested,
+ML-000496,Back Market,"AsterBook Air 13, battery issue",,Refurbished,92.22,USD,2025-12-29,IN,Defective,
+ML-000497,eBay,PulsePhone S 128GB,PH-3002,Like New,89.2,USD,2025-03-31,DE,Defective,
+ML-000498,Back Market,pulsephones128gb,PH-3002,Refurbished,97.18,USD,2025-09-13,CA,Seller refurbished,shipping included
+ML-000499,Local Marketplace,Pulse Phone X smartphone used,PH-3001,Fair,70.82,USD,2025-08-07,UK,Untested,
+ML-000500,Swappa,NovaBook Flex 14 OLED laptop,,Very Good,188.38,USD,2025-08-03,UK,Defective,local pickup
+ML-000501,eBay,PulsePhone X 128GB unlocked,PH-3001,Very Good,90.24,USD,2026-09-04,US,Seller refurbished,
+ML-000502,Back Market,Aster Book Air 13 - very good (2022),LP-1002,Like New,118.04,USD,2025-11-24,US,Defective,shipping included
+ML-000503,Back Market,OrbitTab 11 tablet 128GB,TB-2001,Fair,47.31,USD,2026-02-03,UK,Untested,local pickup
+ML-000504,eBay,AsterBook Pro 14 i7 512GB laptop,LP-1001,Refurbished,125.05,USD,2025-08-03,CA,Defective,buyer pays shipping
+ML-000505,Back Market,OrbitTab 11 screen scratches,TB-2001,used - good,66.43,USD,2025-08-31,IN,Working,local pickup
+ML-000506,Back Market,Orbit Tab 11 WiFi used (2022),TB-2001,For parts or not working,25.0,USD,2026-01-20,DE,Defective,buyer pays shipping
+ML-000507,Local Marketplace,AsterBook 14 inch - parts/repair,,used - good,116.54,USD,2026-04-14,UK,Untested,buyer pays shipping
+ML-000508,Swappa,PulsePhone X 128GB unlocked,PH-3001,Very Good,88.19,USD,2026-09-07,UK,Untested,shipping included
+ML-000509,Local Marketplace,NovaBook Work 15 - refurbished,LP-1003,For parts or not working,29.11,USD,2025-03-12,CA,Defective,local pickup
+ML-000510,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,Fair,236.29,USD,2026-09-07,US,Untested,
+ML-000511,Swappa,AsterBook Pro 16 i9 laptop (2022),LP-1005,Fair,304.74,USD,2026-04-19,IN,Defective,buyer pays shipping
+ML-000512,eBay,OrbitTab Pro 12 OLED tablet,TB-2002,For parts or not working,62.82,USD,2026-05-16,DE,Defective,buyer pays shipping
+ML-000513,Swappa,Orbit Tab Mini used,TB-2003,Fair,34.42,USD,2026-07-08,US,Working,local pickup
+ML-000514,Local Marketplace,PulsePhone X - cracked screen,,Excellent,101.56,USD,2026-02-06,DE,Untested,
+ML-000515,Back Market,OrbitTab 11 screen scratches,TB-2001,Good,51.07,USD,2026-01-25,DE,Untested,local pickup
+ML-000516,Back Market,PulsePhone X 128GB unlocked,PH-3001,used - good,86.47,USD,2025-07-20,IN,Working,buyer pays shipping
+ML-000517,Back Market,AsterBook 14 inch - parts/repair,LP-1001,Refurbished,137.41,USD,2025-02-18,UK,Working,local pickup
+ML-000518,eBay,OrbitTab Mini 8 inch,TB-2003,Very Good,52.0,USD,2026-05-29,US,Working,buyer pays shipping
+ML-000519,Back Market,PulsePhone S 128GB,PH-3002,Excellent,77.58,USD,2025-02-19,IN,Working,local pickup
+ML-000520,Swappa,OrbitTab 11 tablet 128GB,TB-2001,Excellent,81.9,USD,2025-10-01,IN,Untested,local pickup
+ML-000521,Back Market,AsterBook Pro 16 i9 laptop,LP-1005,used - good,323.87,USD,2025-02-26,US,Working,buyer pays shipping
+ML-000522,Swappa,Pulse Phone S unlocked used,PH-3002,Very Good,74.56,USD,2025-07-21,CA,Working,shipping included
+ML-000523,eBay,PulsePhone S - good condition,PH-3002,Fair,59.42,USD,2025-01-11,US,Seller refurbished,local pickup
+ML-000524,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Very Good,53.09,USD,2026-04-05,IN,Defective,buyer pays shipping
+ML-000525,Local Marketplace,Pulse Phone X smartphone used,PH-3001,Fair,58.82,USD,2026-09-24,DE,Untested,buyer pays shipping
+ML-000526,Local Marketplace,AsterBook 16 - refurbished,,used - good,341.71,USD,2025-05-02,DE,Seller refurbished,shipping included
+ML-000527,eBay,PulsePhone X 128GB unlocked,PH-3001,Like New,115.14,USD,2026-09-16,US,Defective,
+ML-000528,Swappa,"AsterBook Air 13, battery issue",,Excellent,130.31,USD,2025-03-28,CA,Untested,
+ML-000529,Local Marketplace,AsterBook Pro 14 i7 512GB laptop (2022),LP-1001,For parts or not working,37.77,USD,2026-01-10,CA,Seller refurbished,shipping included
+ML-000530,Local Marketplace,Pulse Phone X smartphone used,,Refurbished,113.97,USD,2026-01-20,IN,Untested,shipping included
+ML-000531,Swappa,OrbitTab Pro 12 used,,Excellent,175.84,USD,2025-03-10,IN,Untested,shipping included
+ML-000532,Local Marketplace,PulsePhone X - cracked screen,PH-3001,used - good,86.43,USD,2026-09-09,UK,Untested,buyer pays shipping
+ML-000533,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,Excellent,130.11,USD,2026-04-21,US,Seller refurbished,local pickup
+ML-000534,eBay,OrbitTab Mini - fair condition,TB-2003,Excellent,55.23,USD,2025-09-24,IN,Untested,
+ML-000535,eBay,novabook14flex-openbox,,Refurbished,271.79,USD,2026-10-29,CA,Seller refurbished,buyer pays shipping
+ML-000536,eBay,NovaBook Work 15 - refurbished,LP-1003,Excellent,130.22,USD,2025-03-02,US,Untested,shipping included
+ML-000537,Local Marketplace,AsterBook Pro 14 i7 512GB laptop (2022),LP-1001,Very Good,158.5,USD,2026-06-05,DE,Seller refurbished,buyer pays shipping
+ML-000538,eBay,Aster Book Pro16 MiniLED,LP-1005,used - good,367.66,USD,2026-06-06,CA,Seller refurbished,local pickup
+ML-000539,Local Marketplace,NovaBook Flex 14 OLED laptop (2022),LP-1004,For parts or not working,69.81,USD,2026-01-19,US,Seller refurbished,
+ML-000540,Local Marketplace,Aster Book Air 13 - very good,LP-1002,Fair,80.68,USD,2025-06-20,CA,Seller refurbished,
+ML-000541,eBay,Orbit Tab Mini used,TB-2003,Like New,49.09,USD,2026-04-28,US,Working,local pickup
+ML-000542,Local Marketplace,Pulse Phone X smartphone used,PH-3001,Fair,64.38,USD,2026-04-07,DE,Defective,
+ML-000543,Local Marketplace,Pulse Phone S unlocked used,,Very Good,89.66,USD,2026-05-24,CA,Untested,
+ML-000544,Swappa,Aster Book Pro16 MiniLED (2022),LP-1005,Fair,272.88,USD,2026-05-16,IN,Untested,shipping included
+ML-000545,Back Market,Nova Book Flex14 2-in-1,,Fair,180.13,USD,2026-05-02,IN,Untested,buyer pays shipping
+ML-000546,Swappa,OrbitTab 11 tablet 128GB,TB-2001,For parts or not working,25.0,USD,2025-06-23,IN,Seller refurbished,buyer pays shipping
+ML-000547,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,Fair,231.26,USD,2026-01-20,CA,Seller refurbished,buyer pays shipping
+ML-000548,Swappa,AsterBook Pro 14 i7 512GB laptop,LP-1001,Refurbished,128.71,USD,2025-08-21,DE,Working,
+ML-000549,Swappa,PulsePhone S - good condition,PH-3002,For parts or not working,26.15,USD,2025-03-11,CA,Working,shipping included
+ML-000550,Back Market,OrbitTab Mini 8 inch (2022),TB-2003,used - good,41.15,USD,2026-02-11,DE,Untested,local pickup
+ML-000551,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,For parts or not working,57.42,USD,2026-05-29,UK,Untested,local pickup
+ML-000552,Swappa,AsterBook Air 13 i5 laptop,,Fair,68.69,USD,2026-03-22,US,Working,shipping included
+ML-000553,Local Marketplace,Aster Book Air 13 - very good,LP-1002,Good,100.66,USD,2025-05-04,UK,Working,shipping included
+ML-000554,Back Market,OrbitTab 11 screen scratches,,Very Good,57.24,USD,2025-12-11,UK,Defective,
+ML-000555,Swappa,OrbitTab Mini 8 inch,,used - good,41.21,USD,2026-02-16,CA,Defective,
+ML-000556,eBay,NovaBook Work 15 i7 notebook,,Good,86.61,USD,2026-01-05,CA,Defective,shipping included
+ML-000557,eBay,PulsePhone S - good condition,PH-3002,Very Good,87.56,USD,2026-09-09,IN,Seller refurbished,shipping included
+ML-000558,Swappa,PulsePhone S - good condition (2022),PH-3002,Fair,53.83,USD,2025-07-10,DE,Seller refurbished,
+ML-000559,eBay,PulsePhone S - good condition,PH-3002,Fair,48.43,USD,2025-11-22,IN,Untested,local pickup
+ML-000560,eBay,OrbitTab 11 tablet 128GB,TB-2001,For parts or not working,25.0,USD,2026-07-26,US,Defective,shipping included
+ML-000561,eBay,AsterBook Pro 16 i9 laptop,LP-1005,Like New,466.93,USD,2025-07-07,UK,Defective,local pickup
+ML-000562,Back Market,OrbitTab Mini - fair condition,,For parts or not working,25.0,USD,2026-02-20,CA,Untested,buyer pays shipping
+ML-000563,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,Fair,78.39,USD,2025-09-15,UK,Defective,buyer pays shipping
+ML-000564,eBay,AsterBook Pro 16 i9 laptop,LP-1005,Excellent,421.47,USD,2026-03-25,US,Untested,buyer pays shipping
+ML-000565,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,Refurbished,365.97,USD,2025-12-14,IN,Working,
+ML-000566,Back Market,AsterBook Air 13 i5 laptop,LP-1002,Fair,71.26,USD,2026-07-13,US,Untested,
+ML-000567,Local Marketplace,"AsterBook Air 13, battery issue",LP-1002,For parts or not working,28.3,USD,2026-06-13,US,Seller refurbished,local pickup
+ML-000568,Swappa,Aster Book Air 13 - very good,,Fair,78.8,USD,2025-08-24,UK,Untested,buyer pays shipping
+ML-000569,Swappa,OrbitTab Pro 12 used,TB-2002,For parts or not working,57.71,USD,2025-03-17,CA,Seller refurbished,local pickup
+ML-000570,Back Market,"Aster Book Pro14 - used, good",LP-1001,Refurbished,158.54,USD,2026-07-25,CA,Working,shipping included
+ML-000571,Swappa,Orbit Tab Pro12 - excellent,TB-2002,Fair,133.98,USD,2025-02-12,IN,Untested,
+ML-000572,eBay,AsterBook 14 inch - parts/repair,,Refurbished,115.55,USD,2026-05-07,IN,Defective,shipping included
+ML-000573,Back Market,OrbitTab Mini 8 inch,TB-2003,Fair,38.8,USD,2026-06-04,CA,Defective,shipping included
+ML-000574,Swappa,PulsePhone X - cracked screen,PH-3001,Like New,99.07,USD,2026-09-01,US,Working,shipping included
+ML-000575,Local Marketplace,Orbit Tab 11 WiFi used,TB-2001,Very Good,56.71,USD,2025-03-28,CA,Untested,
+ML-000576,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,used - good,89.58,USD,2025-10-25,US,Seller refurbished,
+ML-000577,Back Market,Pulse Phone S unlocked used,PH-3002,used - good,61.62,USD,2025-10-02,UK,Defective,buyer pays shipping
+ML-000578,Back Market,Aster Book Air 13 - very good,,used - good,75.62,USD,2025-06-07,US,Defective,local pickup
+ML-000579,Back Market,NovaBook Work 15 - refurbished,LP-1003,For parts or not working,31.82,USD,2026-03-20,US,Seller refurbished,buyer pays shipping
+ML-000580,Swappa,OrbitTab Mini - fair condition,TB-2003,used - good,37.84,USD,2025-06-08,US,Working,shipping included
+ML-000581,Swappa,OrbitTab 11 tablet 128GB,TB-2001,Like New,82.46,USD,2026-07-21,IN,Seller refurbished,shipping included
+ML-000582,Swappa,"AsterBook Air 13, battery issue",,Excellent,116.87,USD,2025-01-24,US,Defective,
+ML-000583,Swappa,Orbit Tab Pro12 - excellent,,used - good,177.87,USD,2025-09-01,US,Working,local pickup
+ML-000584,eBay,Aster Book Air 13 - very good,LP-1002,For parts or not working,25.28,USD,2025-09-19,DE,Untested,shipping included
+ML-000585,Swappa,Orbit Tab Pro12 - excellent,TB-2002,Fair,150.22,USD,2026-08-14,DE,Working,
+ML-000586,Swappa,AsterBook Pro 14 i7 512GB laptop,LP-1001,Refurbished,119.32,USD,2026-02-24,UK,Working,
+ML-000587,Swappa,Orbit Tab Pro12 - excellent,,Good,146.29,USD,2025-09-28,CA,Working,shipping included
+ML-000588,eBay,Orbit Tab Pro12 - excellent,TB-2002,Excellent,173.33,USD,2025-08-27,UK,Seller refurbished,shipping included
+ML-000589,Back Market,orbittabminiused,TB-2003,Very Good,51.26,USD,2026-03-25,UK,Seller refurbished,shipping included
+ML-000590,Swappa,NovaBook Work 15 - refurbished,,used - good,98.25,USD,2025-05-09,US,Seller refurbished,shipping included
+ML-000591,Swappa,Orbit Tab 11 WiFi used,TB-2001,For parts or not working,25.0,USD,2026-03-31,UK,Seller refurbished,local pickup
+ML-000592,Local Marketplace,PulsePhone S - good condition,,Excellent,83.09,USD,2025-09-08,DE,Defective,buyer pays shipping
+ML-000593,Local Marketplace,OrbitTab Pro 12 OLED tablet (2022),TB-2002,Excellent,209.97,USD,2026-04-27,UK,Untested,
+ML-000594,eBay,Aster Book Pro16 MiniLED,LP-1005,For parts or not working,103.04,USD,2025-11-18,IN,Untested,buyer pays shipping
+ML-000595,Swappa,Orbit Tab Pro12 - excellent,TB-2002,used - good,193.34,USD,2025-10-25,IN,Seller refurbished,buyer pays shipping
+ML-000596,Swappa,Orbit Tab Mini used (2022),TB-2003,Good,44.46,USD,2026-07-22,US,Working,local pickup
+ML-000597,eBay,AsterBook Air 13 i5 laptop,LP-1002,used - good,102.25,USD,2026-03-04,US,Defective,buyer pays shipping
+ML-000598,Local Marketplace,PulsePhone S 128GB,PH-3002,Good,64.64,USD,2026-07-05,DE,Working,local pickup
+ML-000599,Local Marketplace,Orbit Tab 11 WiFi used,TB-2001,Good,53.03,USD,2025-05-11,IN,Working,buyer pays shipping
+ML-000600,Back Market,OrbitTab Mini 8 inch,TB-2003,Fair,36.41,USD,2025-01-23,UK,Seller refurbished,shipping included
+ML-000601,Swappa,NovaBook Work 15 i7 notebook,LP-1003,Very Good,103.33,USD,2026-05-02,DE,Seller refurbished,shipping included
+ML-000602,Local Marketplace,Nova Book 15 FHD used,LP-1003,Fair,70.39,USD,2025-12-23,DE,Working,buyer pays shipping
+ML-000603,Local Marketplace,Orbit Tab 11 WiFi used,TB-2001,Refurbished,78.13,USD,2025-12-09,UK,Working,shipping included
+ML-000604,Local Marketplace,Pulse Phone X smartphone used,,Like New,115.96,USD,2026-08-09,IN,Untested,shipping included
+ML-000605,Swappa,"AsterBook Air 13, battery issue",LP-1002,Fair,86.03,USD,2025-03-05,CA,Working,buyer pays shipping
+ML-000606,Back Market,"AsterBook Air 13, battery issue",LP-1002,Good,88.69,USD,2025-10-28,CA,Seller refurbished,local pickup
+ML-000607,Back Market,AsterBook Pro 16 i9 laptop,,For parts or not working,124.22,USD,2025-06-21,US,Untested,local pickup
+ML-000608,Back Market,Pulse Phone S unlocked used,,Excellent,99.9,USD,2025-02-22,US,Seller refurbished,buyer pays shipping
+ML-000609,Back Market,AsterBook Pro 14 i7 512GB laptop,LP-1001,used - good,98.65,USD,2025-01-19,IN,Defective,local pickup
+ML-000610,Back Market,"AsterBook Air 13, battery issue (2022)",LP-1002,For parts or not working,28.78,USD,2025-07-07,US,Working,local pickup
+ML-000611,Swappa,Pulse Phone S unlocked used,PH-3002,Very Good,95.23,USD,2025-08-22,IN,Seller refurbished,
+ML-000612,Local Marketplace,OrbitTab Mini - fair condition,TB-2003,Like New,62.78,USD,2026-07-11,IN,Untested,
+ML-000613,Back Market,AsterBook Pro 16 i9 laptop,,used - good,291.3,USD,2025-12-31,IN,Working,local pickup
+ML-000614,Back Market,OrbitTab 11 screen scratches,TB-2001,Like New,71.67,USD,2026-05-11,CA,Seller refurbished,shipping included
+ML-000615,Local Marketplace,"AsterBook Air 13, battery issue",LP-1002,Like New,135.23,USD,2026-01-07,DE,Seller refurbished,shipping included
+ML-000616,Back Market,Nova Book 15 FHD used,LP-1003,Very Good,120.13,USD,2025-03-18,US,Defective,local pickup
+ML-000617,Back Market,Nova Book 15 FHD used,LP-1003,Good,119.81,USD,2025-11-02,DE,Seller refurbished,local pickup
+ML-000618,Swappa,Aster Book Pro16 MiniLED,LP-1005,Fair,236.58,USD,2025-08-24,IN,Seller refurbished,
+ML-000619,Local Marketplace,AsterBook 14 inch - parts/repair,LP-1001,Good,127.62,USD,2025-07-18,CA,Defective,buyer pays shipping
+ML-000620,Back Market,PulsePhone S - good condition,PH-3002,Fair,64.39,USD,2026-10-05,DE,Seller refurbished,buyer pays shipping
+ML-000621,Swappa,NovaBook Flex 14 OLED laptop,LP-1004,Like New,268.58,USD,2025-12-22,UK,Seller refurbished,local pickup
+ML-000622,eBay,OrbitTab 11 tablet 128GB,TB-2001,Refurbished,68.39,USD,2025-09-08,UK,Working,local pickup
+ML-000623,Swappa,OrbitTab 11 screen scratches (2022),TB-2001,Very Good,63.21,USD,2026-05-07,UK,Defective,
+ML-000624,Back Market,NovaBook Work 15 i7 notebook,LP-1003,Fair,92.72,USD,2026-05-09,IN,Defective,shipping included
+ML-000625,Back Market,"AsterBook Air 13, battery issue",,Excellent,133.41,USD,2025-03-31,UK,Defective,local pickup
+ML-000626,Back Market,OrbitTab Mini 8 inch,,Good,45.94,USD,2026-02-25,IN,Working,local pickup
+ML-000627,eBay,OrbitTab Pro 12 used,TB-2002,Very Good,156.18,USD,2025-05-26,DE,Working,local pickup
+ML-000628,Back Market,PulsePhone X - cracked screen,PH-3001,Good,75.42,USD,2026-03-30,US,Defective,buyer pays shipping
+ML-000629,Back Market,OrbitTab 11 screen scratches,TB-2001,Refurbished,68.82,USD,2025-04-21,UK,Defective,local pickup
+ML-000630,Back Market,Aster Book Air 13 - very good,,For parts or not working,33.02,USD,2026-04-13,US,Untested,shipping included
+ML-000631,Swappa,Nova Book 15 FHD used,,Refurbished,114.9,USD,2025-04-06,DE,Defective,
+ML-000632,Local Marketplace,Orbit Tab Pro12 - excellent,TB-2002,Like New,211.83,USD,2025-12-21,CA,Defective,buyer pays shipping
+ML-000633,eBay,PulsePhone X - cracked screen,PH-3001,used - good,73.89,USD,2026-07-23,US,Defective,buyer pays shipping
+ML-000634,Local Marketplace,AsterBook 14 inch - parts/repair,LP-1001,Like New,150.99,USD,2025-07-26,DE,Untested,local pickup
+ML-000635,eBay,OrbitTab Mini - fair condition,TB-2003,Like New,56.79,USD,2026-05-21,IN,Working,local pickup
+ML-000636,Back Market,NovaBook 14 Flex - open box,LP-1004,Like New,306.02,USD,2026-01-24,UK,Defective,
+ML-000637,Swappa,PulsePhone S - good condition,,Like New,117.25,USD,2026-03-01,DE,Working,shipping included
+ML-000638,Swappa,OrbitTab Mini - fair condition,TB-2003,Good,39.72,USD,2025-06-22,IN,Seller refurbished,
+ML-000639,eBay,PulsePhone S - good condition,,For parts or not working,25.0,USD,2026-09-14,IN,Untested,
+ML-000640,Back Market,NovaBook Flex 14 OLED laptop,,Very Good,199.59,USD,2026-08-17,CA,Defective,buyer pays shipping
+ML-000641,eBay,Nova Book 15 FHD used,LP-1003,Excellent,144.0,USD,2026-02-14,UK,Defective,
+ML-000642,Local Marketplace,OrbitTab Mini - fair condition (2022),TB-2003,Very Good,48.93,USD,2025-02-02,DE,Working,shipping included
+ML-000643,Swappa,PulsePhone S 128GB,PH-3002,Excellent,89.14,USD,2025-04-15,IN,Seller refurbished,shipping included
+ML-000644,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,Excellent,205.22,USD,2025-11-10,UK,Working,
+ML-000645,Back Market,AsterBook Air 13 i5 laptop (2022),LP-1002,Excellent,104.62,USD,2025-02-28,CA,Seller refurbished,shipping included
+ML-000646,eBay,Orbit Tab Pro12 - excellent,TB-2002,Good,173.92,USD,2025-03-27,DE,Untested,
+ML-000647,eBay,AsterBook Air 13 i5 laptop,,For parts or not working,27.37,USD,2025-12-29,CA,Working,local pickup
+ML-000648,eBay,AsterBook 14 inch - parts/repair,,Very Good,124.35,USD,2026-08-27,CA,Seller refurbished,shipping included
+ML-000649,Swappa,Aster Book Air 13 - very good,LP-1002,For parts or not working,34.02,USD,2025-04-12,UK,Untested,buyer pays shipping
+ML-000650,Swappa,AsterBook Air 13 i5 laptop,LP-1002,Fair,79.42,USD,2025-11-03,DE,Defective,local pickup
+ML-000651,Back Market,PulsePhone S - good condition,PH-3002,Like New,104.82,USD,2026-01-08,IN,Working,local pickup
+ML-000652,Back Market,Aster Book Air 13 - very good,LP-1002,Good,108.99,USD,2026-11-09,CA,Defective,local pickup
+ML-000653,eBay,NovaBook Work 15 i7 notebook,LP-1003,For parts or not working,27.08,USD,2025-06-29,CA,Untested,local pickup
+ML-000654,Local Marketplace,PulsePhone X 128GB unlocked,PH-3001,Good,93.34,USD,2025-10-31,CA,Seller refurbished,shipping included
+ML-000655,Local Marketplace,asterbookpro16i9laptop,,Fair,233.02,USD,2025-01-13,UK,Seller refurbished,local pickup
+ML-000656,Back Market,AsterBook Pro 14 i7 512GB laptop,LP-1001,Like New,140.61,USD,2025-06-04,US,Untested,buyer pays shipping
+ML-000657,eBay,Orbit Tab 11 WiFi used (2022),TB-2001,For parts or not working,25.0,USD,2025-03-29,CA,Working,buyer pays shipping
+ML-000658,Swappa,OrbitTab Pro 12 used,TB-2002,Excellent,200.06,USD,2025-01-03,US,Seller refurbished,local pickup
+ML-000659,Swappa,Orbit Tab Pro12 - excellent,TB-2002,Good,179.4,USD,2026-05-05,US,Defective,local pickup
+ML-000660,Back Market,NovaBook Work 15 - refurbished,LP-1003,Good,110.36,USD,2025-03-27,IN,Defective,shipping included
+ML-000661,eBay,PulsePhone S - good condition,,For parts or not working,25.0,USD,2025-08-25,US,Untested,shipping included
+ML-000662,Swappa,OrbitTab Mini - fair condition,TB-2003,For parts or not working,25.0,USD,2026-04-07,IN,Untested,local pickup
+ML-000663,Back Market,Orbit Tab Mini used,TB-2003,used - good,45.2,USD,2026-11-02,DE,Defective,
+ML-000664,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,Refurbished,250.61,USD,2025-06-28,CA,Working,shipping included
+ML-000665,Back Market,AsterBook 16 - refurbished,LP-1005,Excellent,416.09,USD,2025-08-13,DE,Working,shipping included
+ML-000666,Swappa,Nova Book Flex14 2-in-1,LP-1004,For parts or not working,63.61,USD,2025-01-26,IN,Untested,local pickup
+ML-000667,Local Marketplace,AsterBook 14 inch - parts/repair,LP-1001,Very Good,159.01,USD,2025-09-04,CA,Untested,buyer pays shipping
+ML-000668,eBay,Orbit Tab Pro12 - excellent (2022),TB-2002,Refurbished,191.52,USD,2026-07-26,UK,Untested,shipping included
+ML-000669,Back Market,OrbitTab 11 screen scratches,,Refurbished,73.2,USD,2025-06-13,CA,Untested,buyer pays shipping
+ML-000670,Back Market,Aster Book Pro16 MiniLED,,Good,353.39,USD,2026-01-07,US,Defective,
+ML-000671,Swappa,AsterBook Pro 16 i9 laptop,LP-1005,Like New,514.19,USD,2026-03-15,IN,Defective,local pickup
+ML-000672,eBay,Nova Book Flex14 2-in-1,LP-1004,Like New,263.34,USD,2025-09-22,US,Working,buyer pays shipping
+ML-000673,Swappa,NovaBook Flex 14 OLED laptop,LP-1004,Excellent,252.36,USD,2026-06-10,CA,Seller refurbished,
+ML-000674,eBay,NovaBook Work 15 - refurbished (2022),LP-1003,Excellent,129.65,USD,2025-01-11,IN,Untested,local pickup
+ML-000675,Back Market,asterbookair13-verygood,LP-1002,Refurbished,92.29,USD,2025-03-08,IN,Seller refurbished,buyer pays shipping
+ML-000676,Back Market,"asterbookair13,batteryissue",,Like New,144.45,USD,2026-06-28,DE,Untested,
+ML-000677,Back Market,NovaBook Work 15 - refurbished,LP-1003,Refurbished,99.21,USD,2025-06-20,DE,Seller refurbished,local pickup
+ML-000678,Back Market,PulsePhone X 128GB unlocked,PH-3001,Like New,112.29,USD,2026-08-05,CA,Working,buyer pays shipping
+ML-000679,Swappa,"Aster Book Pro14 - used, good",LP-1001,Refurbished,141.12,USD,2026-11-15,UK,Working,local pickup
+ML-000680,Swappa,Nova Book 15 FHD used,,Very Good,111.21,USD,2025-09-24,IN,Defective,local pickup
+ML-000681,eBay,"Aster Book Pro14 - used, good",LP-1001,For parts or not working,42.59,USD,2026-05-18,CA,Seller refurbished,buyer pays shipping
+ML-000682,Swappa,AsterBook 14 inch - parts/repair,LP-1001,Excellent,151.05,USD,2026-03-18,IN,Working,local pickup
+ML-000683,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Very Good,47.3,USD,2026-04-10,UK,Untested,
+ML-000684,Local Marketplace,Pulse Phone S unlocked used,PH-3002,For parts or not working,26.18,USD,2025-10-24,US,Working,buyer pays shipping
+ML-000685,Swappa,AsterBook Air 13 i5 laptop,,Good,98.02,USD,2025-05-15,US,Working,
+ML-000686,Local Marketplace,Nova Book Flex14 2-in-1,LP-1004,Very Good,189.19,USD,2025-12-09,DE,Defective,shipping included
+ML-000687,Swappa,PulsePhone X - cracked screen,PH-3001,Like New,113.03,USD,2026-06-05,IN,Seller refurbished,
+ML-000688,Back Market,Nova Book 15 FHD used,LP-1003,Very Good,121.74,USD,2025-02-09,CA,Defective,local pickup
+ML-000689,Local Marketplace,OrbitTab Pro 12 used,TB-2002,Excellent,212.88,USD,2025-08-26,US,Working,buyer pays shipping
+ML-000690,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,Very Good,181.42,USD,2026-11-27,IN,Untested,shipping included
+ML-000691,eBay,"Aster Book Pro14 - used, good",LP-1001,Excellent,132.89,USD,2025-08-18,US,Seller refurbished,
+ML-000692,Back Market,NovaBook Flex 14 OLED laptop,,Good,190.99,USD,2026-01-05,DE,Untested,local pickup
+ML-000693,eBay,Pulse Phone X smartphone used,PH-3001,Good,82.27,USD,2026-02-01,UK,Untested,local pickup
+ML-000694,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,For parts or not working,25.0,USD,2026-04-19,US,Untested,buyer pays shipping
+ML-000695,Swappa,AsterBook 14 inch - parts/repair,LP-1001,For parts or not working,37.93,USD,2026-10-31,UK,Untested,local pickup
+ML-000696,eBay,Nova Book 15 FHD used,,Refurbished,106.3,USD,2025-02-14,US,Seller refurbished,
+ML-000697,Local Marketplace,OrbitTab Pro 12 OLED tablet,TB-2002,Fair,127.29,USD,2026-10-25,DE,Seller refurbished,buyer pays shipping
+ML-000698,Local Marketplace,"Aster Book Pro14 - used, good",LP-1001,Very Good,152.41,USD,2026-06-06,CA,Untested,local pickup
+ML-000699,Local Marketplace,Nova Book 15 FHD used,LP-1003,Good,112.11,USD,2026-06-02,CA,Working,local pickup
+ML-000700,Swappa,AsterBook Pro 14 i7 512GB laptop,LP-1001,Fair,106.77,USD,2026-06-10,DE,Defective,buyer pays shipping
+ML-000701,eBay,NovaBook Work 15 i7 notebook,LP-1003,Fair,76.14,USD,2026-09-30,CA,Untested,local pickup
+ML-000702,eBay,Orbit Tab Mini used,TB-2003,For parts or not working,25.0,USD,2026-03-27,CA,Defective,shipping included
+ML-000703,Back Market,AsterBook Pro 16 i9 laptop,LP-1005,Refurbished,399.64,USD,2025-12-12,DE,Seller refurbished,
+ML-000704,Local Marketplace,AsterBook 16 - refurbished,LP-1005,Refurbished,447.97,USD,2026-05-16,DE,Untested,shipping included
+ML-000705,Local Marketplace,Aster Book Pro16 MiniLED,LP-1005,Like New,423.3,USD,2025-11-30,DE,Working,
+ML-000706,Swappa,Nova Book 15 FHD used,LP-1003,used - good,96.48,USD,2026-02-07,US,Working,local pickup
+ML-000707,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,used - good,364.35,USD,2026-02-01,UK,Seller refurbished,
+ML-000708,eBay,Nova Book 15 FHD used (2022),LP-1003,used - good,110.55,USD,2025-05-18,IN,Working,
+ML-000709,eBay,OrbitTab Pro 12 OLED tablet,,Refurbished,203.63,USD,2025-08-10,DE,Working,shipping included
+ML-000710,Local Marketplace,orbittabpro12oledtablet,TB-2002,used - good,165.42,USD,2026-09-26,IN,Seller refurbished,local pickup
+ML-000711,eBay,Orbit Tab Pro12 - excellent,TB-2002,Fair,145.78,USD,2026-06-03,CA,Working,local pickup
+ML-000712,Back Market,AsterBook 14 inch - parts/repair,LP-1001,used - good,99.44,USD,2026-07-22,US,Defective,shipping included
+ML-000713,Swappa,OrbitTab Mini - fair condition (2022),,For parts or not working,25.0,USD,2025-06-20,UK,Defective,shipping included
+ML-000714,Local Marketplace,"Aster Book Pro14 - used, good",,Fair,90.98,USD,2026-11-16,DE,Working,local pickup
+ML-000715,Local Marketplace,Nova Book 15 FHD used,LP-1003,For parts or not working,37.71,USD,2026-03-04,US,Untested,shipping included
+ML-000716,Local Marketplace,OrbitTab 11 tablet 128GB,TB-2001,Fair,41.38,USD,2026-03-14,IN,Working,
+ML-000717,eBay,Aster Book Air 13 - very good,LP-1002,Good,84.49,USD,2025-03-01,CA,Working,buyer pays shipping
+ML-000718,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,Good,236.35,USD,2025-07-23,UK,Seller refurbished,buyer pays shipping
+ML-000719,Local Marketplace,AsterBook Pro 14 i7 512GB laptop,LP-1001,Very Good,119.41,USD,2026-08-22,DE,Untested,shipping included
+ML-000720,eBay,AsterBook Pro 16 i9 laptop,LP-1005,Excellent,396.2,USD,2025-02-13,CA,Defective,
+ML-000721,Swappa,Nova Book Flex14 2-in-1,LP-1004,Like New,243.68,USD,2026-04-11,UK,Working,
+ML-000722,Back Market,Nova Book Flex14 2-in-1,LP-1004,Good,173.65,USD,2026-11-26,CA,Untested,
+ML-000723,eBay,NovaBook 14 Flex - open box,LP-1004,Refurbished,254.05,USD,2026-03-19,IN,Working,shipping included
+ML-000724,Back Market,OrbitTab Mini 8 inch,TB-2003,For parts or not working,25.0,USD,2026-02-06,IN,Working,buyer pays shipping
+ML-000725,Local Marketplace,Pulse Phone X smartphone used,PH-3001,Like New,93.3,USD,2025-06-14,UK,Seller refurbished,local pickup
+ML-000726,Local Marketplace,AsterBook Pro 16 i9 laptop,LP-1005,Very Good,403.6,USD,2025-02-01,DE,Untested,shipping included
+ML-000727,Local Marketplace,OrbitTab Mini - fair condition,TB-2003,For parts or not working,25.0,USD,2026-04-20,CA,Defective,buyer pays shipping
+ML-000728,Swappa,OrbitTab 11 screen scratches,TB-2001,Very Good,66.05,USD,2026-04-01,US,Defective,
+ML-000729,Local Marketplace,NovaBook Work 15 i7 notebook,LP-1003,Refurbished,116.93,USD,2025-08-10,CA,Seller refurbished,buyer pays shipping
+ML-000730,Back Market,Orbit Tab 11 WiFi used,,Refurbished,65.28,USD,2025-10-23,IN,Untested,shipping included
+ML-000731,eBay,NovaBook Work 15 - refurbished,,Fair,88.03,USD,2025-10-22,IN,Seller refurbished,
+ML-000732,Back Market,OrbitTab Pro 12 used,TB-2002,Very Good,205.9,USD,2026-06-18,IN,Working,local pickup
+ML-000733,Back Market,AsterBook 14 inch - parts/repair,LP-1001,Refurbished,152.63,USD,2026-07-20,CA,Untested,shipping included
+ML-000734,Back Market,AsterBook Air 13 i5 laptop,LP-1002,Very Good,108.18,USD,2025-11-11,IN,Working,buyer pays shipping
+ML-000735,eBay,NovaBook 14 Flex - open box,LP-1004,Good,166.85,USD,2026-01-09,DE,Working,local pickup
+ML-000736,Local Marketplace,Aster Book Air 13 - very good,LP-1002,Excellent,98.12,USD,2025-01-05,CA,Defective,buyer pays shipping
+ML-000737,eBay,OrbitTab 11 tablet 128GB,TB-2001,Good,57.62,USD,2026-04-28,US,Seller refurbished,buyer pays shipping
+ML-000738,Back Market,PulsePhone X 128GB unlocked,PH-3001,Fair,67.53,USD,2026-04-06,UK,Working,buyer pays shipping
+ML-000739,Back Market,NovaBook 14 Flex - open box,LP-1004,Fair,182.35,USD,2025-04-02,IN,Working,buyer pays shipping
+ML-000740,Swappa,Nova Book Flex14 2-in-1 (2022),,Refurbished,224.38,USD,2026-02-28,DE,Seller refurbished,shipping included
+ML-000741,Local Marketplace,Nova Book Flex14 2-in-1,LP-1004,Refurbished,245.84,USD,2026-07-05,IN,Seller refurbished,shipping included
+ML-000742,Back Market,OrbitTab Mini - fair condition,TB-2003,Refurbished,43.18,USD,2025-07-12,UK,Working,local pickup
+ML-000743,eBay,PulsePhone S 128GB,PH-3002,For parts or not working,25.0,USD,2025-03-15,UK,Seller refurbished,
+ML-000744,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,used - good,39.09,USD,2025-05-18,IN,Seller refurbished,buyer pays shipping
+ML-000745,eBay,Orbit Tab Pro12 - excellent,TB-2002,Very Good,194.99,USD,2026-08-15,UK,Defective,
+ML-000746,Local Marketplace,"Aster Book Pro14 - used, good",LP-1001,Excellent,131.93,USD,2026-09-07,IN,Defective,local pickup
+ML-000747,Swappa,Orbit Tab Pro12 - excellent,TB-2002,Very Good,192.84,USD,2026-03-04,US,Untested,
+ML-000748,eBay,AsterBook 16 - refurbished (2022),LP-1005,Good,346.13,USD,2026-08-01,US,Working,shipping included
+ML-000749,Back Market,OrbitTab Mini 8 inch,TB-2003,Very Good,44.99,USD,2026-10-01,CA,Untested,shipping included
+ML-000750,Back Market,AsterBook Pro 16 i9 laptop,LP-1005,Excellent,398.54,USD,2026-06-14,IN,Untested,local pickup
+ML-000751,eBay,"asterbookair13,batteryissue",LP-1002,used - good,105.29,USD,2025-04-03,CA,Seller refurbished,shipping included
+ML-000752,eBay,Nova Book Flex14 2-in-1,,Excellent,224.89,USD,2025-09-15,CA,Defective,local pickup
+ML-000753,Back Market,PulsePhone X - cracked screen,PH-3001,Like New,129.91,USD,2025-02-25,IN,Seller refurbished,local pickup
+ML-000754,eBay,"AsterBook Air 13, battery issue",LP-1002,Very Good,103.69,USD,2026-01-07,US,Seller refurbished,shipping included
+ML-000755,Swappa,Aster Book Air 13 - very good,LP-1002,Fair,71.72,USD,2025-07-15,IN,Defective,shipping included
+ML-000756,eBay,AsterBook 16 - refurbished,,Like New,429.7,USD,2025-11-17,US,Untested,buyer pays shipping
+ML-000757,Back Market,OrbitTab Mini - fair condition,TB-2003,Fair,39.03,USD,2025-09-02,DE,Defective,buyer pays shipping
+ML-000758,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,Good,178.23,USD,2025-09-10,UK,Working,local pickup
+ML-000759,Back Market,Orbit Tab Mini used,TB-2003,For parts or not working,25.0,USD,2026-09-23,UK,Working,shipping included
+ML-000760,Swappa,NovaBook Flex 14 OLED laptop,,Like New,269.04,USD,2025-08-26,UK,Working,shipping included
+ML-000761,Local Marketplace,PulsePhone X 128GB unlocked,PH-3001,For parts or not working,26.86,USD,2026-02-07,UK,Untested,shipping included
+ML-000762,Swappa,AsterBook Pro 14 i7 512GB laptop,LP-1001,Fair,106.04,USD,2025-12-01,CA,Untested,shipping included
+ML-000763,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,used - good,104.68,USD,2026-07-02,CA,Working,
+ML-000764,eBay,Aster Book Pro16 MiniLED,LP-1005,Very Good,335.09,USD,2026-01-19,US,Untested,buyer pays shipping
+ML-000765,eBay,Orbit Tab 11 WiFi used,,Fair,56.02,USD,2025-09-22,US,Working,
+ML-000766,eBay,orbittab11wifiused,TB-2001,Good,55.52,USD,2025-06-06,US,Working,local pickup
+ML-000767,Swappa,AsterBook 16 - refurbished,LP-1005,Good,318.28,USD,2025-09-30,CA,Seller refurbished,local pickup
+ML-000768,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,For parts or not working,65.58,USD,2025-12-27,US,Defective,local pickup
+ML-000769,Swappa,Orbit Tab Mini used,TB-2003,used - good,44.45,USD,2026-06-19,US,Defective,local pickup
+ML-000770,eBay,NovaBook 14 Flex - open box,,Like New,267.55,USD,2026-09-06,US,Defective,shipping included
+ML-000771,Swappa,AsterBook Air 13 i5 laptop,,Excellent,101.04,USD,2026-06-08,CA,Untested,local pickup
+ML-000772,Swappa,OrbitTab Mini - fair condition,,Fair,36.0,USD,2026-03-29,US,Untested,buyer pays shipping
+ML-000773,Back Market,OrbitTab Mini 8 inch,TB-2003,Like New,65.05,USD,2025-06-06,CA,Seller refurbished,local pickup
+ML-000774,Swappa,PulsePhone S 128GB (2022),PH-3002,used - good,68.71,USD,2026-03-25,DE,Defective,shipping included
+ML-000775,Back Market,PulsePhone X 128GB unlocked,PH-3001,Like New,131.86,USD,2026-02-26,DE,Defective,
+ML-000776,Swappa,AsterBook Pro 16 i9 laptop,LP-1005,Fair,277.63,USD,2025-12-03,US,Defective,
+ML-000777,Back Market,NovaBook Flex 14 OLED laptop,,Like New,298.79,USD,2025-05-06,DE,Seller refurbished,
+ML-000778,eBay,Nova Book Flex14 2-in-1,LP-1004,Good,203.1,USD,2025-09-28,DE,Untested,buyer pays shipping
+ML-000779,eBay,NovaBook 14 Flex - open box,LP-1004,Very Good,231.49,USD,2026-10-03,IN,Working,
+ML-000780,Back Market,novabookflex14oledlaptop,LP-1004,Excellent,284.98,USD,2025-01-16,CA,Working,shipping included
+ML-000781,Swappa,AsterBook 14 inch - parts/repair,,Refurbished,140.41,USD,2025-08-21,IN,Working,local pickup
+ML-000782,Swappa,OrbitTab Pro 12 used,TB-2002,Very Good,192.49,USD,2025-11-07,IN,Defective,
+ML-000783,Back Market,Pulse Phone S unlocked used,PH-3002,Excellent,91.59,USD,2026-02-26,US,Untested,local pickup
+ML-000784,Swappa,Pulse Phone S unlocked used,,Good,70.34,USD,2026-04-16,US,Defective,buyer pays shipping
+ML-000785,Swappa,"Aster Book Pro14 - used, good",LP-1001,Very Good,123.85,USD,2025-05-13,IN,Defective,buyer pays shipping
+ML-000786,Back Market,orbittabmini8inch,TB-2003,Excellent,42.81,USD,2025-10-01,UK,Defective,local pickup
+ML-000787,eBay,novabook14flex-openbox,LP-1004,Good,193.1,USD,2026-10-24,IN,Untested,local pickup
+ML-000788,Swappa,OrbitTab Mini 8 inch,TB-2003,Very Good,40.8,USD,2025-02-08,US,Defective,local pickup
+ML-000789,eBay,PulsePhone X 128GB unlocked,PH-3001,For parts or not working,31.04,USD,2026-04-23,UK,Defective,
+ML-000790,eBay,NovaBook Work 15 - refurbished,LP-1003,Like New,119.55,USD,2025-07-24,DE,Seller refurbished,
+ML-000791,eBay,OrbitTab Mini 8 inch,TB-2003,Excellent,59.97,USD,2026-09-26,IN,Defective,shipping included
+ML-000792,Swappa,Nova Book 15 FHD used (2022),LP-1003,Fair,67.87,USD,2026-09-24,US,Working,buyer pays shipping
+ML-000793,Local Marketplace,PulsePhone X - cracked screen,,Refurbished,99.0,USD,2026-07-07,UK,Defective,
+ML-000794,Local Marketplace,Pulse Phone S unlocked used,PH-3002,Like New,114.17,USD,2025-09-17,CA,Working,local pickup
+ML-000795,Back Market,OrbitTab Mini - fair condition,TB-2003,Fair,32.26,USD,2026-05-07,DE,Working,
+ML-000796,Swappa,"Aster Book Pro14 - used, good",,Good,142.84,USD,2026-09-20,IN,Untested,buyer pays shipping
+ML-000797,Back Market,PulsePhone S - good condition,PH-3002,Like New,105.64,USD,2026-06-03,DE,Seller refurbished,
+ML-000798,Swappa,NovaBook Flex 14 OLED laptop,LP-1004,Excellent,275.92,USD,2026-05-23,UK,Untested,shipping included
+ML-000799,Swappa,PulsePhone X 128GB unlocked,,Very Good,110.24,USD,2025-02-08,CA,Untested,
+ML-000800,Back Market,Orbit Tab 11 WiFi used,,Refurbished,72.03,USD,2026-09-12,US,Defective,buyer pays shipping
+ML-000801,Swappa,PulsePhone S - good condition,PH-3002,Good,61.5,USD,2025-09-18,CA,Defective,local pickup
+ML-000802,Local Marketplace,PulsePhone S - good condition,PH-3002,Good,70.94,USD,2025-02-14,UK,Defective,
+ML-000803,eBay,AsterBook Pro 16 i9 laptop,LP-1005,Refurbished,352.37,USD,2025-01-29,IN,Seller refurbished,
+ML-000804,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,used - good,107.23,USD,2025-10-23,IN,Untested,shipping included
+ML-000805,Swappa,Pulse Phone X smartphone used,PH-3001,Good,88.16,USD,2025-09-15,DE,Untested,shipping included
+ML-000806,Back Market,PulsePhone S - good condition,PH-3002,Very Good,84.35,USD,2025-11-24,UK,Working,
+ML-000807,Swappa,OrbitTab Pro 12 used,,For parts or not working,53.11,USD,2026-04-14,CA,Defective,
+ML-000808,eBay,Pulse Phone S unlocked used,PH-3002,For parts or not working,25.0,USD,2025-09-19,US,Defective,buyer pays shipping
+ML-000809,Swappa,OrbitTab Mini 8 inch,,Very Good,44.3,USD,2026-02-13,CA,Working,local pickup
+ML-000810,eBay,OrbitTab Mini 8 inch,TB-2003,Refurbished,50.98,USD,2026-01-22,DE,Working,shipping included
+ML-000811,Back Market,Pulse Phone X smartphone used,PH-3001,Very Good,92.71,USD,2026-04-11,IN,Untested,shipping included
+ML-000812,Back Market,NovaBook Work 15 i7 notebook (2022),LP-1003,Excellent,137.42,USD,2026-08-04,DE,Defective,
+ML-000813,Local Marketplace,NovaBook Work 15 i7 notebook,LP-1003,used - good,96.37,USD,2026-08-22,US,Seller refurbished,local pickup
+ML-000814,Swappa,NovaBook Flex 14 OLED laptop,LP-1004,used - good,184.67,USD,2025-11-03,UK,Defective,buyer pays shipping
+ML-000815,Swappa,OrbitTab Pro 12 used,TB-2002,Very Good,186.18,USD,2025-03-06,DE,Defective,
+ML-000816,Local Marketplace,PulsePhone X - cracked screen,PH-3001,For parts or not working,27.37,USD,2026-02-12,IN,Defective,
+ML-000817,Local Marketplace,OrbitTab 11 screen scratches,TB-2001,Excellent,83.27,USD,2026-09-24,DE,Defective,shipping included
+ML-000818,Swappa,OrbitTab Pro 12 OLED tablet,TB-2002,Good,159.62,USD,2026-01-31,CA,Defective,buyer pays shipping
+ML-000819,Local Marketplace,Orbit Tab 11 WiFi used (2022),,Like New,95.84,USD,2025-09-21,IN,Working,shipping included
+ML-000820,Back Market,PulsePhone S 128GB,PH-3002,Very Good,81.31,USD,2026-04-24,UK,Defective,shipping included
+ML-000821,Local Marketplace,OrbitTab Pro 12 used,TB-2002,Excellent,205.76,USD,2025-07-25,UK,Seller refurbished,
+ML-000822,Back Market,OrbitTab 11 screen scratches,TB-2001,For parts or not working,25.0,USD,2026-01-13,IN,Seller refurbished,shipping included
+ML-000823,Local Marketplace,Aster Book Pro16 MiniLED,LP-1005,Excellent,376.27,USD,2026-05-29,CA,Working,buyer pays shipping
+ML-000824,eBay,OrbitTab Mini 8 inch,TB-2003,Refurbished,48.2,USD,2025-09-05,UK,Defective,
+ML-000825,Local Marketplace,Pulse Phone X smartphone used,PH-3001,Refurbished,84.26,USD,2025-01-22,DE,Defective,buyer pays shipping
+ML-000826,Back Market,Aster Book Pro16 MiniLED,LP-1005,Like New,484.52,USD,2026-01-23,CA,Defective,local pickup
+ML-000827,Swappa,Pulse Phone X smartphone used,PH-3001,Good,98.93,USD,2025-06-26,UK,Untested,shipping included
+ML-000828,Back Market,OrbitTab 11 screen scratches,TB-2001,Excellent,78.94,USD,2026-11-08,US,Untested,local pickup
+ML-000829,Back Market,Orbit Tab 11 WiFi used,TB-2001,Very Good,74.49,USD,2026-05-18,UK,Untested,buyer pays shipping
+ML-000830,eBay,PulsePhone S 128GB,PH-3002,For parts or not working,25.0,USD,2025-03-16,DE,Untested,shipping included
+ML-000831,Local Marketplace,AsterBook 14 inch - parts/repair,LP-1001,For parts or not working,40.11,USD,2026-08-10,DE,Seller refurbished,
+ML-000832,Local Marketplace,NovaBook Flex 14 OLED laptop,,For parts or not working,70.21,USD,2026-08-12,IN,Defective,shipping included
+ML-000833,Local Marketplace,Aster Book Pro16 MiniLED,LP-1005,For parts or not working,90.14,USD,2025-11-21,US,Defective,local pickup
+ML-000834,Local Marketplace,asterbookpro16i9laptop,LP-1005,used - good,336.69,USD,2025-02-28,US,Working,
+ML-000835,eBay,AsterBook 14 inch - parts/repair,LP-1001,Excellent,123.0,USD,2025-07-11,UK,Working,shipping included
+ML-000836,Back Market,Pulse Phone X smartphone used,PH-3001,Very Good,101.98,USD,2025-06-03,IN,Untested,
+ML-000837,Back Market,OrbitTab 11 tablet 128GB,,Refurbished,74.03,USD,2025-09-26,DE,Seller refurbished,
+ML-000838,Back Market,AsterBook Pro 16 i9 laptop,LP-1005,For parts or not working,126.59,USD,2026-03-12,IN,Untested,shipping included
+ML-000839,Local Marketplace,Nova Book Flex14 2-in-1,,Like New,257.85,USD,2025-12-22,CA,Defective,buyer pays shipping
+ML-000840,Swappa,OrbitTab 11 screen scratches,TB-2001,used - good,67.39,USD,2026-11-17,US,Untested,buyer pays shipping
+ML-000841,eBay,Orbit Tab Pro12 - excellent,TB-2002,used - good,168.81,USD,2026-07-23,CA,Untested,shipping included
+ML-000842,Local Marketplace,Pulse Phone S unlocked used (2022),,used - good,73.59,USD,2025-07-26,US,Untested,local pickup
+ML-000843,eBay,AsterBook Pro 14 i7 512GB laptop,,used - good,106.31,USD,2025-06-09,IN,Defective,buyer pays shipping
+ML-000844,Swappa,AsterBook 14 inch - parts/repair,LP-1001,Fair,87.98,USD,2026-02-22,CA,Seller refurbished,buyer pays shipping
+ML-000845,eBay,OrbitTab 11 screen scratches,TB-2001,For parts or not working,25.0,USD,2026-03-06,US,Seller refurbished,local pickup
+ML-000846,Swappa,Nova Book Flex14 2-in-1,LP-1004,Good,233.55,USD,2025-03-15,US,Untested,local pickup
+ML-000847,Swappa,AsterBook 16 - refurbished,,Excellent,416.13,USD,2026-07-24,CA,Untested,shipping included
+ML-000848,eBay,Nova Book Flex14 2-in-1,LP-1004,Good,166.29,USD,2026-01-02,IN,Seller refurbished,
+ML-000849,eBay,OrbitTab Pro 12 used,TB-2002,Good,162.47,USD,2025-11-07,CA,Untested,
+ML-000850,Local Marketplace,PulsePhone X - cracked screen,PH-3001,used - good,95.19,USD,2026-10-23,IN,Working,local pickup
+ML-000851,Back Market,AsterBook 16 - refurbished (2022),LP-1005,Fair,254.91,USD,2025-02-08,US,Working,shipping included
+ML-000852,Back Market,PulsePhone X - cracked screen,PH-3001,Like New,104.22,USD,2026-09-20,US,Working,local pickup
+ML-000853,Back Market,Orbit Tab 11 WiFi used,TB-2001,Good,62.67,USD,2026-08-11,CA,Working,local pickup
+ML-000854,Back Market,asterbookair13-verygood,LP-1002,Fair,79.94,USD,2026-06-18,UK,Defective,shipping included
+ML-000855,Local Marketplace,OrbitTab Pro 12 OLED tablet,TB-2002,Like New,206.17,USD,2025-10-16,DE,Seller refurbished,local pickup
+ML-000856,eBay,NovaBook 14 Flex - open box,LP-1004,Like New,258.11,USD,2026-02-18,DE,Untested,shipping included
+ML-000857,eBay,PulsePhone S - good condition,,Like New,84.68,USD,2025-12-10,CA,Working,buyer pays shipping
+ML-000858,Swappa,OrbitTab Pro 12 used,TB-2002,Good,150.99,USD,2026-10-13,IN,Untested,local pickup
+ML-000859,Local Marketplace,OrbitTab 11 screen scratches,TB-2001,Good,69.69,USD,2026-06-10,IN,Working,local pickup
+ML-000860,eBay,"Aster Book Pro14 - used, good",LP-1001,Refurbished,159.58,USD,2026-05-12,IN,Working,local pickup
+ML-000861,Back Market,PulsePhone X - cracked screen,,Very Good,82.2,USD,2025-04-20,DE,Untested,
+ML-000862,Local Marketplace,"Aster Book Pro14 - used, good",LP-1001,Refurbished,137.72,USD,2025-06-08,CA,Seller refurbished,shipping included
+ML-000863,Swappa,AsterBook Pro 16 i9 laptop,,For parts or not working,97.73,USD,2026-11-23,IN,Defective,local pickup
+ML-000864,Swappa,PulsePhone S 128GB,,Refurbished,75.33,USD,2026-10-19,DE,Working,buyer pays shipping
+ML-000865,eBay,PulsePhone S 128GB,,used - good,60.28,USD,2026-11-24,CA,Seller refurbished,local pickup
+ML-000866,Back Market,Nova Book Flex14 2-in-1,LP-1004,used - good,173.73,USD,2025-05-20,IN,Working,local pickup
+ML-000867,Back Market,OrbitTab 11 tablet 128GB,TB-2001,Refurbished,72.64,USD,2026-08-11,IN,Defective,buyer pays shipping
+ML-000868,eBay,OrbitTab Mini - fair condition,TB-2003,Refurbished,56.13,USD,2025-03-30,DE,Working,buyer pays shipping
+ML-000869,Local Marketplace,NovaBook 14 Flex - open box,LP-1004,Refurbished,250.18,USD,2026-02-09,US,Working,buyer pays shipping
+ML-000870,Local Marketplace,Orbit Tab 11 WiFi used,TB-2001,Excellent,72.39,USD,2026-03-02,IN,Working,
+ML-000871,eBay,"AsterBook Air 13, battery issue",LP-1002,Like New,128.31,USD,2025-10-21,US,Untested,buyer pays shipping
+ML-000872,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,Very Good,99.34,USD,2025-07-18,IN,Seller refurbished,buyer pays shipping
+ML-000873,eBay,OrbitTab Mini 8 inch,TB-2003,Refurbished,48.72,USD,2025-03-06,DE,Defective,
+ML-000874,Local Marketplace,Nova Book 15 FHD used,LP-1003,Very Good,104.14,USD,2026-09-02,UK,Defective,buyer pays shipping
+ML-000875,Back Market,Orbit Tab Pro12 - excellent,TB-2002,Very Good,182.13,USD,2025-06-05,IN,Defective,
+ML-000876,eBay,AsterBook Pro 16 i9 laptop,LP-1005,used - good,354.37,USD,2026-11-06,DE,Working,shipping included
+ML-000877,Back Market,OrbitTab Mini - fair condition,TB-2003,Excellent,51.91,USD,2026-02-04,UK,Seller refurbished,
+ML-000878,Swappa,asterbookpro16miniled,LP-1005,Like New,437.44,USD,2026-10-12,DE,Untested,
+ML-000879,Local Marketplace,"AsterBook Air 13, battery issue",LP-1002,Like New,145.11,USD,2025-03-21,CA,Defective,local pickup
+ML-000880,eBay,PulsePhone S 128GB,PH-3002,Refurbished,70.69,USD,2025-05-22,CA,Defective,local pickup
+ML-000881,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,For parts or not working,25.0,USD,2025-10-06,IN,Defective,buyer pays shipping
+ML-000882,eBay,"AsterBook Air 13, battery issue",LP-1002,used - good,82.49,USD,2026-03-01,US,Working,local pickup
+ML-000883,Back Market,Aster Book Air 13 - very good,LP-1002,Refurbished,118.91,USD,2025-08-06,UK,Working,buyer pays shipping
+ML-000884,Back Market,OrbitTab 11 tablet 128GB,TB-2001,Excellent,85.95,USD,2025-04-24,IN,Defective,shipping included
+ML-000885,Local Marketplace,PulsePhone X - cracked screen,PH-3001,Refurbished,83.47,USD,2026-09-17,CA,Defective,local pickup
+ML-000886,eBay,Pulse Phone S unlocked used (2022),,Excellent,85.73,USD,2026-11-27,CA,Untested,shipping included
+ML-000887,eBay,PulsePhone S 128GB,PH-3002,Like New,95.84,USD,2025-02-06,US,Defective,
+ML-000888,Swappa,AsterBook 14 inch - parts/repair,LP-1001,Fair,87.93,USD,2026-06-21,IN,Defective,buyer pays shipping
+ML-000889,Swappa,AsterBook Pro 14 i7 512GB laptop,LP-1001,Good,128.85,USD,2026-10-19,CA,Seller refurbished,shipping included
+ML-000890,Back Market,PulsePhone X - cracked screen,PH-3001,used - good,71.86,USD,2025-12-07,CA,Seller refurbished,buyer pays shipping
+ML-000891,Local Marketplace,Pulse Phone X smartphone used,PH-3001,used - good,94.55,USD,2026-06-07,UK,Working,local pickup
+ML-000892,eBay,Orbit Tab 11 WiFi used,TB-2001,Fair,42.51,USD,2025-03-15,DE,Working,buyer pays shipping
+ML-000893,Swappa,PulsePhone S 128GB,PH-3002,Refurbished,84.13,USD,2026-10-26,US,Seller refurbished,buyer pays shipping
+ML-000894,Local Marketplace,AsterBook 16 - refurbished,LP-1005,Refurbished,370.79,USD,2025-01-02,IN,Seller refurbished,shipping included
+ML-000895,Back Market,Orbit Tab Pro12 - excellent,TB-2002,used - good,175.66,USD,2025-03-25,IN,Working,
+ML-000896,Local Marketplace,AsterBook 16 - refurbished,LP-1005,Very Good,357.54,USD,2025-01-22,UK,Untested,
+ML-000897,eBay,AsterBook 14 inch - parts/repair,,used - good,98.7,USD,2025-10-27,DE,Seller refurbished,
+ML-000898,Swappa,OrbitTab 11 screen scratches,TB-2001,used - good,60.64,USD,2026-05-04,CA,Untested,shipping included
+ML-000899,Back Market,"Aster Book Pro14 - used, good (2022)",,Excellent,157.95,USD,2025-05-29,CA,Working,buyer pays shipping
+ML-000900,Local Marketplace,OrbitTab 11 screen scratches,TB-2001,Excellent,78.56,USD,2026-02-01,UK,Working,local pickup
+ML-000901,Swappa,Nova Book Flex14 2-in-1,LP-1004,Excellent,205.77,USD,2025-01-17,CA,Defective,
+ML-000902,Local Marketplace,PulsePhone S 128GB,PH-3002,For parts or not working,25.21,USD,2026-07-11,US,Working,shipping included
+ML-000903,Back Market,AsterBook Pro 16 i9 laptop,LP-1005,Good,324.83,USD,2025-12-05,DE,Seller refurbished,shipping included
+ML-000904,Back Market,NovaBook 14 Flex - open box,LP-1004,Very Good,221.0,USD,2025-03-23,DE,Seller refurbished,buyer pays shipping
+ML-000905,Back Market,Nova Book 15 FHD used,LP-1003,Excellent,140.46,USD,2026-05-21,DE,Defective,buyer pays shipping
+ML-000906,eBay,asterbookair13-verygood,LP-1002,Fair,71.27,USD,2025-05-01,CA,Defective,buyer pays shipping
+ML-000907,eBay,Orbit Tab Pro12 - excellent,,Like New,222.74,USD,2025-11-01,IN,Working,local pickup
+ML-000908,Back Market,Pulse Phone X smartphone used,,used - good,90.72,USD,2026-11-18,DE,Defective,local pickup
+ML-000909,Back Market,OrbitTab Pro 12 used,TB-2002,Refurbished,172.8,USD,2026-07-31,IN,Defective,local pickup
+ML-000910,Back Market,OrbitTab Mini - fair condition,TB-2003,Very Good,43.9,USD,2026-03-22,US,Defective,
+ML-000911,eBay,OrbitTab Mini - fair condition,TB-2003,Like New,52.1,USD,2025-03-07,CA,Defective,
+ML-000912,Swappa,Aster Book Air 13 - very good,LP-1002,Fair,67.21,USD,2026-07-07,CA,Working,shipping included
+ML-000913,Swappa,NovaBook Work 15 i7 notebook,LP-1003,Good,112.61,USD,2026-03-28,IN,Untested,
+ML-000914,eBay,OrbitTab 11 screen scratches,TB-2001,For parts or not working,25.0,USD,2026-06-19,UK,Seller refurbished,
+ML-000915,Back Market,PulsePhone S 128GB,PH-3002,Fair,50.57,USD,2026-04-21,IN,Defective,shipping included
+ML-000916,Back Market,OrbitTab Mini 8 inch,TB-2003,Fair,28.34,USD,2025-05-19,CA,Defective,local pickup
+ML-000917,Back Market,Pulse Phone S unlocked used,PH-3002,Good,78.22,USD,2026-04-04,CA,Defective,local pickup
+ML-000918,Back Market,"Aster Book Pro14 - used, good",LP-1001,For parts or not working,37.02,USD,2026-01-01,DE,Seller refurbished,buyer pays shipping
+ML-000919,Back Market,PulsePhone S 128GB,PH-3002,Good,81.82,USD,2025-06-11,DE,Seller refurbished,
+ML-000920,Back Market,AsterBook Air 13 i5 laptop,LP-1002,Fair,75.68,USD,2026-08-02,IN,Defective,
+ML-000921,Swappa,PulsePhone S 128GB,PH-3002,Like New,89.11,USD,2026-05-11,CA,Working,
+ML-000922,eBay,Aster Book Pro16 MiniLED,,Like New,526.59,USD,2025-04-22,DE,Seller refurbished,shipping included
+ML-000923,Back Market,AsterBook 16 - refurbished,LP-1005,Refurbished,418.38,USD,2026-02-23,UK,Defective,shipping included
+ML-000924,Local Marketplace,NovaBook Work 15 - refurbished,LP-1003,Very Good,117.26,USD,2025-07-21,DE,Defective,buyer pays shipping
+ML-000925,eBay,"Aster Book Pro14 - used, good",LP-1001,Excellent,150.78,USD,2025-04-24,US,Working,buyer pays shipping
+ML-000926,eBay,PulsePhone S - good condition,PH-3002,Very Good,93.53,USD,2025-04-06,CA,Seller refurbished,local pickup
+ML-000927,Local Marketplace,PulsePhone S 128GB,PH-3002,Good,65.93,USD,2025-01-27,CA,Defective,shipping included
+ML-000928,eBay,AsterBook Pro 16 i9 laptop,,For parts or not working,99.56,USD,2025-03-20,US,Untested,buyer pays shipping
+ML-000929,Local Marketplace,OrbitTab Mini - fair condition,TB-2003,Fair,36.36,USD,2025-12-19,DE,Defective,local pickup
+ML-000930,eBay,Nova Book Flex14 2-in-1,,Very Good,244.59,USD,2026-07-13,IN,Untested,local pickup
+ML-000931,Back Market,AsterBook 16 - refurbished,LP-1005,Refurbished,365.16,USD,2026-09-04,UK,Working,shipping included
+ML-000932,Local Marketplace,Orbit Tab Pro12 - excellent,TB-2002,For parts or not working,53.18,USD,2026-09-20,IN,Untested,local pickup
+ML-000933,eBay,PulsePhone S - good condition,,Fair,68.37,USD,2025-10-07,DE,Defective,buyer pays shipping
+ML-000934,Back Market,Nova Book 15 FHD used,,Good,97.74,USD,2026-02-13,DE,Defective,
+ML-000935,Local Marketplace,Orbit Tab Pro12 - excellent,TB-2002,Excellent,204.37,USD,2025-11-03,IN,Defective,shipping included
+ML-000936,Local Marketplace,NovaBook 14 Flex - open box,LP-1004,Excellent,269.58,USD,2025-02-23,IN,Defective,buyer pays shipping
+ML-000937,Back Market,"Aster Book Pro14 - used, good",LP-1001,used - good,109.89,USD,2025-02-05,CA,Defective,buyer pays shipping
+ML-000938,Back Market,OrbitTab Mini 8 inch,TB-2003,For parts or not working,25.0,USD,2025-07-01,US,Defective,local pickup
+ML-000939,Local Marketplace,AsterBook Pro 16 i9 laptop (2022),LP-1005,used - good,353.89,USD,2026-02-04,US,Working,
+ML-000940,Local Marketplace,Aster Book Air 13 - very good,LP-1002,For parts or not working,28.28,USD,2026-04-21,US,Defective,
+ML-000941,Back Market,Nova Book 15 FHD used,LP-1003,Excellent,126.05,USD,2025-12-22,US,Untested,shipping included
+ML-000942,eBay,"Aster Book Pro14 - used, good",LP-1001,For parts or not working,39.49,USD,2025-10-02,US,Defective,
+ML-000943,Swappa,NovaBook Work 15 i7 notebook,LP-1003,Excellent,119.85,USD,2025-08-13,IN,Untested,buyer pays shipping
+ML-000944,Back Market,"Aster Book Pro14 - used, good",LP-1001,Fair,113.33,USD,2026-10-26,US,Untested,shipping included
+ML-000945,Back Market,AsterBook Air 13 i5 laptop,LP-1002,Like New,122.5,USD,2026-01-30,UK,Seller refurbished,
+ML-000946,Back Market,NovaBook 14 Flex - open box (2022),LP-1004,Good,215.25,USD,2025-11-16,DE,Working,shipping included
+ML-000947,Back Market,"Aster Book Pro14 - used, good",LP-1001,Good,105.27,USD,2025-05-08,IN,Working,local pickup
+ML-000948,Swappa,AsterBook 16 - refurbished,LP-1005,Excellent,430.75,USD,2025-04-05,IN,Untested,shipping included
+ML-000949,eBay,PulsePhone S 128GB,PH-3002,used - good,59.95,USD,2025-06-29,CA,Defective,buyer pays shipping
+ML-000950,Back Market,AsterBook Air 13 i5 laptop (2022),,Fair,64.95,USD,2025-12-09,UK,Working,shipping included
+ML-000951,Back Market,OrbitTab 11 tablet 128GB,TB-2001,Good,57.33,USD,2025-05-27,DE,Defective,shipping included
+ML-000952,Back Market,orbittabpro12oledtablet,TB-2002,Fair,116.25,USD,2026-05-18,IN,Untested,shipping included
+ML-000953,Local Marketplace,PulsePhone X 128GB unlocked,PH-3001,Fair,67.64,USD,2025-02-09,US,Untested,buyer pays shipping
+ML-000954,Local Marketplace,AsterBook 16 - refurbished,LP-1005,For parts or not working,125.81,USD,2025-12-21,CA,Working,shipping included
+ML-000955,Swappa,Orbit Tab Mini used,TB-2003,Like New,54.1,USD,2026-01-07,DE,Working,buyer pays shipping
+ML-000956,Back Market,Pulse Phone S unlocked used,PH-3002,Like New,104.62,USD,2026-07-03,US,Defective,shipping included
+ML-000957,Local Marketplace,PulsePhone S - good condition,PH-3002,For parts or not working,25.38,USD,2025-10-08,CA,Seller refurbished,local pickup
+ML-000958,Back Market,OrbitTab Pro 12 used,TB-2002,used - good,183.78,USD,2026-07-06,US,Working,buyer pays shipping
+ML-000959,eBay,OrbitTab 11 tablet 128GB,TB-2001,Excellent,76.53,USD,2025-05-15,US,Working,local pickup
+ML-000960,eBay,Aster Book Pro16 MiniLED,,Like New,538.17,USD,2026-07-12,DE,Seller refurbished,shipping included
+ML-000961,eBay,NovaBook Work 15 - refurbished,LP-1003,Good,109.38,USD,2026-06-10,US,Working,
+ML-000962,Swappa,NovaBook 14 Flex - open box,LP-1004,Very Good,199.32,USD,2026-02-21,CA,Untested,local pickup
+ML-000963,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,Like New,118.1,USD,2026-04-06,CA,Working,
+ML-000964,Back Market,AsterBook Air 13 i5 laptop,LP-1002,Fair,76.8,USD,2026-01-27,DE,Untested,shipping included
+ML-000965,Local Marketplace,Nova Book 15 FHD used,LP-1003,Refurbished,102.79,USD,2025-07-15,UK,Working,local pickup
+ML-000966,Local Marketplace,PulsePhone S 128GB,PH-3002,Very Good,94.92,USD,2026-09-28,CA,Untested,local pickup
+ML-000967,Swappa,AsterBook 14 inch - parts/repair,LP-1001,Very Good,155.12,USD,2025-08-07,IN,Defective,
+ML-000968,Local Marketplace,"Aster Book Pro14 - used, good",LP-1001,used - good,128.61,USD,2026-03-24,CA,Working,local pickup
+ML-000969,Swappa,OrbitTab Pro 12 used,,For parts or not working,45.57,USD,2026-10-27,DE,Defective,local pickup
+ML-000970,Swappa,Aster Book Pro16 MiniLED (2022),,Very Good,339.0,USD,2026-05-27,IN,Untested,shipping included
+ML-000971,Swappa,NovaBook Flex 14 OLED laptop,LP-1004,Very Good,235.32,USD,2026-06-29,CA,Seller refurbished,
+ML-000972,Swappa,"AsterBook Air 13, battery issue",LP-1002,Excellent,98.94,USD,2025-04-15,DE,Defective,shipping included
+ML-000973,Swappa,NovaBook Work 15 - refurbished,LP-1003,Refurbished,106.17,USD,2025-06-26,UK,Seller refurbished,
+ML-000974,Back Market,orbittab11wifiused,TB-2001,Good,58.7,USD,2025-03-05,DE,Seller refurbished,local pickup
+ML-000975,Local Marketplace,"AsterBook Air 13, battery issue (2022)",LP-1002,Good,86.92,USD,2025-01-16,CA,Defective,shipping included
+ML-000976,eBay,Nova Book Flex14 2-in-1,LP-1004,Very Good,238.38,USD,2026-10-18,US,Seller refurbished,shipping included
+ML-000977,Back Market,PulsePhone S 128GB,PH-3002,used - good,60.06,USD,2026-06-28,IN,Defective,
+ML-000978,Swappa,NovaBook Work 15 i7 notebook,LP-1003,Fair,74.08,USD,2025-03-25,UK,Seller refurbished,shipping included
+ML-000979,Back Market,AsterBook Pro 14 i7 512GB laptop,LP-1001,Excellent,139.79,USD,2026-07-02,CA,Seller refurbished,buyer pays shipping
+ML-000980,Back Market,AsterBook 14 inch - parts/repair,LP-1001,For parts or not working,37.13,USD,2025-06-14,DE,Defective,buyer pays shipping
+ML-000981,eBay,Pulse Phone S unlocked used,PH-3002,For parts or not working,25.0,USD,2026-01-10,CA,Untested,buyer pays shipping
+ML-000982,Back Market,pulsephonex-crackedscreen,PH-3001,For parts or not working,26.68,USD,2025-11-04,IN,Seller refurbished,buyer pays shipping
+ML-000983,Swappa,Pulse Phone S unlocked used,PH-3002,used - good,62.79,USD,2025-07-16,CA,Untested,
+ML-000984,eBay,orbittabmini8inch,,Very Good,41.24,USD,2026-10-15,US,Untested,
+ML-000985,Back Market,AsterBook 16 - refurbished,,Refurbished,424.35,USD,2025-02-07,DE,Working,buyer pays shipping
+ML-000986,Swappa,"Aster Book Pro14 - used, good",LP-1001,Excellent,146.74,USD,2026-11-09,UK,Seller refurbished,local pickup
+ML-000987,Back Market,OrbitTab Pro 12 OLED tablet,TB-2002,Good,161.06,USD,2025-06-20,IN,Defective,buyer pays shipping
+ML-000988,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,Good,107.41,USD,2025-08-12,DE,Seller refurbished,buyer pays shipping
+ML-000989,eBay,orbittabmini-faircondition,TB-2003,used - good,34.04,USD,2025-02-24,CA,Untested,local pickup
+ML-000990,Back Market,Pulse Phone S unlocked used,PH-3002,Very Good,93.3,USD,2026-03-23,DE,Defective,buyer pays shipping
+ML-000991,Local Marketplace,orbittabmini-faircondition,TB-2003,Excellent,45.3,USD,2026-09-09,US,Working,buyer pays shipping
+ML-000992,Local Marketplace,AsterBook 16 - refurbished,LP-1005,Very Good,449.44,USD,2025-11-21,IN,Working,shipping included
+ML-000993,Local Marketplace,"asterbookpro14-used,good",LP-1001,used - good,102.19,USD,2026-05-09,DE,Defective,shipping included
+ML-000994,eBay,Pulse Phone X smartphone used,PH-3001,Like New,105.09,USD,2026-09-14,CA,Working,local pickup
+ML-000995,Back Market,"Aster Book Pro14 - used, good",LP-1001,used - good,110.08,USD,2026-07-25,CA,Untested,buyer pays shipping
+ML-000996,Local Marketplace,AsterBook 16 - refurbished,,Excellent,463.4,USD,2026-06-16,US,Untested,buyer pays shipping
+ML-000997,eBay,OrbitTab Pro 12 used,TB-2002,Like New,223.94,USD,2026-09-13,UK,Untested,local pickup
+ML-000998,Swappa,asterbookpro16miniled,LP-1005,Excellent,394.42,USD,2025-04-08,IN,Working,shipping included
+ML-000999,Back Market,OrbitTab 11 tablet 128GB,TB-2001,Good,58.41,USD,2026-11-25,US,Working,
+ML-001000,eBay,OrbitTab Pro 12 used,,Very Good,199.61,USD,2026-10-11,CA,Untested,
+ML-001001,Back Market,OrbitTab Mini - fair condition,TB-2003,Good,46.38,USD,2025-12-01,US,Untested,buyer pays shipping
+ML-001002,eBay,Nova Book Flex14 2-in-1,LP-1004,Excellent,220.4,USD,2025-08-31,UK,Working,local pickup
+ML-001003,Local Marketplace,"AsterBook Air 13, battery issue (2022)",LP-1002,Good,77.7,USD,2026-04-27,UK,Defective,buyer pays shipping
+ML-001004,Swappa,AsterBook Pro 16 i9 laptop,LP-1005,Refurbished,335.24,USD,2025-01-18,UK,Working,local pickup
+ML-001005,Local Marketplace,Pulse Phone S unlocked used,PH-3002,Like New,86.4,USD,2026-01-14,UK,Seller refurbished,local pickup
+ML-001006,Back Market,Aster Book Pro16 MiniLED,LP-1005,Excellent,484.76,USD,2026-01-25,UK,Working,buyer pays shipping
+ML-001007,Swappa,NovaBook Work 15 - refurbished,LP-1003,Refurbished,105.94,USD,2026-05-25,DE,Seller refurbished,buyer pays shipping
+ML-001008,eBay,PulsePhone X - cracked screen,PH-3001,For parts or not working,26.72,USD,2025-12-14,DE,Working,shipping included
+ML-001009,eBay,Aster Book Air 13 - very good,LP-1002,used - good,94.69,USD,2026-08-19,CA,Seller refurbished,buyer pays shipping
+ML-001010,Back Market,"AsterBook Air 13, battery issue",LP-1002,For parts or not working,31.16,USD,2025-06-29,UK,Working,shipping included
+ML-001011,Back Market,AsterBook 14 inch - parts/repair,LP-1001,Like New,135.74,USD,2026-02-15,IN,Seller refurbished,local pickup
+ML-001012,Swappa,PulsePhone S 128GB,PH-3002,Fair,68.22,USD,2025-11-01,UK,Defective,shipping included
+ML-001013,eBay,OrbitTab Mini - fair condition,TB-2003,Very Good,45.16,USD,2025-11-12,US,Untested,buyer pays shipping
+ML-001014,Swappa,Pulse Phone X smartphone used,,For parts or not working,30.99,USD,2025-11-25,DE,Untested,shipping included
+ML-001015,Local Marketplace,Nova Book 15 FHD used,LP-1003,used - good,106.67,USD,2026-08-29,DE,Working,buyer pays shipping
+ML-001016,Back Market,orbittabminiused,,For parts or not working,25.0,USD,2025-07-31,IN,Untested,shipping included
+ML-001017,Swappa,OrbitTab 11 screen scratches,,Like New,81.64,USD,2025-12-07,IN,Untested,buyer pays shipping
+ML-001018,eBay,PulsePhone X 128GB unlocked,PH-3001,For parts or not working,29.43,USD,2026-11-19,CA,Seller refurbished,local pickup
+ML-001019,Local Marketplace,NovaBook 14 Flex - open box,LP-1004,Fair,148.24,USD,2025-11-21,DE,Defective,buyer pays shipping
+ML-001020,Swappa,NovaBook Work 15 i7 notebook,,Very Good,107.43,USD,2025-06-21,DE,Defective,
+ML-001021,Local Marketplace,Pulse Phone S unlocked used,PH-3002,Like New,111.93,USD,2025-01-21,IN,Untested,shipping included
+ML-001022,Back Market,NovaBook Work 15 - refurbished,,used - good,87.05,USD,2025-09-24,US,Seller refurbished,local pickup
+ML-001023,eBay,AsterBook 16 - refurbished,LP-1005,Like New,402.51,USD,2026-07-03,CA,Working,buyer pays shipping
+ML-001024,Local Marketplace,AsterBook 14 inch - parts/repair (2022),LP-1001,Refurbished,154.18,USD,2026-11-29,IN,Seller refurbished,shipping included
+ML-001025,eBay,PulsePhone X - cracked screen,PH-3001,used - good,70.65,USD,2026-09-28,UK,Working,local pickup
+ML-001026,Swappa,"AsterBook Air 13, battery issue",LP-1002,Like New,125.59,USD,2025-07-26,US,Seller refurbished,buyer pays shipping
+ML-001027,eBay,Aster Book Air 13 - very good,LP-1002,Refurbished,112.71,USD,2025-09-12,CA,Working,buyer pays shipping
+ML-001028,Back Market,OrbitTab Pro 12 used,TB-2002,Very Good,170.35,USD,2026-07-31,DE,Untested,buyer pays shipping
+ML-001029,eBay,Pulse Phone X smartphone used,,Good,90.37,USD,2025-03-21,CA,Working,local pickup
+ML-001030,Back Market,Nova Book 15 FHD used,LP-1003,Good,116.66,USD,2026-09-27,US,Seller refurbished,
+ML-001031,eBay,Aster Book Air 13 - very good,LP-1002,Like New,142.01,USD,2025-02-01,US,Seller refurbished,
+ML-001032,eBay,OrbitTab Pro 12 used,,Good,149.06,USD,2025-11-30,DE,Defective,
+ML-001033,eBay,"Aster Book Pro14 - used, good",LP-1001,Excellent,143.03,USD,2025-02-25,CA,Working,shipping included
+ML-001034,eBay,NovaBook Work 15 i7 notebook,,used - good,115.89,USD,2025-03-12,IN,Untested,
+ML-001035,Local Marketplace,Aster Book Pro16 MiniLED,LP-1005,used - good,273.57,USD,2026-02-03,DE,Defective,
+ML-001036,eBay,Orbit Tab Pro12 - excellent,TB-2002,used - good,167.88,USD,2025-06-08,UK,Seller refurbished,shipping included
+ML-001037,eBay,NovaBook Work 15 - refurbished,LP-1003,used - good,110.21,USD,2025-08-24,US,Working,buyer pays shipping
+ML-001038,Back Market,OrbitTab 11 tablet 128GB,,Refurbished,70.85,USD,2025-11-25,DE,Defective,shipping included
+ML-001039,eBay,Aster Book Pro16 MiniLED,LP-1005,Good,325.51,USD,2025-02-02,IN,Working,
+ML-001040,eBay,Orbit Tab 11 WiFi used,,Like New,76.24,USD,2026-02-09,US,Defective,
+ML-001041,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,Like New,261.51,USD,2026-02-08,CA,Defective,shipping included
+ML-001042,eBay,AsterBook 14 inch - parts/repair,LP-1001,For parts or not working,42.15,USD,2025-08-31,IN,Seller refurbished,
+ML-001043,eBay,"Aster Book Pro14 - used, good",LP-1001,used - good,109.06,USD,2025-02-18,DE,Defective,local pickup
+ML-001044,Local Marketplace,AsterBook 14 inch - parts/repair,LP-1001,Good,135.44,USD,2026-05-06,IN,Working,
+ML-001045,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Excellent,52.54,USD,2026-11-09,UK,Working,shipping included
+ML-001046,Local Marketplace,Aster Book Air 13 - very good,LP-1002,used - good,88.45,USD,2025-11-21,DE,Working,buyer pays shipping
+ML-001047,Local Marketplace,Pulse Phone S unlocked used,PH-3002,Very Good,75.66,USD,2026-07-26,US,Untested,
+ML-001048,Back Market,Nova Book 15 FHD used,LP-1003,Excellent,132.93,USD,2026-06-03,DE,Working,
+ML-001049,Swappa,OrbitTab Mini - fair condition,TB-2003,For parts or not working,25.0,USD,2026-04-08,DE,Untested,local pickup
+ML-001050,Swappa,Pulse Phone S unlocked used (2022),PH-3002,Refurbished,80.54,USD,2026-03-28,UK,Defective,
+ML-001051,Swappa,OrbitTab 11 screen scratches,TB-2001,used - good,64.24,USD,2025-10-08,DE,Working,shipping included
+ML-001052,Local Marketplace,OrbitTab 11 tablet 128GB,,Good,63.03,USD,2025-05-23,IN,Working,buyer pays shipping
+ML-001053,Local Marketplace,NovaBook Work 15 - refurbished,LP-1003,Very Good,103.78,USD,2025-12-13,DE,Seller refurbished,
+ML-001054,Swappa,Aster Book Air 13 - very good,LP-1002,Fair,74.8,USD,2026-06-12,US,Working,
+ML-001055,eBay,OrbitTab Pro 12 used,TB-2002,Good,155.44,USD,2026-05-12,DE,Untested,shipping included
+ML-001056,Back Market,Nova Book Flex14 2-in-1,LP-1004,Very Good,252.03,USD,2025-06-25,IN,Working,shipping included
+ML-001057,Back Market,OrbitTab Pro 12 OLED tablet,,used - good,192.32,USD,2026-02-15,CA,Working,buyer pays shipping
+ML-001058,Local Marketplace,AsterBook Air 13 i5 laptop,LP-1002,Excellent,101.64,USD,2025-06-14,IN,Defective,shipping included
+ML-001059,Back Market,orbittabpro12used,TB-2002,used - good,156.32,USD,2025-02-27,CA,Seller refurbished,
+ML-001060,Local Marketplace,PulsePhone X 128GB unlocked,PH-3001,Refurbished,92.12,USD,2026-11-07,CA,Defective,local pickup
+ML-001061,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Like New,65.87,USD,2025-12-24,CA,Untested,
+ML-001062,Local Marketplace,"AsterBook Air 13, battery issue",,For parts or not working,26.31,USD,2025-02-27,US,Seller refurbished,
+ML-001063,eBay,OrbitTab 11 tablet 128GB,TB-2001,For parts or not working,25.0,USD,2026-03-21,UK,Seller refurbished,local pickup
+ML-001064,eBay,Orbit Tab 11 WiFi used,TB-2001,Good,51.41,USD,2026-05-21,DE,Working,buyer pays shipping
+ML-001065,Back Market,AsterBook 14 inch - parts/repair,LP-1001,Fair,110.03,USD,2026-10-15,UK,Seller refurbished,shipping included
+ML-001066,Local Marketplace,AsterBook 16 - refurbished,LP-1005,used - good,332.99,USD,2025-01-23,US,Working,local pickup
+ML-001067,eBay,AsterBook Pro 14 i7 512GB laptop,LP-1001,Like New,166.12,USD,2025-07-03,IN,Untested,buyer pays shipping
+ML-001068,eBay,AsterBook 14 inch - parts/repair,,Good,110.02,USD,2026-08-23,IN,Working,
+ML-001069,eBay,AsterBook 16 - refurbished,LP-1005,Good,352.39,USD,2026-01-02,UK,Seller refurbished,local pickup
+ML-001070,eBay,Orbit Tab 11 WiFi used,,Refurbished,60.38,USD,2026-10-05,IN,Defective,shipping included
+ML-001071,Back Market,AsterBook Pro 14 i7 512GB laptop,LP-1001,Very Good,138.24,USD,2026-03-24,IN,Working,shipping included
+ML-001072,Back Market,OrbitTab Pro 12 OLED tablet,TB-2002,used - good,167.67,USD,2026-04-02,UK,Untested,shipping included
+ML-001073,Swappa,"Aster Book Pro14 - used, good (2022)",LP-1001,Good,131.13,USD,2025-10-19,US,Defective,shipping included
+ML-001074,Local Marketplace,"asterbookair13,batteryissue",LP-1002,Excellent,95.99,USD,2026-05-14,UK,Seller refurbished,
+ML-001075,Local Marketplace,NovaBook 14 Flex - open box,LP-1004,Excellent,269.63,USD,2026-01-05,US,Untested,shipping included
+ML-001076,eBay,"AsterBook Air 13, battery issue",LP-1002,Refurbished,107.3,USD,2025-12-11,US,Defective,local pickup
+ML-001077,Local Marketplace,Orbit Tab Pro12 - excellent,TB-2002,used - good,175.58,USD,2025-05-17,UK,Defective,
+ML-001078,Swappa,Orbit Tab 11 WiFi used,TB-2001,Fair,45.96,USD,2026-11-17,CA,Seller refurbished,local pickup
+ML-001079,eBay,orbittab11tablet128gb,TB-2001,Excellent,62.56,USD,2025-01-08,DE,Working,shipping included
+ML-001080,eBay,PulsePhone S - good condition,PH-3002,Refurbished,94.14,USD,2026-06-04,IN,Working,buyer pays shipping
+ML-001081,Swappa,NovaBook Work 15 - refurbished,LP-1003,Refurbished,138.72,USD,2026-07-06,UK,Untested,local pickup
+ML-001082,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,For parts or not working,67.17,USD,2026-07-20,UK,Working,shipping included
+ML-001083,eBay,AsterBook 16 - refurbished (2022),LP-1005,used - good,323.16,USD,2025-12-14,DE,Working,buyer pays shipping
+ML-001084,eBay,AsterBook 14 inch - parts/repair,LP-1001,Very Good,145.74,USD,2025-04-24,CA,Working,buyer pays shipping
+ML-001085,Back Market,OrbitTab 11 tablet 128GB,TB-2001,Fair,45.87,USD,2025-10-04,IN,Untested,
+ML-001086,Back Market,OrbitTab Pro 12 OLED tablet,TB-2002,Very Good,224.22,USD,2026-11-07,CA,Defective,buyer pays shipping
+ML-001087,Swappa,NovaBook Work 15 - refurbished,LP-1003,Fair,78.88,USD,2026-01-09,US,Working,local pickup
+ML-001088,Local Marketplace,Orbit Tab 11 WiFi used,TB-2001,Fair,40.08,USD,2026-02-05,CA,Defective,shipping included
+ML-001089,eBay,OrbitTab Mini 8 inch,TB-2003,For parts or not working,25.0,USD,2026-08-27,US,Working,shipping included
+ML-001090,eBay,OrbitTab 11 screen scratches (2022),,Very Good,67.67,USD,2025-09-25,DE,Untested,shipping included
+ML-001091,Back Market,NovaBook Flex 14 OLED laptop (2022),LP-1004,Like New,252.46,USD,2025-07-15,US,Defective,
+ML-001092,eBay,PulsePhone X - cracked screen,PH-3001,Fair,64.58,USD,2026-07-23,CA,Defective,shipping included
+ML-001093,eBay,Pulse Phone X smartphone used,PH-3001,For parts or not working,30.33,USD,2025-03-02,US,Seller refurbished,
+ML-001094,eBay,"Aster Book Pro14 - used, good",LP-1001,Very Good,152.22,USD,2026-02-28,UK,Untested,local pickup
+ML-001095,Back Market,PulsePhone S - good condition,,Excellent,106.14,USD,2025-09-21,US,Defective,local pickup
+ML-001096,Back Market,PulsePhone X 128GB unlocked,PH-3001,Very Good,100.39,USD,2026-03-11,DE,Working,local pickup
+ML-001097,Local Marketplace,Orbit Tab Mini used,TB-2003,Like New,59.93,USD,2026-07-09,CA,Defective,shipping included
+ML-001098,Local Marketplace,NovaBook Work 15 - refurbished,LP-1003,Good,85.1,USD,2025-08-13,IN,Seller refurbished,local pickup
+ML-001099,eBay,"asterbookpro14-used,good",LP-1001,Fair,80.56,USD,2026-09-09,IN,Seller refurbished,buyer pays shipping
+ML-001100,Back Market,"Aster Book Pro14 - used, good",LP-1001,Refurbished,150.06,USD,2026-04-01,US,Defective,local pickup
+ML-001101,Back Market,AsterBook 14 inch - parts/repair,LP-1001,Good,104.41,USD,2026-06-28,US,Seller refurbished,local pickup
+ML-001102,Swappa,NovaBook 14 Flex - open box,LP-1004,used - good,207.75,USD,2025-12-28,UK,Working,local pickup
+ML-001103,Swappa,OrbitTab 11 tablet 128GB,,Good,69.56,USD,2025-06-01,UK,Untested,shipping included
+ML-001104,eBay,AsterBook Pro 16 i9 laptop,,Excellent,342.6,USD,2026-03-02,UK,Working,buyer pays shipping
+ML-001105,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,Excellent,265.92,USD,2026-04-27,UK,Defective,local pickup
+ML-001106,Back Market,NovaBook Work 15 i7 notebook,LP-1003,Very Good,108.15,USD,2026-06-21,UK,Defective,shipping included
+ML-001107,Swappa,NovaBook 14 Flex - open box,LP-1004,Excellent,201.76,USD,2025-01-19,UK,Defective,
+ML-001108,Back Market,OrbitTab Mini - fair condition,TB-2003,For parts or not working,25.0,USD,2025-11-10,US,Untested,buyer pays shipping
+ML-001109,Swappa,Aster Book Pro16 MiniLED,LP-1005,Very Good,345.95,USD,2026-07-10,IN,Working,
+ML-001110,Swappa,OrbitTab 11 tablet 128GB,TB-2001,Good,68.41,USD,2025-11-26,CA,Seller refurbished,shipping included
+ML-001111,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Fair,34.04,USD,2025-05-27,CA,Untested,buyer pays shipping
+ML-001112,Local Marketplace,AsterBook Pro 14 i7 512GB laptop,,Good,115.48,USD,2026-05-04,US,Defective,shipping included
+ML-001113,eBay,Orbit Tab Mini used,TB-2003,Very Good,47.42,USD,2025-12-29,US,Untested,shipping included
+ML-001114,Back Market,orbittab11screenscratches,TB-2001,Fair,53.26,USD,2025-01-01,US,Seller refurbished,shipping included
+ML-001115,Back Market,OrbitTab Mini - fair condition,TB-2003,Very Good,42.33,USD,2025-06-24,UK,Defective,
+ML-001116,Local Marketplace,OrbitTab Pro 12 OLED tablet,TB-2002,Refurbished,168.15,USD,2025-06-16,IN,Untested,shipping included
+ML-001117,eBay,OrbitTab Pro 12 used,TB-2002,Fair,111.81,USD,2026-06-25,CA,Seller refurbished,local pickup
+ML-001118,Swappa,AsterBook Pro 14 i7 512GB laptop,LP-1001,Very Good,153.23,USD,2026-01-16,IN,Untested,local pickup
+ML-001119,Local Marketplace,NovaBook 14 Flex - open box,LP-1004,Very Good,244.78,USD,2025-05-22,DE,Working,local pickup
+ML-001120,Back Market,"Aster Book Pro14 - used, good",LP-1001,Fair,109.14,USD,2025-08-11,US,Seller refurbished,
+ML-001121,Back Market,NovaBook Work 15 i7 notebook,,Good,105.25,USD,2025-08-02,DE,Seller refurbished,
+ML-001122,eBay,OrbitTab 11 tablet 128GB,TB-2001,Fair,40.3,USD,2026-02-20,US,Defective,local pickup
+ML-001123,Local Marketplace,PulsePhone X 128GB unlocked,PH-3001,Good,71.28,USD,2025-12-22,IN,Working,shipping included
+ML-001124,Swappa,NovaBook Work 15 - refurbished,LP-1003,Excellent,115.04,USD,2025-07-18,IN,Defective,
+ML-001125,eBay,AsterBook Pro 16 i9 laptop,LP-1005,Very Good,357.6,USD,2026-02-05,US,Defective,shipping included
+ML-001126,Back Market,"Aster Book Pro14 - used, good",LP-1001,Refurbished,165.26,USD,2025-01-04,CA,Untested,local pickup
+ML-001127,eBay,Pulse Phone X smartphone used,PH-3001,Excellent,100.51,USD,2025-04-04,UK,Seller refurbished,buyer pays shipping
+ML-001128,eBay,OrbitTab Pro 12 OLED tablet,TB-2002,Fair,110.4,USD,2025-01-11,UK,Seller refurbished,shipping included
+ML-001129,Swappa,Aster Book Air 13 - very good,LP-1002,For parts or not working,35.2,USD,2025-03-07,UK,Seller refurbished,shipping included
+ML-001130,Back Market,OrbitTab Pro 12 used,,Like New,196.44,USD,2025-03-15,UK,Untested,
+ML-001131,Swappa,Nova Book Flex14 2-in-1,LP-1004,used - good,219.85,USD,2026-11-02,CA,Defective,buyer pays shipping
+ML-001132,Back Market,NovaBook Flex 14 OLED laptop,LP-1004,For parts or not working,56.23,USD,2025-09-16,UK,Working,buyer pays shipping
+ML-001133,eBay,PulsePhone S 128GB,PH-3002,Very Good,90.12,USD,2025-12-03,IN,Untested,shipping included
+ML-001134,Back Market,PulsePhone S 128GB,PH-3002,Very Good,97.89,USD,2025-10-04,US,Untested,local pickup
+ML-001135,Local Marketplace,"asterbookpro14-used,good",LP-1001,Very Good,117.58,USD,2026-10-16,IN,Untested,buyer pays shipping
+ML-001136,eBay,OrbitTab Pro 12 used,TB-2002,Refurbished,181.4,USD,2025-07-19,CA,Working,shipping included
+ML-001137,Swappa,"AsterBook Air 13, battery issue",LP-1002,used - good,96.04,USD,2026-09-07,DE,Seller refurbished,local pickup
+ML-001138,Local Marketplace,OrbitTab Mini 8 inch,TB-2003,Fair,38.18,USD,2026-10-21,IN,Untested,local pickup
+ML-001139,eBay,OrbitTab Mini 8 inch,TB-2003,Very Good,50.12,USD,2026-03-13,UK,Defective,local pickup
+ML-001140,Swappa,Nova Book Flex14 2-in-1,LP-1004,Like New,222.6,USD,2026-05-09,US,Seller refurbished,buyer pays shipping
+ML-001141,Local Marketplace,AsterBook 16 - refurbished,LP-1005,For parts or not working,104.71,USD,2025-01-10,IN,Seller refurbished,
+ML-001142,Swappa,"Aster Book Pro14 - used, good",LP-1001,Good,124.75,USD,2025-02-19,CA,Untested,
+ML-001143,Back Market,AsterBook Air 13 i5 laptop (2022),,Fair,69.28,USD,2026-09-27,CA,Defective,local pickup
+ML-001144,Back Market,Nova Book 15 FHD used,LP-1003,Like New,149.13,USD,2026-05-17,DE,Defective,shipping included
+ML-001145,Local Marketplace,AsterBook 14 inch - parts/repair,,Fair,103.5,USD,2026-07-20,CA,Working,buyer pays shipping
+ML-001146,Back Market,pulsephonex-crackedscreen,,Fair,75.76,USD,2026-03-20,IN,Seller refurbished,
+ML-001147,Back Market,OrbitTab Mini 8 inch,TB-2003,Good,46.13,USD,2026-11-13,CA,Seller refurbished,local pickup
+ML-001148,Back Market,AsterBook Pro 14 i7 512GB laptop,LP-1001,Excellent,167.31,USD,2026-10-25,UK,Untested,buyer pays shipping
+ML-001149,Swappa,AsterBook Pro 16 i9 laptop,LP-1005,Good,332.57,USD,2025-01-08,CA,Untested,buyer pays shipping
+ML-001150,Back Market,orbittab11tablet128gb,TB-2001,Very Good,59.32,USD,2025-03-05,US,Untested,shipping included
+ML-001151,Back Market,"asterbookair13,batteryissue",LP-1002,Refurbished,92.61,USD,2026-09-07,DE,Untested,local pickup
+ML-001152,Local Marketplace,NovaBook Work 15 i7 notebook,,Good,97.76,USD,2026-04-22,US,Untested,
+ML-001153,Local Marketplace,PulsePhone X 128GB unlocked,,For parts or not working,31.06,USD,2025-12-29,US,Untested,buyer pays shipping
+ML-001154,eBay,PulsePhone S - good condition,PH-3002,used - good,60.27,USD,2026-09-20,UK,Working,buyer pays shipping
+ML-001155,eBay,Nova Book 15 FHD used,LP-1003,Good,111.92,USD,2025-08-11,US,Untested,buyer pays shipping
+ML-001156,Local Marketplace,Orbit Tab Pro12 - excellent (2022),,used - good,183.62,USD,2026-09-26,CA,Untested,local pickup
+ML-001157,Swappa,OrbitTab Mini 8 inch,,Refurbished,43.6,USD,2025-05-13,IN,Defective,local pickup
+ML-001158,Local Marketplace,OrbitTab 11 tablet 128GB,,Fair,50.19,USD,2026-09-03,UK,Untested,shipping included
+ML-001159,Swappa,PulsePhone S 128GB,PH-3002,Refurbished,77.49,USD,2025-09-01,UK,Defective,shipping included
+ML-001160,Back Market,PulsePhone X 128GB unlocked,PH-3001,used - good,94.41,USD,2025-01-01,US,Seller refurbished,local pickup
+ML-001161,Swappa,AsterBook 14 inch - parts/repair,LP-1001,Refurbished,136.31,USD,2026-06-22,DE,Working,local pickup
+ML-001162,Local Marketplace,"Aster Book Pro14 - used, good",LP-1001,Refurbished,133.15,USD,2025-06-30,US,Seller refurbished,shipping included
+ML-001163,Swappa,"Aster Book Pro14 - used, good",,Very Good,146.73,USD,2026-01-28,US,Working,local pickup
+ML-001164,Swappa,OrbitTab 11 screen scratches,TB-2001,Fair,51.89,USD,2026-04-09,IN,Seller refurbished,local pickup
+ML-001165,Back Market,pulsephonex128gbunlocked,PH-3001,Good,92.1,USD,2026-01-04,UK,Seller refurbished,
+ML-001166,Swappa,PulsePhone X 128GB unlocked,PH-3001,Like New,107.54,USD,2025-05-04,DE,Untested,shipping included
+ML-001167,Local Marketplace,NovaBook Work 15 i7 notebook,LP-1003,Excellent,138.17,USD,2025-08-08,US,Seller refurbished,shipping included
+ML-001168,Local Marketplace,PulsePhone X - cracked screen,PH-3001,Like New,130.0,USD,2026-11-18,UK,Working,buyer pays shipping
+ML-001169,Swappa,AsterBook 14 inch - parts/repair,LP-1001,Good,139.71,USD,2025-09-20,CA,Working,shipping included
+ML-001170,eBay,AsterBook Pro 14 i7 512GB laptop,LP-1001,used - good,117.32,USD,2025-10-24,UK,Defective,shipping included
+ML-001171,Back Market,PulsePhone S - good condition,,used - good,68.32,USD,2026-02-26,US,Working,local pickup
+ML-001172,Local Marketplace,Aster Book Air 13 - very good (2022),LP-1002,For parts or not working,33.68,USD,2026-04-15,DE,Defective,shipping included
+ML-001173,Swappa,NovaBook Flex 14 OLED laptop,LP-1004,Excellent,245.39,USD,2026-09-16,US,Working,
+ML-001174,Back Market,OrbitTab Pro 12 used,TB-2002,used - good,174.12,USD,2025-02-12,IN,Untested,local pickup
+ML-001175,Local Marketplace,AsterBook 16 - refurbished,LP-1005,Excellent,431.16,USD,2026-02-05,DE,Untested,local pickup
+ML-001176,Back Market,Aster Book Air 13 - very good (2022),LP-1002,Excellent,94.48,USD,2025-04-03,DE,Defective,
+ML-001177,Back Market,NovaBook Work 15 - refurbished,LP-1003,Very Good,116.43,USD,2025-08-31,CA,Seller refurbished,
+ML-001178,Swappa,Pulse Phone S unlocked used,PH-3002,used - good,64.78,USD,2026-02-10,US,Untested,shipping included
+ML-001179,Swappa,Orbit Tab 11 WiFi used,,used - good,66.54,USD,2025-09-29,DE,Untested,shipping included
+ML-001180,Back Market,PulsePhone X - cracked screen,PH-3001,For parts or not working,25.13,USD,2026-10-12,IN,Untested,
+ML-001181,Back Market,PulsePhone S 128GB,PH-3002,Like New,111.74,USD,2025-10-01,DE,Defective,buyer pays shipping
+ML-001182,Local Marketplace,NovaBook 14 Flex - open box,LP-1004,Very Good,232.31,USD,2025-12-11,IN,Defective,local pickup
+ML-001183,Back Market,Pulse Phone S unlocked used,PH-3002,Excellent,96.92,USD,2026-04-17,CA,Seller refurbished,shipping included
+ML-001184,eBay,pulsephones-goodcondition,PH-3002,Refurbished,83.39,USD,2026-07-08,DE,Defective,shipping included
+ML-001185,Swappa,asterbookpro16i9laptop,LP-1005,Very Good,422.18,USD,2026-05-23,DE,Seller refurbished,local pickup
+ML-001186,Local Marketplace,OrbitTab Pro 12 OLED tablet,TB-2002,Good,139.61,USD,2026-03-06,CA,Working,buyer pays shipping
+ML-001187,Swappa,Aster Book Air 13 - very good,LP-1002,For parts or not working,26.66,USD,2025-04-11,IN,Defective,local pickup
+ML-001188,Back Market,Orbit Tab 11 WiFi used,TB-2001,Fair,40.54,USD,2025-11-04,UK,Defective,
+ML-001189,eBay,OrbitTab Pro 12 used,TB-2002,For parts or not working,55.7,USD,2025-12-20,UK,Working,
+ML-001190,Local Marketplace,OrbitTab 11 screen scratches,,Good,60.89,USD,2025-07-06,US,Defective,local pickup
+ML-001191,Local Marketplace,NovaBook Flex 14 OLED laptop,LP-1004,Refurbished,197.69,USD,2025-11-26,US,Seller refurbished,shipping included
+ML-001192,Back Market,PulsePhone X 128GB unlocked,,Fair,69.69,USD,2025-07-04,DE,Defective,
+ML-001193,Swappa,Orbit Tab 11 WiFi used,TB-2001,Very Good,71.65,USD,2025-01-03,UK,Seller refurbished,buyer pays shipping
+ML-001194,Local Marketplace,OrbitTab Pro 12 used,TB-2002,Excellent,236.3,USD,2026-10-01,DE,Defective,buyer pays shipping
+ML-001195,Swappa,AsterBook 14 inch - parts/repair,,Refurbished,116.85,USD,2026-01-16,CA,Working,shipping included
+ML-001196,Back Market,OrbitTab Mini 8 inch,TB-2003,For parts or not working,25.0,USD,2026-09-18,US,Defective,
+ML-001197,Local Marketplace,Aster Book Pro16 MiniLED,LP-1005,Refurbished,410.58,USD,2025-10-04,CA,Working,shipping included
+ML-001198,Local Marketplace,OrbitTab Pro 12 used,TB-2002,Fair,128.44,USD,2026-08-26,US,Defective,buyer pays shipping
+ML-001199,Back Market,PulsePhone S 128GB,,Like New,111.63,USD,2026-06-21,UK,Untested,buyer pays shipping
+ML-001200,Back Market,Orbit Tab 11 WiFi used,TB-2001,Refurbished,82.06,USD,2026-09-19,US,Seller refurbished,local pickup

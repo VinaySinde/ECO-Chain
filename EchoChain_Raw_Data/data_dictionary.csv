@@ -1,0 +1,7 @@
+file_name,dataset,key_columns,description
+products_raw.csv,Product master,sku,Product catalog and launch details
+bill_of_materials_raw.csv,Manufacturing BOM,"sku, component_id",Components and standard unit costs
+warranty_claims_raw.csv,Warranty claims,"claim_id, sku","Component failures, repair costs and claim statuses"
+secondary_market_listings_raw.csv,Marketplace listings,"listing_id, seller_sku_raw","Noisy resale titles, conditions and prices; some SKUs missing"
+sales_volume_raw.csv,Annual sales,"sku, sales_year",Units sold and return rates
+refurbishment_costs_raw.csv,Repair estimates,"sku, component_type",Estimated parts/labor cost and repair complexity

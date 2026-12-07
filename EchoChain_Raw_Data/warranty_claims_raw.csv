@@ -1,0 +1,481 @@
+claim_id,sku,claim_date_raw,failed_component_raw,failure_description_raw,repair_cost_usd,claim_status_raw,service_region
+WC-00001,PH-3002,2023-05-21,Display,display flicker,49.24,Under Review,North
+WC-00002,PH-3002,2024-11-03,Other,overheating,349.44,Under Review,South
+WC-00003,TB-2003,2022-08-20,Motherboard,Main board not powering on,96.58,Under Review,North
+WC-00004,PH-3001,2023-06-06,Display,display flicker,252.69,pending,East
+WC-00005,LP-1002,2025-02-01,Battery,battery swelling,136.52,approved,Central
+WC-00006,TB-2001,2024-10-04,Other,keyboard not responding,128.71,Rejected,West
+WC-00007,PH-3001,05/06/2022,Other,charging port failure,37.39,approved,West
+WC-00008,PH-3002,2024-10-14,Display,screen cracked,288.74,Under Review,East
+WC-00009,TB-2002,2025-02-25,Motherboard,motherboard failure,72.22,Under Review,West
+WC-00010,PH-3001,2023-06-01,Other,keyboard not responding,283.62,Under Review,West
+WC-00011,TB-2002,2025-02-09,Motherboard,Main board not powering on,133.78,approved,North
+WC-00012,LP-1004,2024-08-09,Other,charging port failure,167.77,pending,Central
+WC-00013,LP-1001,2022-11-25,Other,charging port failure,126.45,pending,South
+WC-00014,TB-2001,01/05/2024,Motherboard,Main board not powering on,289.77,pending,West
+WC-00015,TB-2001,2023-07-27,Display,screen cracked,89.27,Rejected,North
+WC-00016,LP-1002,2022-11-15,Other,overheating,185.11,approved,North
+WC-00017,TB-2003,2023-01-10,Other,charging port failure,261.3,Under Review,East
+WC-00018,LP-1002,2023-09-28,Motherboard,motherboard failure,239.84,approved,South
+WC-00019,TB-2003,2021-10-16,Display,display flicker,347.62,Rejected,Central
+WC-00020,TB-2001,2024-06-11,Display,display flicker,349.98,Rejected,West
+WC-00021,LP-1003,21/12/2023,Other,keyboard not responding,123.48,Approved,North
+WC-00022,TB-2001,2025-01-18,Motherboard,Main board not powering on,100.77,approved,South
+WC-00023,LP-1005,2025-05-22,Battery,battery capacity below 70%,313.4,Approved,West
+WC-00024,TB-2001,2024-07-03,Battery,battery capacity below 70%,238.88,Approved,East
+WC-00025,LP-1001,2024-02-22,Battery,battery capacity below 70%,170.14,approved,North
+WC-00026,LP-1002,2024-01-29,Motherboard,motherboard failure,81.97,approved,North
+WC-00027,LP-1002,2024-05-10,Other,charging port failure,335.66,pending,East
+WC-00028,TB-2001,24/05/2023,Battery,battery swelling,42.41,Approved,Central
+WC-00029,TB-2001,2023-10-18,Display,screen cracked,61.89,Rejected,East
+WC-00030,PH-3001,2023-06-22,Display,screen cracked,220.81,Under Review,East
+WC-00031,LP-1005,2024-06-16,Other,charging port failure,204.22,pending,East
+WC-00032,LP-1003,2021-11-23,Display,screen cracked,326.25,Under Review,North
+WC-00033,LP-1004,2024-12-14,Display,display flicker,253.48,Approved,South
+WC-00034,LP-1003,2023-10-19,Battery,battery swelling,284.81,Rejected,North
+WC-00035,PH-3001,28/09/2024,Other,charging port failure,47.16,Approved,East
+WC-00036,TB-2002,2024-07-25,Display,screen cracked,297.68,pending,South
+WC-00037,LP-1003,2024-09-03,Battery,battery capacity below 70%,202.39,pending,South
+WC-00038,TB-2003,2024-04-28,Motherboard,motherboard failure,49.6,Rejected,East
+WC-00039,TB-2003,2024-06-28,Motherboard,no boot - logic board,278.3,pending,Central
+WC-00040,LP-1003,2024-06-30,Motherboard,Main board not powering on,137.68,Approved,West
+WC-00041,LP-1004,2025-04-11,Display,display flicker,65.7,approved,West
+WC-00042,LP-1004,01/02/2024,Motherboard,no boot - logic board,113.32,Approved,North
+WC-00043,LP-1001,2024-09-06,Other,charging port failure,93.26,Rejected,East
+WC-00044,PH-3002,2025-05-31,Motherboard,motherboard failure,135.86,pending,West
+WC-00045,LP-1004,2026-03-15,Display,screen cracked,81.77,pending,North
+WC-00046,LP-1002,2023-04-16,Display,display flicker,255.24,pending,North
+WC-00047,LP-1003,2023-05-05,Other,overheating,223.86,Under Review,North
+WC-00048,LP-1005,2026-01-22,Motherboard,no boot - logic board,275.17,pending,North
+WC-00049,TB-2001,22/09/2022,Battery,battery swelling,164.21,pending,South
+WC-00050,LP-1002,2024-01-23,Battery,battery swelling,345.58,Under Review,South
+WC-00051,TB-2003,2024-04-16,Display,display flicker,215.44,Approved,West
+WC-00052,LP-1005,2023-12-23,Battery,battery capacity below 70%,171.21,Approved,Central
+WC-00053,LP-1002,2024-05-19,Motherboard,no boot - logic board,296.42,Under Review,East
+WC-00054,PH-3001,2024-05-08,Other,charging port failure,70.47,Rejected,Central
+WC-00055,LP-1003,2024-03-17,Display,display flicker,207.5,approved,West
+WC-00056,TB-2003,13/02/2024,Other,keyboard not responding,169.09,Approved,South
+WC-00057,TB-2003,2022-10-20,Motherboard,Main board not powering on,316.93,Rejected,East
+WC-00058,TB-2002,2024-03-13,Display,display flicker,277.45,pending,Central
+WC-00059,TB-2003,2021-11-04,Other,charging port failure,228.19,Rejected,North
+WC-00060,LP-1002,2025-01-23,Display,display flicker,81.76,pending,Central
+WC-00061,TB-2002,2023-12-14,Motherboard,motherboard failure,84.92,Under Review,North
+WC-00062,TB-2002,2023-07-10,Battery,battery capacity below 70%,91.76,pending,North
+WC-00063,TB-2001,14/02/2024,Battery,battery swelling,162.93,pending,South
+WC-00064,TB-2003,2023-01-13,Battery,battery swelling,311.62,Under Review,North
+WC-00065,TB-2001,2022-11-24,Other,charging port failure,116.05,approved,East
+WC-00066,TB-2003,2022-10-09,Display,display flicker,156.42,pending,East
+WC-00067,LP-1005,2023-12-18,Motherboard,no boot - logic board,51.89,Under Review,Central
+WC-00068,PH-3001,2022-04-22,Other,overheating,328.36,Rejected,Central
+WC-00069,LP-1004,2025-09-11,Battery,battery swelling,243.81,approved,West
+WC-00070,PH-3002,16/03/2023,Other,keyboard not responding,202.12,pending,Central
+WC-00071,LP-1005,2025-01-15,Other,keyboard not responding,242.86,Rejected,South
+WC-00072,LP-1001,2022-08-15,Display,display flicker,170.49,approved,South
+WC-00073,LP-1004,2024-05-25,Battery,battery capacity below 70%,141.44,Under Review,South
+WC-00074,LP-1002,2024-08-25,Motherboard,motherboard failure,343.38,approved,Central
+WC-00075,LP-1005,2025-02-04,Other,charging port failure,209.02,pending,Central
+WC-00076,TB-2001,2024-04-21,Motherboard,no boot - logic board,208.13,approved,West
+WC-00077,LP-1001,24/01/2023,Motherboard,no boot - logic board,100.78,Under Review,West
+WC-00078,TB-2002,2026-01-10,Other,charging port failure,234.67,approved,North
+WC-00079,PH-3001,2024-03-05,Battery,battery capacity below 70%,339.18,approved,North
+WC-00080,TB-2003,2024-05-23,Motherboard,no boot - logic board,227.95,Under Review,West
+WC-00081,TB-2003,2023-11-26,Other,overheating,117.35,approved,East
+WC-00082,LP-1001,2022-06-27,Battery,battery swelling,90.67,Approved,East
+WC-00083,LP-1001,2023-11-29,Display,display flicker,204.86,approved,West
+WC-00084,TB-2003,01/12/2023,Battery,battery capacity below 70%,229.87,Approved,Central
+WC-00085,LP-1005,2024-01-07,Other,charging port failure,63.51,Under Review,West
+WC-00086,PH-3002,2024-01-20,Other,overheating,253.15,approved,South
+WC-00087,PH-3002,2025-06-26,Other,overheating,122.92,approved,South
+WC-00088,TB-2002,2024-05-24,Display,display flicker,83.03,Approved,Central
+WC-00089,TB-2002,2024-10-06,Battery,battery capacity below 70%,272.15,Approved,East
+WC-00090,TB-2003,2024-04-28,Display,screen cracked,190.8,Approved,South
+WC-00091,PH-3001,14/12/2024,Motherboard,no boot - logic board,344.14,Under Review,North
+WC-00092,LP-1003,2024-05-15,Other,keyboard not responding,74.62,Under Review,East
+WC-00093,LP-1001,2024-04-01,Battery,battery capacity below 70%,182.65,approved,Central
+WC-00094,TB-2001,2023-03-28,Other,keyboard not responding,178.75,Approved,South
+WC-00095,TB-2002,2026-03-14,Battery,battery swelling,70.94,Rejected,Central
+WC-00096,LP-1001,2024-10-29,Battery,battery capacity below 70%,306.99,Approved,North
+WC-00097,PH-3001,2024-12-28,Motherboard,Main board not powering on,246.29,approved,North
+WC-00098,PH-3001,07/09/2024,Other,charging port failure,113.27,Under Review,North
+WC-00099,LP-1005,2025-12-23,Other,charging port failure,330.96,Rejected,West
+WC-00100,TB-2003,2021-08-21,Motherboard,motherboard failure,51.79,pending,West
+WC-00101,TB-2003,2023-12-03,Other,charging port failure,311.06,Rejected,North
+WC-00102,PH-3001,2024-05-26,Other,overheating,285.94,pending,West
+WC-00103,LP-1005,2026-02-28,Display,display flicker,100.58,Approved,North
+WC-00104,PH-3001,2023-07-07,Battery,battery swelling,239.75,Approved,Central
+WC-00105,TB-2001,27/10/2022,Other,overheating,97.74,Approved,South
+WC-00106,LP-1001,2024-04-27,Battery,battery swelling,233.75,Under Review,North
+WC-00107,LP-1001,2024-01-16,Motherboard,motherboard failure,322.35,Under Review,West
+WC-00108,TB-2001,2022-11-15,Display,display flicker,94.65,Rejected,Central
+WC-00109,TB-2002,2024-10-28,Battery,battery swelling,241.83,pending,East
+WC-00110,TB-2001,2022-10-16,Motherboard,no boot - logic board,132.94,Under Review,East
+WC-00111,TB-2002,2025-07-18,Display,screen cracked,340.69,Approved,North
+WC-00112,TB-2001,16/11/2023,Battery,battery capacity below 70%,189.1,Approved,North
+WC-00113,TB-2003,2021-12-06,Other,charging port failure,134.03,approved,East
+WC-00114,PH-3002,2024-08-16,Display,screen cracked,168.84,Approved,East
+WC-00115,LP-1005,2024-04-23,Other,keyboard not responding,138.04,pending,North
+WC-00116,LP-1003,2023-01-30,Display,display flicker,108.32,Approved,East
+WC-00117,LP-1004,2024-12-27,Battery,battery swelling,245.58,Under Review,West
+WC-00118,PH-3001,2022-12-14,Motherboard,no boot - logic board,213.47,Approved,East
+WC-00119,TB-2002,29/04/2025,Battery,battery capacity below 70%,201.64,pending,West
+WC-00120,TB-2002,2026-02-07,Motherboard,no boot - logic board,198.68,approved,East
+WC-00121,LP-1003,2024-03-20,Motherboard,motherboard failure,307.15,Rejected,East
+WC-00122,LP-1001,2022-07-20,Motherboard,motherboard failure,308.65,pending,North
+WC-00123,LP-1001,2023-01-15,Battery,battery capacity below 70%,91.22,approved,South
+WC-00124,LP-1001,2024-06-02,Other,charging port failure,303.83,approved,Central
+WC-00125,TB-2001,2023-06-20,Battery,battery capacity below 70%,230.27,approved,North
+WC-00126,TB-2002,18/07/2024,Battery,battery swelling,358.53,Under Review,West
+WC-00127,TB-2001,2023-04-14,Other,overheating,264.26,approved,South
+WC-00128,TB-2003,2023-06-11,Display,display flicker,102.94,approved,East
+WC-00129,TB-2001,2022-11-05,Battery,battery capacity below 70%,306.8,pending,Central
+WC-00130,TB-2003,2023-03-11,Motherboard,no boot - logic board,356.85,approved,North
+WC-00131,TB-2002,2024-10-17,Other,keyboard not responding,61.02,pending,West
+WC-00132,LP-1001,2023-07-01,Display,display flicker,83.97,Rejected,North
+WC-00133,LP-1003,15/07/2024,Other,charging port failure,110.68,Approved,South
+WC-00134,LP-1002,2024-01-25,Other,keyboard not responding,195.32,Approved,North
+WC-00135,LP-1003,2022-07-23,Other,overheating,242.22,Under Review,West
+WC-00136,TB-2001,2024-05-10,Other,overheating,53.89,approved,South
+WC-00137,PH-3002,2024-05-31,Other,keyboard not responding,309.46,Rejected,East
+WC-00138,TB-2002,2025-10-01,Battery,battery swelling,199.06,Under Review,Central
+WC-00139,LP-1004,2025-01-19,Motherboard,no boot - logic board,145.69,Under Review,East
+WC-00140,LP-1005,31/03/2025,Battery,battery capacity below 70%,164.53,pending,Central
+WC-00141,PH-3001,2023-11-22,Display,display flicker,145.13,Rejected,North
+WC-00142,LP-1003,2021-11-27,Battery,battery swelling,180.67,Under Review,South
+WC-00143,LP-1002,2024-05-22,Battery,battery capacity below 70%,125.36,Approved,West
+WC-00144,TB-2002,2025-05-07,Battery,battery swelling,236.62,pending,East
+WC-00145,TB-2003,2023-10-20,Battery,battery swelling,269.23,Rejected,Central
+WC-00146,PH-3001,2024-05-05,Display,screen cracked,72.08,Under Review,West
+WC-00147,LP-1005,21/12/2024,Battery,battery swelling,247.58,Under Review,Central
+WC-00148,LP-1002,2025-07-17,Motherboard,motherboard failure,273.47,pending,West
+WC-00149,PH-3001,2023-01-16,Motherboard,motherboard failure,48.31,Under Review,West
+WC-00150,TB-2003,2022-12-28,Other,overheating,186.12,Rejected,Central
+WC-00151,LP-1003,2023-01-22,Motherboard,no boot - logic board,62.57,Rejected,East
+WC-00152,TB-2002,2025-11-07,Display,screen cracked,302.34,Rejected,North
+WC-00153,LP-1001,2023-04-26,Other,charging port failure,70.52,pending,West
+WC-00154,PH-3002,06/12/2024,Battery,battery swelling,316.27,approved,West
+WC-00155,LP-1004,2025-09-09,Display,display flicker,111.22,Approved,West
+WC-00156,LP-1003,2024-05-23,Display,display flicker,202.25,Rejected,West
+WC-00157,TB-2002,2023-07-19,Other,keyboard not responding,326.08,approved,West
+WC-00158,LP-1003,2022-07-17,Display,screen cracked,148.11,approved,Central
+WC-00159,TB-2003,2022-06-03,Battery,battery swelling,164.01,Approved,South
+WC-00160,TB-2002,2026-02-07,Other,charging port failure,62.56,approved,South
+WC-00161,TB-2001,01/07/2024,Display,screen cracked,359.59,approved,South
+WC-00162,PH-3002,2024-01-08,Battery,battery capacity below 70%,221.83,Approved,Central
+WC-00163,LP-1005,2025-10-01,Battery,battery swelling,162.52,Under Review,Central
+WC-00164,LP-1003,2023-04-25,Display,display flicker,153.75,Approved,North
+WC-00165,LP-1004,2023-11-27,Battery,battery capacity below 70%,182.32,pending,West
+WC-00166,LP-1005,2024-09-07,Display,display flicker,346.74,pending,West
+WC-00167,TB-2002,2025-01-26,Other,charging port failure,326.52,Rejected,South
+WC-00168,TB-2002,05/06/2024,Other,overheating,207.1,pending,West
+WC-00169,LP-1003,2023-08-05,Battery,battery swelling,132.3,pending,South
+WC-00170,LP-1003,2022-10-17,Motherboard,motherboard failure,319.15,Approved,South
+WC-00171,LP-1001,2023-11-18,Display,screen cracked,289.74,approved,East
+WC-00172,LP-1005,2025-01-30,Other,overheating,254.24,Rejected,Central
+WC-00173,PH-3001,2024-09-13,Display,screen cracked,95.18,Approved,East
+WC-00174,LP-1004,2023-08-10,Display,screen cracked,345.49,approved,East
+WC-00175,TB-2003,27/10/2022,Motherboard,motherboard failure,346.93,approved,North
+WC-00176,LP-1003,2021-12-14,Motherboard,motherboard failure,56.3,pending,East
+WC-00177,LP-1003,2023-05-16,Other,charging port failure,51.56,pending,North
+WC-00178,PH-3001,2023-02-27,Other,charging port failure,261.91,Under Review,South
+WC-00179,TB-2003,2022-06-07,Display,display flicker,170.4,Approved,North
+WC-00180,LP-1003,2022-03-02,Display,screen cracked,35.4,Approved,East
+WC-00181,LP-1003,2023-04-17,Motherboard,motherboard failure,175.18,Under Review,West
+WC-00182,TB-2001,12/11/2024,Battery,battery capacity below 70%,139.81,Under Review,South
+WC-00183,TB-2003,2022-12-18,Other,overheating,109.18,approved,South
+WC-00184,LP-1003,2024-08-10,Display,display flicker,184.75,pending,West
+WC-00185,LP-1002,2023-01-19,Battery,battery capacity below 70%,79.92,Approved,Central
+WC-00186,LP-1001,2022-03-26,Other,charging port failure,45.17,Approved,North
+WC-00187,PH-3002,2024-08-26,Display,display flicker,219.99,Rejected,East
+WC-00188,PH-3001,2024-07-17,Display,display flicker,312.35,Under Review,West
+WC-00189,TB-2001,04/11/2022,Other,overheating,313.03,Rejected,South
+WC-00190,LP-1003,2024-07-28,Battery,battery capacity below 70%,231.11,pending,Central
+WC-00191,LP-1001,2023-04-14,Battery,battery swelling,138.48,Under Review,West
+WC-00192,LP-1002,2024-05-24,Display,display flicker,169.56,approved,South
+WC-00193,LP-1005,2023-11-23,Other,charging port failure,147.61,Rejected,North
+WC-00194,PH-3002,2023-04-19,Battery,battery swelling,265.13,Rejected,West
+WC-00195,LP-1005,2024-08-09,Motherboard,no boot - logic board,227.99,Rejected,North
+WC-00196,PH-3002,26/03/2023,Battery,battery swelling,91.21,approved,East
+WC-00197,LP-1002,2025-07-25,Display,display flicker,40.39,Under Review,Central
+WC-00198,TB-2002,2025-03-15,Display,display flicker,326.62,Approved,Central
+WC-00199,TB-2001,2023-12-16,Motherboard,Main board not powering on,123.79,approved,North
+WC-00200,TB-2001,2024-02-18,Motherboard,motherboard failure,250.68,pending,Central
+WC-00201,LP-1002,2022-08-28,Motherboard,Main board not powering on,110.17,pending,Central
+WC-00202,LP-1005,2024-06-01,Battery,battery swelling,214.9,Under Review,South
+WC-00203,PH-3002,28/10/2024,Battery,battery swelling,219.25,Rejected,West
+WC-00204,PH-3002,2025-09-26,Motherboard,Main board not powering on,202.24,pending,North
+WC-00205,LP-1001,2024-07-30,Display,screen cracked,167.59,pending,North
+WC-00206,PH-3002,2025-06-16,Battery,battery capacity below 70%,256.84,Under Review,North
+WC-00207,LP-1004,2026-03-04,Display,display flicker,99.85,pending,Central
+WC-00208,TB-2003,2024-04-02,Motherboard,motherboard failure,187.69,pending,West
+WC-00209,PH-3001,2024-08-18,Battery,battery capacity below 70%,203.03,Approved,West
+WC-00210,PH-3001,10/03/2024,Battery,battery swelling,220.23,Under Review,North
+WC-00211,PH-3002,2025-07-02,Battery,battery swelling,294.38,Under Review,North
+WC-00212,LP-1001,2022-10-24,Display,screen cracked,42.52,Rejected,Central
+WC-00213,TB-2003,2022-08-28,Other,overheating,323.46,approved,South
+WC-00214,PH-3001,2022-12-17,Display,screen cracked,223.82,Rejected,East
+WC-00215,LP-1001,2023-12-31,Battery,battery swelling,186.98,Approved,North
+WC-00216,LP-1004,2024-06-05,Display,display flicker,77.61,Rejected,North
+WC-00217,LP-1004,06/05/2025,Motherboard,Main board not powering on,345.34,approved,South
+WC-00218,LP-1002,2022-11-24,Display,screen cracked,321.34,Rejected,South
+WC-00219,TB-2001,2022-12-17,Other,charging port failure,204.65,Approved,East
+WC-00220,TB-2001,2023-02-17,Motherboard,motherboard failure,191.48,Approved,Central
+WC-00221,LP-1003,2023-10-12,Battery,battery capacity below 70%,70.97,Rejected,South
+WC-00222,LP-1002,2023-06-26,Display,screen cracked,319.93,approved,Central
+WC-00223,LP-1002,2025-07-17,Battery,battery swelling,344.72,Under Review,North
+WC-00224,TB-2001,08/10/2022,Other,charging port failure,214.69,Under Review,North
+WC-00225,LP-1005,2026-03-08,Battery,battery swelling,211.27,Under Review,North
+WC-00226,LP-1001,2022-12-17,Display,display flicker,311.88,Rejected,East
+WC-00227,TB-2002,2025-08-26,Battery,battery capacity below 70%,155.66,pending,East
+WC-00228,LP-1002,2024-11-14,Motherboard,no boot - logic board,102.21,approved,Central
+WC-00229,TB-2001,2022-09-19,Motherboard,no boot - logic board,67.63,Rejected,South
+WC-00230,LP-1002,2025-02-16,Battery,battery capacity below 70%,169.41,Approved,East
+WC-00231,LP-1002,03/05/2023,Other,overheating,311.68,Under Review,Central
+WC-00232,PH-3002,2023-10-25,Battery,battery swelling,115.73,Rejected,South
+WC-00233,LP-1003,2022-04-24,Motherboard,no boot - logic board,323.6,Approved,West
+WC-00234,LP-1004,2024-11-05,Display,display flicker,207.17,Rejected,East
+WC-00235,LP-1005,2024-12-15,Display,display flicker,75.84,Approved,Central
+WC-00236,LP-1001,2023-08-23,Other,overheating,88.16,Rejected,East
+WC-00237,TB-2003,2022-02-24,Motherboard,motherboard failure,44.77,Rejected,North
+WC-00238,LP-1002,04/05/2025,Motherboard,motherboard failure,232.64,Approved,East
+WC-00239,TB-2003,2022-09-22,Battery,battery swelling,95.85,pending,Central
+WC-00240,LP-1002,2025-01-16,Other,overheating,187.35,pending,North
+WC-00241,LP-1005,2026-05-29,Battery,battery capacity below 70%,51.28,pending,South
+WC-00242,LP-1001,2024-07-28,Battery,battery swelling,279.02,approved,West
+WC-00243,LP-1005,2024-04-17,Motherboard,no boot - logic board,177.35,Rejected,West
+WC-00244,PH-3002,2022-10-23,Battery,battery swelling,126.29,pending,North
+WC-00245,LP-1004,01/09/2024,Other,charging port failure,84.51,approved,West
+WC-00246,TB-2001,2023-07-13,Motherboard,no boot - logic board,138.73,Under Review,West
+WC-00247,PH-3002,2024-03-06,Display,screen cracked,229.9,Approved,East
+WC-00248,PH-3001,2024-11-04,Battery,battery capacity below 70%,92.6,Approved,West
+WC-00249,TB-2003,2024-01-21,Battery,battery capacity below 70%,181.13,Rejected,Central
+WC-00250,PH-3002,2025-01-15,Display,screen cracked,207.71,approved,West
+WC-00251,LP-1002,2023-07-04,Display,screen cracked,154.06,approved,West
+WC-00252,LP-1004,03/07/2024,Other,keyboard not responding,268.93,Under Review,East
+WC-00253,PH-3002,2025-07-05,Display,display flicker,245.3,Under Review,South
+WC-00254,PH-3001,2023-03-24,Display,display flicker,75.89,pending,North
+WC-00255,LP-1004,2025-04-17,Motherboard,Main board not powering on,250.45,Rejected,North
+WC-00256,LP-1005,2024-08-19,Other,charging port failure,287.9,pending,Central
+WC-00257,PH-3002,2023-07-16,Other,overheating,77.04,pending,South
+WC-00258,PH-3002,2023-03-21,Display,display flicker,254.29,pending,Central
+WC-00259,PH-3002,29/05/2023,Other,keyboard not responding,262.95,approved,Central
+WC-00260,TB-2002,2025-04-11,Battery,battery capacity below 70%,238.28,Approved,South
+WC-00261,PH-3002,2025-09-18,Battery,battery capacity below 70%,257.76,Under Review,North
+WC-00262,TB-2002,2024-08-26,Battery,battery swelling,233.32,Rejected,East
+WC-00263,LP-1002,2025-05-25,Other,overheating,139.72,pending,East
+WC-00264,PH-3002,2024-04-06,Display,screen cracked,143.59,pending,South
+WC-00265,TB-2001,2025-01-29,Other,overheating,309.08,pending,Central
+WC-00266,LP-1001,05/06/2024,Other,overheating,282.84,Approved,East
+WC-00267,PH-3001,2023-05-16,Battery,battery capacity below 70%,244.57,approved,South
+WC-00268,LP-1004,2024-01-27,Display,screen cracked,168.24,Rejected,South
+WC-00269,PH-3001,2024-06-11,Display,screen cracked,89.5,Rejected,North
+WC-00270,LP-1001,2023-03-17,Display,screen cracked,307.73,Rejected,North
+WC-00271,PH-3001,2024-04-27,Battery,battery capacity below 70%,161.77,Under Review,Central
+WC-00272,LP-1003,2022-05-28,Other,charging port failure,172.41,Under Review,West
+WC-00273,LP-1005,11/06/2026,Display,screen cracked,57.63,pending,North
+WC-00274,TB-2002,2025-10-25,Motherboard,motherboard failure,322.58,Rejected,West
+WC-00275,TB-2001,2022-09-09,Battery,battery swelling,92.32,Approved,East
+WC-00276,TB-2002,2025-02-07,Motherboard,Main board not powering on,258.0,approved,West
+WC-00277,LP-1001,2025-03-01,Motherboard,no boot - logic board,202.85,Approved,North
+WC-00278,PH-3001,2024-03-07,Motherboard,no boot - logic board,138.46,Rejected,East
+WC-00279,LP-1002,2023-11-15,Motherboard,motherboard failure,253.49,approved,South
+WC-00280,LP-1004,26/08/2025,Battery,battery swelling,301.9,pending,East
+WC-00281,LP-1004,2024-04-05,Motherboard,no boot - logic board,295.45,Approved,East
+WC-00282,LP-1003,2024-06-30,Display,display flicker,320.7,pending,North
+WC-00283,LP-1004,2023-10-05,Display,screen cracked,56.94,Under Review,North
+WC-00284,LP-1003,2021-10-31,Motherboard,Main board not powering on,286.75,Approved,North
+WC-00285,LP-1004,2025-03-31,Battery,battery swelling,89.6,Approved,North
+WC-00286,LP-1001,2024-10-09,Display,screen cracked,210.16,Under Review,Central
+WC-00287,LP-1001,25/06/2022,Display,display flicker,274.78,Under Review,South
+WC-00288,LP-1004,2025-07-19,Motherboard,Main board not powering on,278.84,approved,East
+WC-00289,LP-1004,2024-05-26,Display,display flicker,102.72,approved,West
+WC-00290,TB-2003,2021-11-19,Other,charging port failure,92.29,Approved,North
+WC-00291,LP-1001,2024-08-29,Motherboard,Main board not powering on,356.88,pending,North
+WC-00292,TB-2003,2023-06-25,Motherboard,Main board not powering on,162.7,Approved,Central
+WC-00293,TB-2003,2024-06-10,Other,overheating,97.5,approved,South
+WC-00294,TB-2001,25/04/2024,Other,charging port failure,273.79,Approved,East
+WC-00295,PH-3002,2024-06-12,Display,screen cracked,265.92,Under Review,North
+WC-00296,TB-2002,2023-08-09,Other,keyboard not responding,193.01,approved,South
+WC-00297,LP-1003,2023-01-30,Display,screen cracked,303.65,Rejected,East
+WC-00298,LP-1002,2023-10-03,Other,charging port failure,204.62,Approved,South
+WC-00299,TB-2001,2024-01-15,Battery,battery swelling,56.48,Rejected,North
+WC-00300,LP-1001,2022-11-02,Battery,battery swelling,245.04,approved,North
+WC-00301,LP-1005,26/04/2026,Motherboard,Main board not powering on,189.73,pending,Central
+WC-00302,TB-2001,2022-07-14,Display,display flicker,225.38,Under Review,North
+WC-00303,LP-1004,2025-04-30,Motherboard,motherboard failure,67.23,Under Review,South
+WC-00304,LP-1002,2023-11-12,Battery,battery capacity below 70%,78.77,approved,Central
+WC-00305,LP-1002,2023-07-24,Display,display flicker,52.96,Under Review,South
+WC-00306,LP-1004,2024-02-03,Other,keyboard not responding,101.75,pending,Central
+WC-00307,LP-1001,2024-12-23,Battery,battery capacity below 70%,69.91,Approved,North
+WC-00308,TB-2001,16/03/2024,Display,display flicker,312.02,pending,West
+WC-00309,LP-1002,2025-01-18,Battery,battery swelling,358.92,Under Review,North
+WC-00310,LP-1003,2023-01-11,Motherboard,motherboard failure,343.31,Approved,East
+WC-00311,TB-2003,2023-12-08,Other,charging port failure,353.06,Rejected,East
+WC-00312,TB-2002,2024-12-06,Display,screen cracked,158.74,pending,South
+WC-00313,PH-3002,2024-07-19,Display,display flicker,139.35,Rejected,North
+WC-00314,TB-2003,2021-11-02,Other,overheating,226.53,Under Review,South
+WC-00315,PH-3001,25/03/2023,Display,display flicker,240.77,Rejected,Central
+WC-00316,LP-1005,2026-06-11,Battery,battery capacity below 70%,142.01,Rejected,East
+WC-00317,TB-2003,2023-03-24,Display,display flicker,249.09,Rejected,East
+WC-00318,LP-1004,2024-04-04,Other,keyboard not responding,158.04,Under Review,North
+WC-00319,LP-1004,2023-10-19,Battery,battery swelling,161.46,pending,South
+WC-00320,PH-3002,2024-06-25,Other,overheating,118.66,Under Review,Central
+WC-00321,TB-2003,2024-04-18,Motherboard,Main board not powering on,252.41,pending,North
+WC-00322,PH-3001,30/10/2024,Other,keyboard not responding,335.27,pending,East
+WC-00323,TB-2003,2021-07-18,Battery,battery capacity below 70%,256.14,pending,East
+WC-00324,LP-1001,2022-04-13,Display,screen cracked,311.95,Rejected,East
+WC-00325,LP-1003,2023-03-22,Display,display flicker,290.66,pending,South
+WC-00326,LP-1005,2026-04-13,Other,keyboard not responding,218.65,Approved,South
+WC-00327,PH-3001,2022-06-28,Display,screen cracked,196.39,Rejected,East
+WC-00328,LP-1003,2024-09-17,Motherboard,no boot - logic board,313.08,pending,North
+WC-00329,TB-2003,21/04/2023,Other,overheating,156.7,Approved,North
+WC-00330,LP-1004,2025-09-20,Battery,battery capacity below 70%,218.43,approved,Central
+WC-00331,PH-3002,2024-08-12,Other,keyboard not responding,155.24,Approved,East
+WC-00332,LP-1002,2022-12-16,Other,overheating,307.26,Approved,South
+WC-00333,PH-3002,2023-09-17,Battery,battery swelling,42.79,pending,East
+WC-00334,TB-2002,2024-11-03,Display,screen cracked,88.1,approved,West
+WC-00335,LP-1002,2023-09-23,Other,keyboard not responding,48.03,Under Review,East
+WC-00336,TB-2003,02/02/2023,Other,charging port failure,80.38,Under Review,North
+WC-00337,TB-2001,2023-05-21,Motherboard,motherboard failure,342.88,Approved,East
+WC-00338,LP-1003,2024-03-30,Display,screen cracked,61.24,Under Review,West
+WC-00339,TB-2003,2024-02-17,Other,keyboard not responding,174.43,Approved,East
+WC-00340,LP-1004,2023-05-30,Motherboard,Main board not powering on,357.9,Under Review,Central
+WC-00341,PH-3001,2022-02-17,Motherboard,no boot - logic board,133.07,Under Review,Central
+WC-00342,LP-1004,2023-06-09,Display,screen cracked,307.18,pending,North
+WC-00343,LP-1003,04/01/2022,Motherboard,no boot - logic board,85.62,approved,East
+WC-00344,LP-1001,2024-12-08,Other,keyboard not responding,164.1,approved,East
+WC-00345,TB-2003,2021-09-19,Motherboard,no boot - logic board,135.96,approved,North
+WC-00346,TB-2002,2024-04-23,Motherboard,no boot - logic board,65.64,approved,Central
+WC-00347,LP-1002,2024-09-18,Battery,battery swelling,352.17,approved,Central
+WC-00348,LP-1004,2026-02-12,Battery,battery capacity below 70%,293.63,Rejected,East
+WC-00349,LP-1004,2024-12-03,Other,overheating,350.84,Under Review,West
+WC-00350,PH-3002,30/03/2024,Display,display flicker,160.56,Rejected,South
+WC-00351,LP-1002,2023-10-09,Motherboard,motherboard failure,60.17,Under Review,West
+WC-00352,PH-3002,2024-02-19,Motherboard,no boot - logic board,233.97,Approved,North
+WC-00353,LP-1004,2023-10-09,Other,charging port failure,352.11,pending,South
+WC-00354,LP-1004,2024-11-03,Battery,battery swelling,352.59,Approved,South
+WC-00355,TB-2002,2023-08-09,Display,display flicker,55.58,Approved,North
+WC-00356,LP-1002,2024-04-19,Display,screen cracked,209.6,approved,West
+WC-00357,PH-3002,29/05/2023,Battery,battery swelling,235.78,approved,Central
+WC-00358,PH-3001,2024-11-03,Motherboard,Main board not powering on,64.44,Under Review,South
+WC-00359,TB-2001,2023-08-31,Battery,battery swelling,157.95,Rejected,West
+WC-00360,LP-1002,2024-03-20,Display,display flicker,139.24,Approved,West
+WC-00361,LP-1002,2024-08-11,Motherboard,Main board not powering on,109.31,approved,West
+WC-00362,TB-2003,2022-01-13,Battery,battery swelling,96.07,pending,North
+WC-00363,TB-2002,2024-12-10,Battery,battery swelling,200.16,pending,East
+WC-00364,LP-1003,19/10/2024,Motherboard,Main board not powering on,190.33,pending,East
+WC-00365,TB-2003,2021-09-23,Battery,battery swelling,109.09,approved,West
+WC-00366,PH-3001,2022-02-28,Battery,battery swelling,187.43,Under Review,Central
+WC-00367,LP-1003,2023-04-02,Battery,battery capacity below 70%,302.22,approved,West
+WC-00368,PH-3002,2025-02-19,Other,keyboard not responding,242.33,Approved,Central
+WC-00369,PH-3002,2024-09-07,Display,display flicker,250.32,approved,West
+WC-00370,TB-2003,2024-05-25,Battery,battery capacity below 70%,173.15,approved,Central
+WC-00371,LP-1004,23/10/2024,Motherboard,no boot - logic board,184.41,Under Review,South
+WC-00372,TB-2002,2025-09-06,Display,display flicker,99.54,Rejected,West
+WC-00373,LP-1002,2024-10-31,Motherboard,no boot - logic board,123.59,Under Review,North
+WC-00374,LP-1001,2025-01-21,Other,charging port failure,99.24,Rejected,South
+WC-00375,LP-1004,2024-11-18,Motherboard,no boot - logic board,282.18,Approved,West
+WC-00376,LP-1005,2024-03-07,Other,keyboard not responding,190.48,pending,North
+WC-00377,LP-1004,2024-02-13,Motherboard,motherboard failure,76.36,approved,East
+WC-00378,LP-1005,06/10/2025,Motherboard,motherboard failure,191.37,Rejected,West
+WC-00379,TB-2002,2025-09-09,Motherboard,no boot - logic board,180.68,Under Review,Central
+WC-00380,LP-1003,2022-07-20,Display,display flicker,92.32,Rejected,East
+WC-00381,LP-1004,2024-06-21,Battery,battery capacity below 70%,279.33,Approved,South
+WC-00382,LP-1002,2023-06-02,Display,display flicker,177.62,approved,South
+WC-00383,LP-1005,2024-10-05,Other,charging port failure,283.03,Approved,Central
+WC-00384,LP-1004,2024-10-14,Battery,battery swelling,316.83,approved,Central
+WC-00385,TB-2001,09/03/2024,Display,screen cracked,330.3,Under Review,West
+WC-00386,LP-1004,2024-09-04,Other,charging port failure,40.14,Under Review,East
+WC-00387,TB-2001,2023-10-31,Display,display flicker,219.65,approved,East
+WC-00388,PH-3001,2024-07-03,Other,charging port failure,108.18,Approved,West
+WC-00389,LP-1001,2024-09-25,Other,overheating,318.7,Approved,Central
+WC-00390,LP-1002,2023-07-17,Motherboard,Main board not powering on,122.13,pending,West
+WC-00391,PH-3001,2024-10-23,Display,display flicker,216.03,approved,South
+WC-00392,LP-1003,04/05/2022,Motherboard,motherboard failure,53.83,approved,Central
+WC-00393,PH-3002,2024-01-03,Motherboard,no boot - logic board,256.43,approved,North
+WC-00394,PH-3002,2023-04-30,Motherboard,no boot - logic board,121.03,pending,Central
+WC-00395,PH-3002,2023-03-22,Display,screen cracked,299.7,Under Review,South
+WC-00396,TB-2003,2022-05-10,Display,screen cracked,120.99,Approved,East
+WC-00397,TB-2003,2022-10-27,Battery,battery capacity below 70%,287.13,approved,West
+WC-00398,TB-2002,2024-08-02,Battery,battery swelling,104.25,approved,North
+WC-00399,TB-2002,28/02/2025,Display,screen cracked,47.56,Rejected,South
+WC-00400,LP-1005,2025-03-17,Battery,battery swelling,63.94,Approved,South
+WC-00401,LP-1004,2025-07-13,Motherboard,Main board not powering on,96.37,Approved,North
+WC-00402,TB-2002,2024-09-05,Display,display flicker,315.09,Under Review,West
+WC-00403,PH-3002,2024-11-11,Motherboard,no boot - logic board,168.85,approved,East
+WC-00404,LP-1003,2024-08-02,Motherboard,motherboard failure,272.19,Approved,West
+WC-00405,TB-2003,2021-10-27,Display,display flicker,100.18,Approved,North
+WC-00406,TB-2001,28/09/2023,Motherboard,motherboard failure,293.72,Rejected,Central
+WC-00407,TB-2002,2025-11-07,Battery,battery capacity below 70%,124.09,Approved,South
+WC-00408,LP-1003,2022-03-27,Motherboard,no boot - logic board,165.67,pending,South
+WC-00409,TB-2001,2024-11-18,Battery,battery capacity below 70%,46.41,Approved,North
+WC-00410,PH-3002,2024-09-16,Display,screen cracked,103.55,Rejected,Central
+WC-00411,PH-3001,2024-07-19,Motherboard,no boot - logic board,108.99,Under Review,North
+WC-00412,LP-1005,2026-04-01,Battery,battery capacity below 70%,236.15,Under Review,West
+WC-00413,PH-3001,23/05/2022,Motherboard,no boot - logic board,340.02,Approved,West
+WC-00414,TB-2003,2022-11-05,Motherboard,no boot - logic board,206.42,pending,West
+WC-00415,LP-1001,2024-08-26,Motherboard,no boot - logic board,128.55,Under Review,North
+WC-00416,TB-2003,2022-03-29,Display,screen cracked,199.21,Under Review,East
+WC-00417,LP-1005,2024-11-02,Other,overheating,331.77,approved,South
+WC-00418,PH-3002,2024-12-31,Display,screen cracked,205.0,approved,North
+WC-00419,LP-1004,2025-09-03,Display,screen cracked,269.6,pending,Central
+WC-00420,LP-1002,16/07/2025,Display,display flicker,242.42,approved,East
+WC-00421,LP-1001,2025-02-23,Motherboard,motherboard failure,169.02,approved,Central
+WC-00422,LP-1001,2023-01-19,Battery,battery swelling,159.4,approved,Central
+WC-00423,TB-2001,2024-12-29,Other,charging port failure,285.31,Rejected,South
+WC-00424,LP-1003,2023-08-22,Display,screen cracked,304.62,pending,North
+WC-00425,TB-2001,2023-01-05,Other,overheating,218.15,approved,East
+WC-00426,TB-2001,2022-07-10,Display,display flicker,316.16,approved,North
+WC-00427,LP-1005,04/11/2024,Display,screen cracked,51.54,Rejected,West
+WC-00428,TB-2002,2024-03-23,Battery,battery swelling,277.47,approved,Central
+WC-00429,LP-1003,2022-06-23,Battery,battery swelling,288.26,approved,South
+WC-00430,PH-3002,2023-06-29,Display,display flicker,346.52,Under Review,West
+WC-00431,LP-1002,2024-07-01,Display,screen cracked,207.77,Approved,East
+WC-00432,LP-1002,2023-12-11,Motherboard,Main board not powering on,100.5,Approved,Central
+WC-00433,LP-1005,2026-01-30,Motherboard,Main board not powering on,223.05,Approved,North
+WC-00434,LP-1003,24/09/2024,Motherboard,no boot - logic board,334.62,pending,South
+WC-00435,LP-1005,2024-03-01,Display,display flicker,64.25,Approved,North
+WC-00436,LP-1004,2023-07-07,Motherboard,no boot - logic board,59.07,Approved,North
+WC-00437,TB-2002,2025-12-04,Battery,battery swelling,286.69,Approved,West
+WC-00438,TB-2001,2024-12-27,Display,screen cracked,204.69,pending,West
+WC-00439,TB-2001,2023-09-10,Battery,battery capacity below 70%,186.99,Approved,North
+WC-00440,TB-2001,2024-09-25,Other,charging port failure,84.9,approved,South
+WC-00441,PH-3002,25/04/2025,Battery,battery capacity below 70%,257.97,approved,Central
+WC-00442,LP-1005,2023-11-22,Other,overheating,134.99,approved,South
+WC-00443,TB-2001,2024-05-30,Battery,battery swelling,130.88,pending,East
+WC-00444,LP-1003,2022-09-11,Display,screen cracked,237.11,Under Review,West
+WC-00445,LP-1002,2024-06-18,Other,charging port failure,260.4,approved,West
+WC-00446,TB-2002,2025-06-30,Battery,battery capacity below 70%,180.22,Approved,East
+WC-00447,TB-2001,2022-08-13,Other,charging port failure,178.31,pending,West
+WC-00448,PH-3002,06/07/2023,Other,overheating,212.38,Approved,West
+WC-00449,TB-2003,2022-12-10,Battery,battery capacity below 70%,236.41,approved,Central
+WC-00450,TB-2003,2022-12-31,Other,keyboard not responding,230.65,pending,West
+WC-00451,LP-1002,2022-10-26,Display,screen cracked,191.52,Under Review,Central
+WC-00452,LP-1004,2024-10-09,Battery,battery capacity below 70%,347.71,Under Review,East
+WC-00453,TB-2002,2023-12-31,Display,display flicker,65.94,Under Review,North
+WC-00454,PH-3001,2023-04-19,Display,screen cracked,273.38,approved,North
+WC-00455,LP-1003,14/07/2023,Other,charging port failure,340.85,pending,North
+WC-00456,TB-2001,2024-03-24,Motherboard,motherboard failure,243.51,Rejected,East
+WC-00457,LP-1003,2024-02-06,Motherboard,motherboard failure,329.38,pending,East
+WC-00458,LP-1002,2024-11-10,Display,screen cracked,359.62,pending,South
+WC-00459,PH-3002,2023-08-29,Display,display flicker,120.43,approved,East
+WC-00460,PH-3002,2025-10-07,Motherboard,no boot - logic board,206.2,Rejected,West
+WC-00461,PH-3002,2025-05-15,Display,screen cracked,101.25,Rejected,East
+WC-00462,PH-3001,29/06/2024,Motherboard,motherboard failure,177.94,Rejected,Central
+WC-00463,TB-2001,2025-04-18,Other,overheating,294.5,pending,South
+WC-00464,LP-1001,2023-02-28,Battery,battery swelling,217.25,Approved,East
+WC-00465,TB-2002,2025-05-10,Display,display flicker,278.48,pending,South
+WC-00466,TB-2001,2023-05-06,Battery,battery capacity below 70%,96.33,Under Review,Central
+WC-00467,TB-2003,2022-11-11,Motherboard,motherboard failure,281.79,pending,East
+WC-00468,LP-1002,2022-09-01,Other,charging port failure,92.53,Rejected,West
+WC-00469,LP-1005,24/06/2024,Battery,battery capacity below 70%,52.85,pending,East
+WC-00470,LP-1005,2023-09-22,Motherboard,no boot - logic board,85.5,Under Review,West
+WC-00471,LP-1003,2023-02-27,Battery,battery capacity below 70%,58.33,Under Review,Central
+WC-00472,PH-3001,2024-09-03,Motherboard,motherboard failure,93.05,Under Review,Central
+WC-00473,LP-1004,2024-12-09,Battery,battery capacity below 70%,100.91,pending,West
+WC-00474,LP-1002,2024-10-07,Motherboard,Main board not powering on,344.77,pending,East
+WC-00475,TB-2002,2024-05-09,Other,keyboard not responding,151.89,approved,South
+WC-00476,PH-3002,10/12/2022,Motherboard,Main board not powering on,266.21,Rejected,North
+WC-00477,LP-1004,2024-08-11,Battery,battery swelling,233.38,approved,West
+WC-00478,TB-2002,2025-11-16,Motherboard,no boot - logic board,68.41,pending,East
+WC-00479,PH-3001,2023-10-23,Battery,battery capacity below 70%,48.83,pending,South
+WC-00480,TB-2002,2024-10-24,Motherboard,Main board not powering on,92.42,Approved,Central
