@@ -1,58 +1,49 @@
 
 import os
+import yaml
 from pathlib import Path
 from dotenv import load_dotenv
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+load_dotenv()
 
-load_dotenv(PROJECT_ROOT / ".env")
-
-PROJECT_NAME = os.getenv("PROJECT_NAME", "EchoChain")
-ENVIRONMENT = os.getenv("ENVIRONMENT", "development")
-LOG_LEVEL = os.getenv("LOG_LEVEL", "INFO")
-
-DATA_DIR = PROJECT_ROOT / "data"
-RAW_DIR = DATA_DIR / "raw"
-BRONZE_DIR = DATA_DIR / "bronze"
-SILVER_DIR = DATA_DIR / "silver"
-GOLD_DIR = DATA_DIR / "gold"
-
-MODEL_DIR = PROJECT_ROOT / "models"
-OUTPUT_DIR = PROJECT_ROOT / "outputs"
-REPORT_DIR = PROJECT_ROOT / "reports"
-LOG_DIR = PROJECT_ROOT / "logs"
-
-DATABASE_URL = os.getenv(
-    "DATABASE_URL",
-    f"sqlite:///{DATA_DIR / 'echochain.db'}"
-)
-
-RANDOM_STATE = int(os.getenv("RANDOM_STATE", 42))
-TEST_SIZE = float(os.getenv("TEST_SIZE", 0.20))
-
-EXPECTED_RAW_FILES = [
-    "products_raw.csv",
-    "bill_of_materials_raw.csv",
-    "warranty_claims_raw.csv",
-    "secondary_market_listings_raw.csv",
-    "sales_volume_raw.csv",
-    "refurbishment_costs_raw.csv",
-]
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 
-def create_project_directories():
-    directories = [
-        BRONZE_DIR,
-        SILVER_DIR,
-        GOLD_DIR,
-        MODEL_DIR,
-        OUTPUT_DIR,
-        REPORT_DIR,
-        LOG_DIR,
-        OUTPUT_DIR / "figures",
-        OUTPUT_DIR / "predictions",
-        OUTPUT_DIR / "final_results",
-    ]
+def load_config():
+    config_path = BASE_DIR / "config" / "config.yaml"
 
-    for directory in directories:
-        directory.mkdir(parents=True, exist_ok=True)
+    with open(config_path, "r", encoding="utf-8") as file:
+        return yaml.safe_load(file)
+
+
+class Settings:
+    def __init__(self):
+        self.config = load_config()
+
+        self.PROJECT_NAME = os.getenv(
+            "PROJECT_NAME",
+            self.config["project"]["name"]
+        )
+
+        self.ENVIRONMENT = os.getenv(
+            "ENVIRONMENT",
+            "development"
+        )
+
+        self.RAW_DATA = BASE_DIR / self.config["paths"]["raw"]
+        self.PROCESSED_DATA = BASE_DIR / self.config["paths"]["processed"]
+        self.CURATED_DATA = BASE_DIR / self.config["paths"]["curated"]
+        self.OUTPUTS = BASE_DIR / self.config["paths"]["outputs"]
+        self.REPORTS = BASE_DIR / self.config["paths"]["reports"]
+        self.LOGS = BASE_DIR / self.config["paths"]["logs"]
+
+        self.DATABASE_URL = os.getenv(
+            "DATABASE_URL",
+            "sqlite:///ecochain.db"
+        )
+
+        self.RANDOM_STATE = self.config["machine_learning"]["random_state"]
+        self.TEST_SIZE = self.config["machine_learning"]["test_size"]
+
+
+settings = Settings()

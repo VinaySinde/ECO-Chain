@@ -1,22 +1,19 @@
 
 import logging
-from pathlib import Path
-from config.settings import LOG_DIR, LOG_LEVEL
+import os
 
 
 def setup_logging():
-    LOG_DIR.mkdir(parents=True, exist_ok=True)
-
-    log_file = LOG_DIR / "echochain.log"
+    os.makedirs("logs", exist_ok=True)
 
     logging.basicConfig(
-        level=getattr(logging, LOG_LEVEL.upper(), logging.INFO),
+        level=logging.INFO,
         format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
         handlers=[
-            logging.FileHandler(log_file, encoding="utf-8"),
+            logging.FileHandler("logs/ecochain.log"),
             logging.StreamHandler()
         ],
         force=True
     )
 
-    logging.getLogger("py4j").setLevel(logging.WARNING)
+    return logging.getLogger("ECO-Chain")

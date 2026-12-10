@@ -1,0 +1,34 @@
+
+project:
+  name: "ECO-Chain"
+  version: "1.0.0"
+  description: "Circular Economy Analytics Platform"
+
+paths:
+  raw: "data/raw"
+  processed: "data/processed"
+  curated: "data/curated"
+  archive: "data/archive"
+  outputs: "outputs"
+  reports: "reports"
+  logs: "logs"
+
+data:
+  encoding: "utf-8"
+  missing_value_strategy: "median"
+  duplicate_handling: true
+
+machine_learning:
+  test_size: 0.2
+  random_state: 42
+  models:
+    - random_forest
+    - linear_regression
+
+dashboard:
+  title: "ECO-Chain Analytics Dashboard"
+  layout: "wide"
+
+logging:
+  level: "INFO"
+  filename: "logs/ecochain.log"
